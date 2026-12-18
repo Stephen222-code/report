@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:30:21",
+  "updated_at": "2026-12-18 17:37:56",
   "latest_date": "2026-12-18",
   "dates": [
     "2026-12-18",
@@ -4177,6 +4177,604 @@
         }
       ],
       "deal": null
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "bc:latetalk-2026-12-18",
+      "slug": "latetalk-2026-12-18",
+      "date": "2026-12-18",
+      "show_id": "latetalk",
+      "show_name": "晚点聊 LateTalk",
+      "title": "193: 对话妙动杨硕：机器人工程师也可以很浪漫",
+      "title_orig": "杨硕 × 程曼祺",
+      "dek": "妙动先用七自由度班尼验证消费机器人，再推进家庭人形；杨硕称具身智能是五至十年长跑。班尼主打自主跟拍，早鸟价549美元，正式价799美元为主持人推算；杨硕称长期毛利目标超50%，但销量与已实现毛利未披露。十万台人形目标对应300万个电机，或改变自研经济账；一年后的人形交付愿景并非高成功率家务承诺。",
+      "lang": "ZH",
+      "duration_min": 230,
+      "chips": [
+        "robotics",
+        "ai_software",
+        "person:杨硕",
+        "person:程曼祺"
+      ],
+      "url": "https://bidclub.ai/episodes/latetalk-2026-12-18",
+      "source_url": "https://podcast.latepost.com/193"
+    },
+    {
+      "id": "bc:gaonengliang-2026-12-18-vol-250",
+      "slug": "gaonengliang-2026-12-18-vol-250",
+      "date": "2026-12-18",
+      "show_id": "gaonengliang",
+      "show_name": "高能量",
+      "title": "Vol.250 宏观漫谈116｜当美元主导的流动性周期尾部遇上美国“分裂政府”（12.10录制）",
+      "title_orig": "李翔 × 李丰",
+      "dek": "李丰认为，高估值、美元流动性周期尾部与美国“分裂政府”风险，使抢反弹格外危险。他称市场累积至少一轮半、可能两轮宽松，截至三季度表内外负债已超4万亿美元，未计新增数据中心融资。国会听证、税改与安全审查或放大冲击；泡沫是否出清、央行是否再启量化宽松，以及对中国的影响，构成2027年关键变量。",
+      "lang": "ZH",
+      "duration_min": 64,
+      "chips": [
+        "consumer",
+        "equities",
+        "other",
+        "person:李翔"
+      ],
+      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-18-vol-250",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b24c9a7b9db55f80b2a6dd4"
+    },
+    {
+      "id": "bc:fed-nvidia-ai-credit-what-we-re-watching-next-pl",
+      "slug": "fed-nvidia-ai-credit-what-we-re-watching-next-pl",
+      "date": "2026-12-17",
+      "show_id": "edgepod",
+      "show_name": "The Edge Podcast",
+      "title": "The Fed, Nvidia and AI Credit: What We're Watching Next | Plus, Is Google Cloud Betting on Ethereum?",
+      "title_orig": "DeFi Dad × Nomatic × Amir Forouzani",
+      "dek": "Nomatic says a Fed pause could lift crypto, though the dot plot points to hikes into 2027. Nvidia lending to chip buyers raises circular AI-credit concerns, while Google TPUs add competition; Nomatic does not predict Nvidia will fail. Amir says Google Cloud will operate delegated Ethereum infrastructure for Puffer UniFi, targeting redemption in under 12 seconds and a first application hoped for by year-end.",
+      "lang": "EN",
+      "duration_min": 56,
+      "chips": [
+        "blockchain",
+        "finance",
+        "crypto",
+        "equities"
+      ],
+      "url": "https://bidclub.ai/episodes/fed-nvidia-ai-credit-what-we-re-watching-next-pl",
+      "source_url": "https://www.youtube.com/watch?v=NVnurpLD1wQ"
+    },
+    {
+      "id": "bc:it-s-over-again",
+      "slug": "it-s-over-again",
+      "date": "2026-12-17",
+      "show_id": "marketbubble",
+      "show_name": "Market Bubble",
+      "title": "It's Over... Again",
+      "title_orig": "Ansem × FaZe Banks",
+      "dek": "Near $47,000, Bitcoin remains a reasonable accumulation level for year-plus holders, though Ansem expects three to six months of consolidation around $38,000–$44,000. His Anthropic short targets slowing growth and a $1.6 trillion–$1.7 trillion valuation ahead of three 300-million-share unlocks on December 15, January 5, and January 19, representing about $100 billion at prevailing prices.",
+      "lang": "EN",
+      "duration_min": 194,
+      "chips": [
+        "blockchain",
+        "finance",
+        "crypto",
+        "vc_pe"
+      ],
+      "url": "https://bidclub.ai/episodes/it-s-over-again",
+      "source_url": "https://www.youtube.com/watch?v=4VLJBB_pbkE"
+    },
+    {
+      "id": "bc:why-venture-capital-may-still-be-too-small",
+      "slug": "why-venture-capital-may-still-be-too-small",
+      "date": "2026-12-17",
+      "show_id": "a16z",
+      "show_name": "The a16z Show",
+      "title": "Why the Biggest Winners in Tech Can Still Be Underestimated",
+      "title_orig": "Jen Kha × David George × Brian Borton",
+      "dek": "Venture may be undersized for Borton’s expectation that the next decade’s market-cap creation will be a multiple of the prior cycle’s roughly $25 trillion. Over the last decade, about 70% of realized venture profits came from 100 companies; StepStone found no >3x growth fund spreading 80% of capital across more than 16 companies. Scale may be justified when earned, but AI adaptability and durable seven-to-ten-year product cycles remain key tests.",
+      "lang": "EN",
+      "duration_min": 52,
+      "chips": [
+        "ai_software",
+        "vc_pe",
+        "person:Jen Kha",
+        "person:David George"
+      ],
+      "url": "https://bidclub.ai/episodes/why-venture-capital-may-still-be-too-small",
+      "source_url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ"
+    },
+    {
+      "id": "bc:2027-predictions-ai-cracks-physics-quantum-compu",
+      "slug": "2027-predictions-ai-cracks-physics-quantum-compu",
+      "date": "2026-12-17",
+      "show_id": "moonshots",
+      "show_name": "Moonshots",
+      "title": "2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323",
+      "title_orig": "Peter Diamandis × Emad Mostaque × Salim Ismail × Dave Blundin × Alexander Wissner-Gross",
+      "dek": "Blundin expects about 1% of Americans to operate 1,000 agents around the clock by end-2027, while Mostaque sees digital-twin replacement beginning in H2 and unemployment rising by Q4. Mostaque forecasts digital advertising peaks in H1 2027 as agents and generated, ad-free alternatives threaten roughly $220 billion in advertising revenue each at Google and Meta.",
+      "lang": "EN",
+      "duration_min": 106,
+      "chips": [
+        "ai_software",
+        "crypto",
+        "person:Peter Diamandis",
+        "person:Emad Mostaque"
+      ],
+      "url": "https://bidclub.ai/episodes/2027-predictions-ai-cracks-physics-quantum-compu",
+      "source_url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c"
+    },
+    {
+      "id": "bc:state-agent-engineering-harrison-chase-julia-sch",
+      "slug": "state-agent-engineering-harrison-chase-julia-sch",
+      "date": "2026-12-17",
+      "show_id": "latentspace",
+      "show_name": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "title_orig": "Harrison Chase × Julia Schottenstein × swyx × Vibhu",
+      "dek": "LangChain’s “own your intelligence” strategy centers on controlling agent behavior through the harness, business logic, feedback, and improvement. Chase cites Workday’s roughly $600 million in revenue as all powered through agents and LinkedIn’s roughly half-billion-dollar talent-assistant business built on LangChain’s stack, not LangChain revenue. Engine automates trace-based fixes, but autonomous improvement and safe memory permissions remain unresolved enterprise-scale constraints.",
+      "lang": "EN",
+      "duration_min": 80,
+      "chips": [
+        "ai_software",
+        "person:Harrison Chase",
+        "person:Julia Schottenstein",
+        "person:swyx"
+      ],
+      "url": "https://bidclub.ai/episodes/state-agent-engineering-harrison-chase-julia-sch",
+      "source_url": "https://www.youtube.com/watch?v=SX1e13JPYvA"
+    },
+    {
+      "id": "bc:what-s-next-ai-2027-rsi-biology-robotics-cyberse",
+      "slug": "what-s-next-ai-2027-rsi-biology-robotics-cyberse",
+      "date": "2026-12-17",
+      "show_id": "nopriors",
+      "show_name": "No Priors",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "title_orig": "Elad Gil × Sarah Guo",
+      "dek": "Gil sees vertically integrated AI firms potentially becoming trillion-dollar biopharma leaders within ten years, while clinical trials may protect incumbents. Claude learned a robotic arm in 30 minutes; hardware–software co-design may emerge within one or two years, with semiconductor constraints leaving four-to-five-year openings. Agent teams may arrive next year, outpacing vulnerability testing and patching; oversight and DevSecOps upgrades become pressing needs.",
+      "lang": "EN",
+      "duration_min": 28,
+      "chips": [
+        "ai_software",
+        "biotech",
+        "person:Elad Gil",
+        "person:Sarah Guo"
+      ],
+      "url": "https://bidclub.ai/episodes/what-s-next-ai-2027-rsi-biology-robotics-cyberse",
+      "source_url": "https://www.youtube.com/watch?v=mWmSEsssR9Y"
+    },
+    {
+      "id": "bc:20vc-will-openai-be-acquired-by-microsoft-or-ipo",
+      "slug": "20vc-will-openai-be-acquired-by-microsoft-or-ipo",
+      "date": "2026-12-17",
+      "show_id": "20vc",
+      "show_name": "20VC",
+      "title": "OpenAI: Microsoft Acquisition or 2027 IPO? | Investment Committee",
+      "title_orig": "Harry Stebbings × Jason",
+      "dek": "Horizontal agents may define H1 2027, but Gmail and WhatsApp restrictions make platform access a survival constraint and expose stealth churn in incumbent software. OpenAI's reported 42% Q4 business-product miss and Anthropic's roughly 1.6× scale frame a discounted IPO versus a low-odds Microsoft deal, while neocloud financing costs and construction delays remain risks even as compute demand holds.",
+      "lang": "EN",
+      "duration_min": 80,
+      "chips": [
+        "ai_software",
+        "semis",
+        "equities",
+        "vc_pe"
+      ],
+      "url": "https://bidclub.ai/episodes/20vc-will-openai-be-acquired-by-microsoft-or-ipo",
+      "source_url": "https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber"
+    },
+    {
+      "id": "bc:gpu-biology-adrian-veres-sam-sinai-dyno-therapeu",
+      "slug": "gpu-biology-adrian-veres-sam-sinai-dyno-therapeu",
+      "date": "2026-12-17",
+      "show_id": "latentspace",
+      "show_name": "Latent Space",
+      "title": "🔬 Why Gene Therapy Has an Alignment Problem — Dyno Therapeutics",
+      "title_orig": "Brandon Anderson × RJ Honicky × Adrian Veres × Sam Sinai",
+      "dek": "LEAP may skip a year-long, roughly $1 million discovery round, proposing candidates for validation instead of screening 200,000 designs. Barcoding measures hundreds of thousands of designs, including failures, feeding Dyno’s reusable delivery platform. Four large-pharma partnerships across three organ areas within three years signal demand, but shells had not reached clinic at recording; human safety, immunity and redosing remain unresolved.",
+      "lang": "EN",
+      "duration_min": 116,
+      "chips": [
+        "biotech",
+        "ai_software",
+        "person:Brandon Anderson",
+        "person:RJ Honicky"
+      ],
+      "url": "https://bidclub.ai/episodes/gpu-biology-adrian-veres-sam-sinai-dyno-therapeu",
+      "source_url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk"
+    },
+    {
+      "id": "bc:andy-jassy-amazon-s-ai-buildout-1t-aws-open-sour",
+      "slug": "andy-jassy-amazon-s-ai-buildout-1t-aws-open-sour",
+      "date": "2026-12-16",
+      "show_id": "allin",
+      "show_name": "All-In",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "title_orig": "Andy Jassy × David Friedberg",
+      "dek": "AWS AI revenue topped a $25 billion annual run rate in its first three years, roughly 440 times early AWS’s pace, supporting Jassy’s $1 trillion-plus AWS revenue outlook in 10–20 years. Amazon’s $220 billion CapEx plan this year will grow meaningfully next year; power, memory and chips constrain expansion, while Jassy anticipates 40% year-over-year revenue growth in both 2027 and 2028.",
+      "lang": "EN",
+      "duration_min": 67,
+      "chips": [
+        "ai_software",
+        "semis",
+        "equities",
+        "person:Andy Jassy"
+      ],
+      "url": "https://bidclub.ai/episodes/andy-jassy-amazon-s-ai-buildout-1t-aws-open-sour",
+      "source_url": "https://www.youtube.com/watch?v=cvQpGNXe4kw"
+    },
+    {
+      "id": "bc:where-11-a16z-investors-see-biggest-opportunitie",
+      "slug": "where-11-a16z-investors-see-biggest-opportunitie",
+      "date": "2026-12-16",
+      "show_id": "a16z",
+      "show_name": "The a16z Show",
+      "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+      "title_orig": "Joel de la Garza × Stephenie Zhang × Owen Colby × Christian Keil × Shangda Xu × Jessica Leão × Lisha Li × Seema Amble × Fabrizio Serafini × Guy Wuollet × Eva Steinman",
+      "dek": "Etched’s California test line runs 24 hours a day to improve yields and cut months after tape-out, illustrating why AI hardware moats may depend on owning physical iteration. Christian Keil predicts AI CAD-to-CAM translation “100% for sure by the end of 2027,” making manufacturability a key milestone to watch.",
+      "lang": "EN",
+      "duration_min": 24,
+      "chips": [
+        "ai_software",
+        "person:Joel de la Garza",
+        "person:Stephenie Zhang",
+        "person:Owen Colby"
+      ],
+      "url": "https://bidclub.ai/episodes/where-11-a16z-investors-see-biggest-opportunitie",
+      "source_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4"
+    },
+    {
+      "id": "bc:why-good-ideas-die-inside-companies-karim-atiyeh",
+      "slug": "why-good-ideas-die-inside-companies-karim-atiyeh",
+      "date": "2026-12-16",
+      "show_id": "davidsenra",
+      "show_name": "David Senra",
+      "title": "Why Good Ideas Die Inside Companies | Karim Atiyeh, Ramp",
+      "title_orig": "David Senra × Karim Atiyeh",
+      "dek": "AI-driven workflow redesign shifted Ramp salespeople’s customer-facing time from 25% to 75%, tripling capacity in the first four to five months of 2026. Rather than use the gain to reduce headcount, Ramp wants to hire more salespeople while turning internal AI tools into “Ramp’s AWS”; linking AI spend to measurable customer outcomes remains a key test for the platform.",
+      "lang": "EN",
+      "duration_min": 74,
+      "chips": [
+        "ai_software",
+        "finance",
+        "vc_pe",
+        "person:David Senra"
+      ],
+      "url": "https://bidclub.ai/episodes/why-good-ideas-die-inside-companies-karim-atiyeh",
+      "source_url": "https://www.youtube.com/watch?v=LJUTdMoCBTo"
+    },
+    {
+      "id": "bc:sequoia-s-doug-leone-his-next-monster-company-cy",
+      "slug": "sequoia-s-doug-leone-his-next-monster-company-cy",
+      "date": "2026-12-16",
+      "show_id": "sourcery",
+      "show_name": "Sourcery",
+      "title": "Sequoia’s Doug Leone on His Next Monster Company, Cyera at $20B",
+      "title_orig": "Molly O'Shea × Doug Leone × Yotam Segev",
+      "dek": "Cyera’s $1 billion raise at a $20 billion valuation backs Leone’s $100 billion or $200 billion platform ambition; hiring is the immediate constraint. AI is amplifying attacks—Segev reports “probably 10 times” as many incidents in two months—while Cyera links agents, identities and data to secure enterprise AI, even as best practices and CISO support lag.",
+      "lang": "EN",
+      "duration_min": 61,
+      "chips": [
+        "ai_software",
+        "vc_pe",
+        "person:Molly O'Shea",
+        "person:Doug Leone"
+      ],
+      "url": "https://bidclub.ai/episodes/sequoia-s-doug-leone-his-next-monster-company-cy",
+      "source_url": "https://www.youtube.com/watch?v=eWmMNjZKBiI"
+    },
+    {
+      "id": "bc:gaonengliang-2026-12-16-vol-249",
+      "slug": "gaonengliang-2026-12-16-vol-249",
+      "date": "2026-12-16",
+      "show_id": "gaonengliang",
+      "show_name": "高能量",
+      "title": "Vol.249 产业观察46｜当AI试图模拟生命：虚拟细胞从理解到设计生命的三座山峰",
+      "title_orig": "李翔 × 谢达 × 李鑫",
+      "dek": "虚拟细胞近期的价值窗口在患者分层、细胞表型设计和靶点发现，但限于基因表达足以解释或主导变化的场景。挑战赛表现约0.4，理想建模的数据或需扩大百倍、千倍；未来两年的零样本突破和临床POC，将检验泛化能力与商业落地速度。",
+      "lang": "ZH",
+      "duration_min": 83,
+      "chips": [
+        "biotech",
+        "ai_software",
+        "person:李翔",
+        "person:谢达"
+      ],
+      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-16-vol-249",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b2246e0b38cd126ac3231b4"
+    },
+    {
+      "id": "bc:harbor-became-standard-ai-agent-evals-alex-shaw",
+      "slug": "harbor-became-standard-ai-agent-evals-alex-shaw",
+      "date": "2026-12-15",
+      "show_id": "latentspace",
+      "show_name": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title_orig": "swyx × Alex Shaw",
+      "dek": "Usage signals scale: swyx cites over 600 trillion weekly tokens, while Shaw says “up to 500 trillion”; both cite $400 million in weekly spend, and the token gap remains unresolved. Harbor Hub packages evaluation into five steps, with millions of tasks and agents driving most usage; task and verifier quality remain bottlenecks as Manifest aims to automate experiment selection and curb run costs.",
+      "lang": "EN",
+      "duration_min": 57,
+      "chips": [
+        "ai_software",
+        "person:swyx",
+        "person:Alex Shaw"
+      ],
+      "url": "https://bidclub.ai/episodes/harbor-became-standard-ai-agent-evals-alex-shaw",
+      "source_url": "https://www.youtube.com/watch?v=RCHv_id4yJU"
+    },
+    {
+      "id": "bc:openai-s-gpt-6-3-astra-model-that-works-full-day",
+      "slug": "openai-s-gpt-6-3-astra-model-that-works-full-day",
+      "date": "2026-12-15",
+      "show_id": "moonshots",
+      "show_name": "Moonshots",
+      "title": "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+      "title_orig": "Peter Diamandis × Salim Ismail × Dave Blundin × Alexander Wissner-Gross × Emad Mostaque",
+      "dek": "GPT-6.3 Astra shifts competition toward sustained-work economics: Diamandis reports six productive hours on one task, while Wissner-Gross cites broad price-performance leadership. Fable 5.2 Max still leads the highest benchmark tier, and Opus 5.5 costs half as much per token. Skydive’s reported fivefold speed gain pressures software moats, while Nvidia’s proposed lifetime compute ownership could spur sovereignty-driven alternatives.",
+      "lang": "EN",
+      "duration_min": 134,
+      "chips": [
+        "ai_software",
+        "semis",
+        "equities",
+        "person:Peter Diamandis"
+      ],
+      "url": "https://bidclub.ai/episodes/openai-s-gpt-6-3-astra-model-that-works-full-day",
+      "source_url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw"
+    },
+    {
+      "id": "bc:zero-day-close-rillet-s-stephen-hedlund-agentic",
+      "slug": "zero-day-close-rillet-s-stephen-hedlund-agentic",
+      "date": "2026-12-15",
+      "show_id": "cogrev",
+      "show_name": "The Cognitive Revolution",
+      "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
+      "title_orig": "Nathan Labenz × Stephen Hedlund",
+      "dek": "Some Rillet customers already close on day one, with 99.7% of transactions posting automatically and, Labenz thinks, 87% of customers leaving fewer than 1% of entries for review. Mercor’s three-person finance team supports revenue Hedlund thinks just crossed $3 billion, while agents compress reconciliation from days to minutes or hours, bringing timely visibility to its “huge cash swings.”",
+      "lang": "EN",
+      "duration_min": 78,
+      "chips": [
+        "ai_software",
+        "person:Nathan Labenz",
+        "person:Stephen Hedlund"
+      ],
+      "url": "https://bidclub.ai/episodes/zero-day-close-rillet-s-stephen-hedlund-agentic",
+      "source_url": "https://www.youtube.com/watch?v=d9FTQ-XpCkA"
+    },
+    {
+      "id": "bc:alan-waxman-power-chips-capital-behind-ai-boom",
+      "slug": "alan-waxman-power-chips-capital-behind-ai-boom",
+      "date": "2026-12-15",
+      "show_id": "a16z",
+      "show_name": "The a16z Show",
+      "title": "Inside Sixth Street’s $43 Billion Strategy for Investing Almost Anywhere",
+      "title_orig": "Alan Waxman × David Haber",
+      "dek": "AI’s capital intensity challenges the low-price, monetize-later playbook as power constraints, debt and tighter capital supply limit growth. Waxman estimates about $200 billion of chips sit in warehouses; six-month power-delay clauses can strand construction loans when investment-grade refinancing stalls. With the strain potentially lasting through 2027–2029, maybe 2030, Sixth Street prefers selected data-center equity and application companies over credit with unclear unit economics.",
+      "lang": "EN",
+      "duration_min": 53,
+      "chips": [
+        "semis",
+        "vc_pe",
+        "other",
+        "person:Alan Waxman"
+      ],
+      "url": "https://bidclub.ai/episodes/alan-waxman-power-chips-capital-behind-ai-boom",
+      "source_url": "https://www.youtube.com/watch?v=1VSE7szTivg"
+    },
+    {
+      "id": "bc:greenoaks-thrive-sequoia-s-200m-bet-ai-security",
+      "slug": "greenoaks-thrive-sequoia-s-200m-bet-ai-security",
+      "date": "2026-12-15",
+      "show_id": "sourcery",
+      "show_name": "Sourcery",
+      "title": "Greenoaks Bets on Controlling Superintelligence | Irregular CEO",
+      "title_orig": "Molly O'Shea × Dan Lahav",
+      "dek": "Irregular’s $200 million raise at a $1.5 billion valuation backs a containment-and-control thesis, with essentially all Western frontier models passing through its systems before release. Lahav warns that offense is advancing faster than defense: cheaper vulnerability discovery can outpace fixes burdened by productivity, cost and integrity trade-offs, making the next 12–24 months potentially dangerous.",
+      "lang": "EN",
+      "duration_min": 46,
+      "chips": [
+        "ai_software",
+        "person:Molly O'Shea",
+        "person:Dan Lahav"
+      ],
+      "url": "https://bidclub.ai/episodes/greenoaks-thrive-sequoia-s-200m-bet-ai-security",
+      "source_url": "https://www.youtube.com/watch?v=AyjA4JRhgoA"
+    },
+    {
+      "id": "bc:todd-combs-learning-from-buffett-backing-anthrop",
+      "slug": "todd-combs-learning-from-buffett-backing-anthrop",
+      "date": "2026-12-15",
+      "show_id": "iltb",
+      "show_name": "Invest Like the Best",
+      "title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
+      "title_orig": "Patrick O'Shaughnessy × Todd Combs",
+      "dek": "Berkshire’s scale shrank Combs’s relevant universe from 500–1,000 companies to roughly 50, leaving even his strongest years just 200–300 basis points ahead. At JPMorgan, $10 billion of permanent capital backs later-stage private companies after proof reduces uncertainty; he preferred Anthropic at $350 billion to earlier, less certain rounds, while requiring substantial upside to justify the price.",
+      "lang": "EN",
+      "duration_min": 121,
+      "chips": [
+        "ai_software",
+        "equities",
+        "vc_pe",
+        "person:Patrick O'Shaughnessy"
+      ],
+      "url": "https://bidclub.ai/episodes/todd-combs-learning-from-buffett-backing-anthrop",
+      "source_url": "https://www.youtube.com/watch?v=YYp8i_GjTSA"
+    },
+    {
+      "id": "bc:gaonengliang-2026-12-15-vol-248",
+      "slug": "gaonengliang-2026-12-15-vol-248",
+      "date": "2026-12-15",
+      "show_id": "gaonengliang",
+      "show_name": "高能量",
+      "title": "Vol.248 访问思考者2｜对话刘海龙：出圈、网暴与舆论逻辑",
+      "title_orig": "李翔 × 李丰 × 刘海龙",
+      "dek": "传统媒体收缩不等于传播业萎缩：刘海龙称自媒体约1亿—2亿、专业主播约3000万—4000万，行业前所未有地发达。二创与低成本AI短剧释放参与和长尾需求，但平台闭环、流量激励加重治理责任，AI影响消费者的路径或更隐蔽。",
+      "lang": "ZH",
+      "duration_min": 134,
+      "chips": [
+        "consumer",
+        "ai_software",
+        "person:李翔",
+        "person:李丰"
+      ],
+      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-15-vol-248",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b20df80ee39310e2efda766"
+    },
+    {
+      "id": "bc:shanghaojin-2026-12-15",
+      "slug": "shanghaojin-2026-12-15",
+      "date": "2026-12-15",
+      "show_id": "shanghaojin",
+      "show_name": "Shanghao Jin",
+      "title": "市场概述2026年12月15日",
+      "title_orig": "Shanghao Jin",
+      "dek": "Shanghao Jin看好AI需求，但融资和电力制约CapEx；半导体约9.9—10倍估值已计入2027放缓、2028下跌20%—30%，他认为过度。2027年初流动性有限，3月19日拨款与数据中心用电限制是风险；若通胀改善、新模型打开需求且CTA近“max short”，三月或反弹。",
+      "lang": "ZH",
+      "duration_min": 34,
+      "chips": [
+        "semis",
+        "ai_software",
+        "equities",
+        "other"
+      ],
+      "url": "https://bidclub.ai/episodes/shanghaojin-2026-12-15",
+      "source_url": "https://www.youtube.com/watch?v=9YxxwEJZy_o"
+    },
+    {
+      "id": "bc:quant-s-trade-ethena-s-dat-discount-plus-why-he",
+      "slug": "quant-s-trade-ethena-s-dat-discount-plus-why-he",
+      "date": "2026-12-14",
+      "show_id": "edgepod",
+      "show_name": "The Edge Podcast",
+      "title": "A Quant's Trade on Ethena's DAT Discount (Plus: Why He Says DeFi Yield Isn't Dead) | The Thesis",
+      "title_orig": "DeFi Dad × Nomatic × Leigh Drogen",
+      "dek": "Starkiller’s long StablecoinX/short ENA-perpetual trade targets a move from roughly 0.3 to 0.7 times NAV, without requiring an ENA bull case. The extreme discount offers re-rating upside, while the ENA short has generally earned about 11% annualized funding. No mandatory buyback or dated catalyst ensures convergence, and funding can reverse as time and Ethena’s yield durability remain key risks.",
+      "lang": "EN",
+      "duration_min": 68,
+      "chips": [
+        "blockchain",
+        "equities",
+        "crypto",
+        "person:DeFi Dad"
+      ],
+      "url": "https://bidclub.ai/episodes/quant-s-trade-ethena-s-dat-discount-plus-why-he",
+      "source_url": "https://www.youtube.com/watch?v=uOXCqG-E9N4"
+    },
+    {
+      "id": "bc:reid-hoffman-ai-will-reach-rest-economy",
+      "slug": "reid-hoffman-ai-will-reach-rest-economy",
+      "date": "2026-12-14",
+      "show_id": "a16z",
+      "show_name": "The a16z Show",
+      "title": "Reid Hoffman on Where AI’s Next Great Consumer Companies Will Come From",
+      "title_orig": "Erik Torenberg × Josh Elman × Reid Hoffman",
+      "dek": "AI’s economic expansion may come through targeted bottlenecks: a plumbing business cut quote turnaround from four or five days to a one-hour service commitment, for which Hoffman would pay 10% more. Two-week app experiments raise the proof bar, while agents may weaken moats by lowering switching costs. His “cyber hurricane” warning spans “the next year plus,” with defenses lagging offense.",
+      "lang": "EN",
+      "duration_min": 60,
+      "chips": [
+        "ai_software",
+        "biotech",
+        "person:Erik Torenberg",
+        "person:Josh Elman"
+      ],
+      "url": "https://bidclub.ai/episodes/reid-hoffman-ai-will-reach-rest-economy",
+      "source_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0"
+    },
+    {
+      "id": "bc:25-companies-watch-2027-brex-ceo",
+      "slug": "25-companies-watch-2027-brex-ceo",
+      "date": "2026-12-14",
+      "show_id": "sourcery",
+      "show_name": "Sourcery",
+      "title": "25 Companies to Watch in 2027 | Brex CEO",
+      "title_orig": "Pedro Franceschi × Molly O'Shea",
+      "dek": "Capital One’s over-$5 billion acquisition gives Brex distribution into a market where 97% of businesses still use traditional providers. Brex’s five-person Logic acquisition adds agent-production infrastructure as it targets finance workflows beyond expenses over the next two to three years. Franceschi says AI capability improves as prices fall 10x yearly, while Brex 25’s growth signals leave durability and consumer monetization unresolved.",
+      "lang": "EN",
+      "duration_min": 49,
+      "chips": [
+        "finance",
+        "ai_software",
+        "vc_pe",
+        "person:Pedro Franceschi"
+      ],
+      "url": "https://bidclub.ai/episodes/25-companies-watch-2027-brex-ceo",
+      "source_url": "https://www.youtube.com/watch?v=Dh1M1ropkjg"
+    },
+    {
+      "id": "bc:20vc-inside-creandum-inner-workings-europe-s-lea",
+      "slug": "20vc-inside-creandum-inner-workings-europe-s-lea",
+      "date": "2026-12-14",
+      "show_id": "20vc",
+      "show_name": "20VC",
+      "title": "Inside Creandum with Peter Specht: tripling is no longer enough",
+      "title_orig": "Harry Stebbings × Peter Specht",
+      "dek": "Peter Specht says the top-fund bar for early-stage companies now requires ARR growth from $0 to $5 million–$10 million, not merely tripling. As AI weakens moats, capital can accelerate distribution and hiring, but similarly funded rivals make execution decisive and may trigger a marketing-dollar war. He calls tranched rounds “a bit of a Ponzi scheme,” yet expects abundant capital and fast follow-on rounds to continue.",
+      "lang": "EN",
+      "duration_min": 57,
+      "chips": [
+        "ai_software",
+        "vc_pe",
+        "person:Harry Stebbings",
+        "person:Peter Specht"
+      ],
+      "url": "https://bidclub.ai/episodes/20vc-inside-creandum-inner-workings-europe-s-lea",
+      "source_url": "https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht"
+    },
+    {
+      "id": "bc:member-xiaoyuzhou-bd4b102ec2ce759e7db6",
+      "slug": "member-xiaoyuzhou-bd4b102ec2ce759e7db6",
+      "date": "2026-12-13",
+      "show_id": "member-xiaoyuzhou-bd4b102ec2ce759e7db6",
+      "show_name": "投资实战派",
+      "title": "E216 AI引领人类进入文明新纪元 | 对谈AI前沿从业者唐飞虎（小岛美奈子）",
+      "title_orig": "唐飞虎 × 吕嵩 × 大卫",
+      "dek": "前沿模型可帮助专家产生新想法，但盲从错误建议也可能削弱判断力。中国模型近期受算力约束，追赶前沿的差距扩大；持续训练投入与短期体验、利润之间的取舍仍是关键。",
+      "lang": "ZH",
+      "duration_min": 58,
+      "chips": [
+        "ai_software",
+        "person:唐飞虎",
+        "person:吕嵩",
+        "person:大卫"
+      ],
+      "url": "https://bidclub.ai/episodes/member-xiaoyuzhou-bd4b102ec2ce759e7db6",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b1ebeb01cf81347ed905b77"
+    },
+    {
+      "id": "bc:silicon-valley-is-reward-hacking-jessy-huang",
+      "slug": "silicon-valley-is-reward-hacking-jessy-huang",
+      "date": "2026-12-13",
+      "show_id": "latentspace",
+      "show_name": "Latent Space",
+      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+      "title_orig": "swyx × Jessy Huang",
+      "dek": "Huang says financing can reward traction before demand: a post annualized a $3 million, two-week lab order to roughly $80 million; swyx would call it “fraud,” though disagreement remains. Character.AI’s 12 million users do not fix unit economics Huang says fail, making cash collection key. Vertical AI may yield durable profits, Huang says, but production reliability remains a bottleneck her formal-verification work targets.",
+      "lang": "EN",
+      "duration_min": 33,
+      "chips": [
+        "ai_software",
+        "vc_pe",
+        "person:swyx",
+        "person:Jessy Huang"
+      ],
+      "url": "https://bidclub.ai/episodes/silicon-valley-is-reward-hacking-jessy-huang",
+      "source_url": "https://www.youtube.com/watch?v=c6005rsvdAg"
+    },
+    {
+      "id": "bc:shizilukou-2026-12-13-openai-anthropic",
+      "slug": "shizilukou-2026-12-13-openai-anthropic",
+      "date": "2026-12-13",
+      "show_id": "shizilukou",
+      "show_name": "十字路口Crossing",
+      "title": "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润",
+      "title_orig": "Koji × 戴嘉润",
+      "dek": "戴嘉润称，PQC迁移目标已从可能的2029—2030年提前至2027年，但弱化版ECC报道不足以证明RSA-2048失守。攻击成本下降与智能体扩张推高运行时管控需求；按智能体数量或流量收费仍待采用规模、接入成本验证，他并判断国民级服务阶段性宕机概率“还挺高”。",
+      "lang": "ZH",
+      "duration_min": 64,
+      "chips": [
+        "ai_software",
+        "person:Koji",
+        "person:戴嘉润"
+      ],
+      "url": "https://bidclub.ai/episodes/shizilukou-2026-12-13-openai-anthropic",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960"
     }
   ]
 }
