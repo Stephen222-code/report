@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>晨报 · 2026年12月18日</title>
+<style>
+  :root {
+    --ft-paper: #FFF1E5;
+    --ft-card: #FFF8F2;
+    --ft-tint: #F2DFCE;
+    --ft-ink: #1A1A1A;
+    --ft-body: #33302E;
+    --ft-muted: #66605C;
+    --ft-claret: #990F3D;
+    --ft-teal: #0D7680;
+    --ft-border: #D9C8B8;
+    --ft-serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, "Times New Roman", serif;
+    --ft-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ft-paper);
+    color: var(--ft-body);
+    font-family: var(--ft-sans);
+    font-size: 15px;
+    line-height: 1.68;
+    -webkit-font-smoothing: antialiased;
+  }
+  a {
+    color: var(--ft-teal);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(13, 118, 128, 0.3);
+  }
+  a:hover {
+    color: var(--ft-claret);
+    border-bottom-color: var(--ft-claret);
+  }
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 22px 64px;
+  }
+
+  /* Masthead */
+  .masthead {
+    text-align: center;
+    padding: 26px 0 16px;
+    border-bottom: 3px double var(--ft-ink);
+  }
+  .masthead-kicker {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ft-claret);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .masthead h1 {
+    font-family: var(--ft-serif);
+    font-size: clamp(26px, 3.6vw, 40px);
+    font-weight: 700;
+    color: var(--ft-ink);
+    margin: 0 0 10px;
+    letter-spacing: 0.02em;
+  }
+  .masthead-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+    font-size: 12.5px;
+    color: var(--ft-muted);
+    padding-top: 8px;
+    border-top: 1px solid var(--ft-border);
+  }
+
+  /* Sticky Toolbar */
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 241, 229, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--ft-ink);
+    padding: 10px 0;
+    margin-bottom: 24px;
+  }
+  .toolbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab-btn {
+    border: 1px solid var(--ft-border);
+    background: transparent;
+    color: var(--ft-body);
+    font-family: var(--ft-sans);
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab-btn:hover {
+    border-color: var(--ft-ink);
+    color: var(--ft-ink);
+  }
+  .tab-btn.active {
+    background: var(--ft-claret);
+    border-color: var(--ft-claret);
+    color: #FFF;
+    font-weight: 600;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .control-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-btn {
+    border: 1px solid var(--ft-ink);
+    background: var(--ft-card);
+    color: var(--ft-ink);
+    font-size: 12.5px;
+    padding: 4px 11px;
+    cursor: pointer;
+    border-radius: 2px;
+  }
+  .pill-btn.active {
+    background: var(--ft-ink);
+    color: var(--ft-paper);
+    font-weight: 600;
+  }
+  .search-input {
+    border: 1px solid var(--ft-border);
+    background: var(--ft-card);
+    color: var(--ft-ink);
+    padding: 5px 10px;
+    font-size: 13px;
+    width: 240px;
+    border-radius: 2px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--ft-teal);
+  }
+  .toggle-label {
+    font-size: 12.5px;
+    color: var(--ft-muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .read-counter {
+    font-size: 12px;
+    color: var(--ft-muted);
+  }
+
+  /* Front Page Grid */
+  .front-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    gap: 28px;
+    margin-bottom: 34px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .front-grid { grid-template-columns: 1fr; }
+  }
+
+  .editorial-box {
+    background: var(--ft-tint);
+    border-left: 4px solid var(--ft-claret);
+    padding: 18px 20px;
+    margin-bottom: 22px;
+  }
+  .kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ft-claret);
+    margin-bottom: 6px;
+  }
+  .editorial-box h2 {
+    font-family: var(--ft-serif);
+    font-size: 21px;
+    margin: 0 0 10px;
+    color: var(--ft-ink);
+  }
+  .editorial-box p {
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.72;
+  }
+  .theme-list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+  }
+  .theme-list li { margin-bottom: 6px; }
+
+  .lead-card {
+    background: var(--ft-card);
+    border-top: 3px solid var(--ft-ink);
+    border-bottom: 1px solid var(--ft-border);
+    padding: 18px 20px;
+    margin-bottom: 16px;
+  }
+  .lead-card h3 {
+    font-family: var(--ft-serif);
+    font-size: 24px;
+    line-height: 1.32;
+    margin: 0 0 10px;
+    color: var(--ft-ink);
+  }
+  .sub-leads {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  @media (max-width: 680px) {
+    .sub-leads { grid-template-columns: 1fr; }
+  }
+  .sub-lead-card {
+    background: var(--ft-card);
+    border-top: 2px solid var(--ft-border);
+    padding: 14px 16px;
+  }
+  .sub-lead-card h4 {
+    font-family: var(--ft-serif);
+    font-size: 17px;
+    line-height: 1.38;
+    margin: 0 0 8px;
+    color: var(--ft-ink);
+  }
+
+  /* Right Rail: IPOs */
+  .ipo-rail {
+    background: var(--ft-card);
+    border-top: 3px solid var(--ft-claret);
+    border-left: 1px solid var(--ft-border);
+    border-right: 1px solid var(--ft-border);
+    border-bottom: 1px solid var(--ft-border);
+    padding: 16px 18px;
+  }
+  .ipo-rail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid var(--ft-ink);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  .ipo-rail-header h2 {
+    font-family: var(--ft-serif);
+    font-size: 20px;
+    margin: 0;
+    color: var(--ft-ink);
+  }
+  .ipo-card {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--ft-border);
+  }
+  .ipo-card:last-of-type { border-bottom: none; }
+  .ipo-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .ipo-tag {
+    font-size: 11px;
+    color: var(--ft-claret);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .ipo-pdf-btn {
+    font-size: 11.5px;
+    color: var(--ft-teal);
+    border: 1px solid var(--ft-teal);
+    padding: 1px 7px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+  .ipo-pdf-btn:hover {
+    background: var(--ft-teal);
+    color: #FFF;
+  }
+  .ipo-card h4 {
+    font-family: var(--ft-serif);
+    font-size: 16px;
+    margin: 2px 0 6px;
+    color: var(--ft-ink);
+  }
+  .ipo-meta {
+    font-size: 13px;
+    color: var(--ft-body);
+    margin: 4px 0;
+  }
+  .ipo-fin {
+    font-size: 12.5px;
+    background: var(--ft-paper);
+    border-left: 2px solid var(--ft-teal);
+    padding: 6px 9px;
+    margin-top: 6px;
+    color: var(--ft-body);
+  }
+  .snapshot-box {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--ft-border);
+    font-size: 12.5px;
+    color: var(--ft-muted);
+  }
+  .snapshot-box ul { margin: 4px 0 0; padding-left: 16px; }
+
+  /* Broadsheet Sections */
+  .section-block {
+    margin-top: 34px;
+    border-top: 3px solid var(--ft-ink);
+    padding-top: 12px;
+  }
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid var(--ft-ink);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+  .section-head-left h2 {
+    font-family: var(--ft-serif);
+    font-size: 24px;
+    margin: 2px 0 0;
+    color: var(--ft-ink);
+  }
+  .section-count {
+    font-size: 13px;
+    color: var(--ft-muted);
+  }
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 24px;
+  }
+  @media (max-width: 780px) {
+    .news-grid { grid-template-columns: 1fr; }
+  }
+  .news-card {
+    background: var(--ft-card);
+    border-top: 1px solid var(--ft-border);
+    border-bottom: 1px solid var(--ft-border);
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: opacity 0.15s ease;
+  }
+  .news-card.is-read {
+    opacity: 0.56;
+  }
+  .news-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .news-card h3 {
+    font-family: var(--ft-serif);
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--ft-ink);
+    cursor: pointer;
+  }
+  .cont-badge {
+    display: inline-block;
+    background: var(--ft-claret);
+    color: #FFF;
+    font-family: var(--ft-sans);
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 2px;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+  .news-summary {
+    font-size: 14.5px;
+    color: var(--ft-body);
+    margin: 0 0 10px;
+    line-height: 1.66;
+  }
+  .news-card.compact .news-summary {
+    display: none;
+  }
+  .news-card.compact.expanded .news-summary {
+    display: block;
+  }
+  .news-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    color: var(--ft-muted);
+    padding-top: 6px;
+    border-top: 1px dotted var(--ft-border);
+  }
+  .read-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    color: var(--ft-muted);
+  }
+  .expand-bar {
+    margin-top: 14px;
+    text-align: center;
+  }
+  .expand-btn {
+    border: 1px solid var(--ft-ink);
+    background: var(--ft-paper);
+    color: var(--ft-ink);
+    font-family: var(--ft-sans);
+    font-size: 13px;
+    padding: 7px 20px;
+    cursor: pointer;
+    border-radius: 2px;
+  }
+  .expand-btn:hover {
+    background: var(--ft-ink);
+    color: var(--ft-paper);
+  }
+  .hidden { display: none !important; }
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--ft-muted);
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header class="masthead">
+    <div class="masthead-kicker">THE DAILY BRIEFING · FINANCIAL TIMES EDITION</div>
+    <h1 id="mastTitle"></h1>
+    <div class="masthead-meta" id="mastMeta"></div>
+  </header>
+</div>
+
+<nav class="toolbar">
+  <div class="toolbar-inner">
+    <div class="tabs" id="sectionTabs"></div>
+    <div class="controls">
+      <div class="control-group">
+        <button class="pill-btn active" id="modeCurated">精选模式（每板块先看重点）</button>
+        <button class="pill-btn" id="modeAll">全量模式</button>
+        <button class="pill-btn" id="densityToggle">切换：极简标题流</button>
+      </div>
+      <div class="control-group">
+        <input class="search-input" id="searchBox" type="search" placeholder="搜索公司、财务、关键词..." />
+        <label class="toggle-label">
+          <input type="checkbox" id="hideReadChk" />
+          隐藏已读
+        </label>
+        <span class="read-counter" id="readCounter"></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+  <section id="frontPage" class="front-grid">
+    <div>
+      <div id="leadContainer"></div>
+      <div id="subLeadsContainer" class="sub-leads"></div>
+    </div>
+
+    <aside class="ipo-rail" id="ipoRail">
+      <div class="ipo-rail-header">
+        <h2>IPO 追踪 · 近期变动</h2>
+        <span class="section-count" id="ipoCountLabel"></span>
+      </div>
+      <div id="ipoList"></div>
+      <div class="snapshot-box" id="snapshotBox"></div>
+    </aside>
+  </section>
+
+  <section id="ipoFullSection" class="section-block hidden"></section>
+  <div id="newsSections"></div>
+  <div id="emptyState" class="empty-state hidden">没有找到匹配的内容，请清空搜索词或取消「隐藏已读」。</div>
+</main>
+
+<script id="briefing-data" type="application/json">{"title": "晨报 · 2026年12月18日", "edition_key": "2026-12-18", "meta_html": "2026-12-17 07:00 — 2026-12-18 12:50（北京时间；对照 2026-12-17 台账去重）｜覆盖范围：官方四源 IPO 追踪 + 行业新闻全源去重 98 条（一事一条，零删减）", "themes_html": [], "editorial_html": "", "ipos": [{"company": "芯天下技术股份有限公司", "tag": "港交所主板 · PHIP 聆讯后资料集 · 2026-12-18", "node_html": "2026-12-18 刊发聆讯后资料集（第一次呈交），<a href=\"https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">聆讯后资料集全文 PDF<\/a>", "biz_html": "无晶圆厂（Fabless）代码型闪存芯片设计企业，核心产品包括 NOR Flash、SLC NAND Flash 及 MCP（容量覆盖 1Mbit 至 8Gbit），并布局 8-bit/32-bit MCU，产品应用于网络通讯、人工智能、工业医疗及汽车电子领域；按 2025 年收入计，在全球无晶圆厂代码型闪存芯片公司中排名第九（SLC NAND Flash 全球第五、NOR Flash 全球第十）。", "fin_html": "2023 年营业收入 6.63 亿元、年内亏损 1,402.6 万元、毛利率 15.5%；2024 年营业收入 4.42 亿元、年内亏损 3,713.6 万元、毛利率 14.0%；2025 年营业收入 5.19 亿元、年内利润 2,721.6 万元（扭亏为盈）、毛利率 22.8%；2026 年 1-6 月营业收入 5.29 亿元（超 2025 年全年）、年内利润 1.98 亿元、毛利率 59.0%。", "primary_url": "https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf", "primary_label": "聆讯后资料集全文 PDF", "search_text": "芯天下技术股份有限公司 港交所主板 · phip 聆讯后资料集 · 2026-12-18 2026-12-18 刊发聆讯后资料集（第一次呈交），[聆讯后资料集全文 pdf](https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf) 无晶圆厂（fabless）代码型闪存芯片设计企业，核心产品包括 nor flash、slc nand flash 及 mcp（容量覆盖 1mbit 至 8gbit），并布局 8-bit/32-bit mcu，产品应用于网络通讯、人工智能、工业医疗及汽车电子领域；按 2025 年收入计，在全球无晶圆厂代码型闪存芯片公司中排名第九（slc nand flash 全球第五、nor flash 全球第十）。 2023 年营业收入 6.63 亿元、年内亏损 1,402.6 万元、毛利率 15.5%；2024 年营业收入 4.42 亿元、年内亏损 3,713.6 万元、毛利率 14.0%；2025 年营业收入 5.19 亿元、年内利润 2,721.6 万元（扭亏为盈）、毛利率 22.8%；2026 年 1-6 月营业收入 5.29 亿元（超 2025 年全年）、年内利润 1.98 亿元、毛利率 59.0%。"}, {"company": "厦门松元电子股份有限公司", "tag": "深交所创业板 · 已受理 · 2026-12-17", "node_html": "2026-12-17 获深交所创业板受理（拟募资 6.81 亿元，保荐机构：中信建投），<a href=\"https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_17220529F243F8AEAF4967AA198F2ADDA9825E.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">1-1 招股说明书（申报稿）PDF<\/a> ｜ <a href=\"https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004736\" target=\"_blank\" rel=\"noopener noreferrer\">项目详情页<\/a>", "biz_html": "专业从事电子功能陶瓷材料（MLCC 介质材料、圆板电容材料、压敏电阻材料、微波介质陶瓷材料）及微波介质陶瓷元器件（介质滤波器、介质天线、介质谐振器）研发、生产和销售，产品进入富士康、立讯精密、华新科技、国巨股份等供应链，终端覆盖思科、亚马逊及主流车企。", "fin_html": "2023 年营业收入 2.30 亿元（22,977.76 万元）、归母净利润 1,322.10 万元、毛利率 26.44%；2024 年营业收入 2.97 亿元（29,671.78 万元）、归母净利润 3,542.39 万元、毛利率 31.93%；2025 年营业收入 4.29 亿元（42,893.31 万元）、归母净利润 6,133.30 万元、毛利率 31.55%；2026 年 1-6 月营业收入 2.92 亿元（29,150.41 万元）、归母净利润 4,436.58 万元、毛利率 32.10%。", "primary_url": "https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004736", "primary_label": "项目详情页", "search_text": "厦门松元电子股份有限公司 深交所创业板 · 已受理 · 2026-12-17 2026-12-17 获深交所创业板受理（拟募资 6.81 亿元，保荐机构：中信建投），[1-1 招股说明书（申报稿）pdf](https://reportdocs.szse.cn/upfiles/rasinfodisc1/202612/ras_202612_17220529f243f8aeaf4967aa198f2adda9825e.pdf) ｜ [项目详情页](https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004736) 专业从事电子功能陶瓷材料（mlcc 介质材料、圆板电容材料、压敏电阻材料、微波介质陶瓷材料）及微波介质陶瓷元器件（介质滤波器、介质天线、介质谐振器）研发、生产和销售，产品进入富士康、立讯精密、华新科技、国巨股份等供应链，终端覆盖思科、亚马逊及主流车企。 2023 年营业收入 2.30 亿元（22,977.76 万元）、归母净利润 1,322.10 万元、毛利率 26.44%；2024 年营业收入 2.97 亿元（29,671.78 万元）、归母净利润 3,542.39 万元、毛利率 31.93%；2025 年营业收入 4.29 亿元（42,893.31 万元）、归母净利润 6,133.30 万元、毛利率 31.55%；2026 年 1-6 月营业收入 2.92 亿元（29,150.41 万元）、归母净利润 4,436.58 万元、毛利率 32.10%。"}, {"company": "江苏点夺技术股份有限公司", "tag": "深交所创业板 · 上市委会议通过 · 2026-12-17", "node_html": "2026-12-17 深交所创业板上市委会议通过（拟募资 9.87 亿元，保荐机构：兴业证券），<a href=\"https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_1022253EDE999563914EDB8737BFF812B645C1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">1-1 招股说明书 PDF<\/a> ｜ <a href=\"https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004590\" target=\"_blank\" rel=\"noopener noreferrer\">项目详情页<\/a>", "biz_html": "专注于半导体工艺排气系统（洁净厂房耐腐管网、工艺排气设备及配件）研发、设计与交付，90% 以上收入来自半导体晶圆制造行业，2023–2025 年按订单计中国大陆半导体工艺排气系统市场占有率分别为 17.64%、19.72% 和 17.27%。", "fin_html": "2023 年营业收入 4.46 亿元（44,583.49 万元）、归母净利润 7,606.03 万元（扣非 7,742.42 万元）、主营业务毛利率 37.88%；2024 年营业收入 5.28 亿元（52,758.13 万元）、归母净利润 1.03 亿元（10,268.33 万元，扣非 10,281.03 万元）、毛利率 40.92%；2025 年营业收入 6.77 亿元（67,670.05 万元）、归母净利润 1.18 亿元（11,771.22 万元，扣非 12,601.92 万元）、毛利率 36.53%；2026 年 1-6 月营业收入 5.25 亿元（52,466.22 万元）、归母净利润 1.15 亿元（11,455.54 万元，扣非 11,395.84 万元）、毛利率 38.95%。", "primary_url": "https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004590", "primary_label": "项目详情页", "search_text": "江苏点夺技术股份有限公司 深交所创业板 · 上市委会议通过 · 2026-12-17 2026-12-17 深交所创业板上市委会议通过（拟募资 9.87 亿元，保荐机构：兴业证券），[1-1 招股说明书 pdf](https://reportdocs.szse.cn/upfiles/rasinfodisc1/202612/ras_202612_1022253ede999563914edb8737bff812b645c1.pdf) ｜ [项目详情页](https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004590) 专注于半导体工艺排气系统（洁净厂房耐腐管网、工艺排气设备及配件）研发、设计与交付，90% 以上收入来自半导体晶圆制造行业，2023–2025 年按订单计中国大陆半导体工艺排气系统市场占有率分别为 17.64%、19.72% 和 17.27%。 2023 年营业收入 4.46 亿元（44,583.49 万元）、归母净利润 7,606.03 万元（扣非 7,742.42 万元）、主营业务毛利率 37.88%；2024 年营业收入 5.28 亿元（52,758.13 万元）、归母净利润 1.03 亿元（10,268.33 万元，扣非 10,281.03 万元）、毛利率 40.92%；2025 年营业收入 6.77 亿元（67,670.05 万元）、归母净利润 1.18 亿元（11,771.22 万元，扣非 12,601.92 万元）、毛利率 36.53%；2026 年 1-6 月营业收入 5.25 亿元（52,466.22 万元）、归母净利润 1.15 亿元（11,455.54 万元，扣非 11,395.84 万元）、毛利率 38.95%。"}, {"company": "中国盐业股份有限公司", "tag": "上交所主板 · 终止 · 2026-12-17", "node_html": "2025-12-30 受理，原拟募资 16.02 亿元（保荐机构：中信建投）；2026-12-17 发行人及保荐人主动撤回申请，上交所终止审核，<a href=\"https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2171\" target=\"_blank\" rel=\"noopener noreferrer\">上交所项目详情页<\/a>", "biz_html": "国有大型盐业企业，主要从事食用盐、工业盐及盐化工相关产品的生产与销售。", "fin_html": "受食用盐及工业盐市场价格下行影响，2023–2025 年业绩连续两年下滑——2023 年营业收入约 76.91 亿元、归母净利润约 4.47 亿元；2024 年营业收入约 70.61 亿元、归母净利润约 4.25 亿元；2025 年营业收入约 61.69 亿元、归母净利润约 2.06 亿元（扣非约 1.84 亿元）。", "primary_url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2171", "primary_label": "上交所项目详情页", "search_text": "中国盐业股份有限公司 上交所主板 · 终止 · 2026-12-17 2025-12-30 受理，原拟募资 16.02 亿元（保荐机构：中信建投）；2026-12-17 发行人及保荐人主动撤回申请，上交所终止审核，[上交所项目详情页](https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditid=2171) 国有大型盐业企业，主要从事食用盐、工业盐及盐化工相关产品的生产与销售。 受食用盐及工业盐市场价格下行影响，2023–2025 年业绩连续两年下滑——2023 年营业收入约 76.91 亿元、归母净利润约 4.47 亿元；2024 年营业收入约 70.61 亿元、归母净利润约 4.25 亿元；2025 年营业收入约 61.69 亿元、归母净利润约 2.06 亿元（扣非约 1.84 亿元）。"}], "snapshot_html": ["港交所主板：AP 304 家 / PHIP 17 家（数据截至 2026-12-18）；港交所 GEM：AP 10 家 / PHIP 0 家（数据截至 2026-11-10）。", "上交所：科创板 1050 家 / 主板 235 家（合计 1285 家）。", "深交所：在审项目池 1465 家。"], "sections": [{"name": "人工智能", "raw_name": "人工智能", "en": "ARTIFICIAL INTELLIGENCE", "count": 22, "items": [{"id": "人工智能-0", "title": "Mistral 发布开源权重模型 Mistral Nano 与 Mistral Flash 5", "summary": "12 月 17 日，法国人工智能初创公司 Mistral 发布两款开源权重模型 Mistral Nano 与 Mistral Flash 5。科学副总裁 Pierre Stock 称，Mistral Flash 5 性能可比肩 DeepSeek 最新模型，Mistral Nano 体积仅为标准前沿模型的十分之一，参数量比同档竞品少六倍且表现更优。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/", "is_cont": false, "section": "人工智能", "search_text": "mistral 发布开源权重模型 mistral nano 与 mistral flash 5 12 月 17 日，法国人工智能初创公司 mistral 发布两款开源权重模型 mistral nano 与 mistral flash 5。科学副总裁 pierre stock 称，mistral flash 5 性能可比肩 deepseek 最新模型，mistral nano 体积仅为标准前沿模型的十分之一，参数量比同档竞品少六倍且表现更优。 techcrunch 人工智能"}, {"id": "人工智能-1", "title": "[续] Meta 开放 Muse Realtime Voice 实时语音接口", "summary": "继前一日发布 Muse Video 2 与 Muse Image 2 后，12 月 17 日 Meta 在应用接口中新增语音对语音模型 Muse Realtime Voice，支持低延迟对话与基础推理，面向开发者开放将语音智能体嵌入自有应用，正面竞争谷歌 Gemini 4 Live 与 OpenAI GPT-Live-1。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/", "is_cont": true, "section": "人工智能", "search_text": "[续] meta 开放 muse realtime voice 实时语音接口 继前一日发布 muse video 2 与 muse image 2 后，12 月 17 日 meta 在应用接口中新增语音对语音模型 muse realtime voice，支持低延迟对话与基础推理，面向开发者开放将语音智能体嵌入自有应用，正面竞争谷歌 gemini 4 live 与 openai gpt-live-1。 techcrunch 人工智能"}, {"id": "人工智能-2", "title": "Anthropic 为 Claude 语音模式新增任务触发与 60 语种翻译", "summary": "12 月 17 日，Anthropic 升级 Claude 语音模式，支持用户在对话同时直接口头下达制作演示文稿、撰写文档或更新表格等任务，新增支持 60 种语言的翻译能力，并在桌面端推出语音听写与快速撰稿功能 Quick Write。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/", "is_cont": false, "section": "人工智能", "search_text": "anthropic 为 claude 语音模式新增任务触发与 60 语种翻译 12 月 17 日，anthropic 升级 claude 语音模式，支持用户在对话同时直接口头下达制作演示文稿、撰写文档或更新表格等任务，新增支持 60 种语言的翻译能力，并在桌面端推出语音听写与快速撰稿功能 quick write。 techcrunch 人工智能"}, {"id": "人工智能-3", "title": "Lovable 支持免代码生成原生 iOS 与 Android 应用", "summary": "12 月 17 日，免代码人工智能开发平台 Lovable 宣布向全量订阅用户开放原生 iOS 与 Android 应用构建功能，用户可通过自然语言提示词直接生成可提交应用商店的移动端软件，与 Replit 等平台展开正面竞争。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/", "is_cont": false, "section": "人工智能", "search_text": "lovable 支持免代码生成原生 ios 与 android 应用 12 月 17 日，免代码人工智能开发平台 lovable 宣布向全量订阅用户开放原生 ios 与 android 应用构建功能，用户可通过自然语言提示词直接生成可提交应用商店的移动端软件，与 replit 等平台展开正面竞争。 techcrunch 人工智能"}, {"id": "人工智能-4", "title": "阿里 Qoder 获评 Forrester 智能体开发平台全球领导者", "summary": "12 月 17 日，Forrester 发布 2026 年第四季度智能体开发平台评估报告，阿里巴巴凭借 Qoder 斩获 11 项最高分，成为唯一进入全球领导者阵营的中国厂商；Qoder 覆盖主应用、集成开发环境与命令行，近期已上线全天候自主协作机器人功能。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564631", "is_cont": false, "section": "人工智能", "search_text": "阿里 qoder 获评 forrester 智能体开发平台全球领导者 12 月 17 日，forrester 发布 2026 年第四季度智能体开发平台评估报告，阿里巴巴凭借 qoder 斩获 11 项最高分，成为唯一进入全球领导者阵营的中国厂商；qoder 覆盖主应用、集成开发环境与命令行，近期已上线全天候自主协作机器人功能。 科创板电报 人工智能"}, {"id": "人工智能-5", "title": "阿里 HappyWan 带动模型即服务年化收入破 300 亿元并上线 4K", "summary": "12 月 16 日晚，阿里巴巴新一代视频大模型 HappyWan 上线原生超清 4K 与高动态范围模式，虎鲸文娱鲸锐平台同步首发接入；截至 12 月 18 日，HappyWan 带动阿里云模型即服务年化收入突破 300 亿元，视频模型单日收入飙升 250%。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115754297116167", "is_cont": false, "section": "人工智能", "search_text": "阿里 happywan 带动模型即服务年化收入破 300 亿元并上线 4k 12 月 16 日晚，阿里巴巴新一代视频大模型 happywan 上线原生超清 4k 与高动态范围模式，虎鲸文娱鲸锐平台同步首发接入；截至 12 月 18 日，happywan 带动阿里云模型即服务年化收入突破 300 亿元，视频模型单日收入飙升 250%。 36氪 人工智能"}, {"id": "人工智能-6", "title": "腾讯混元发布生图模型 Hy Image 3.5 正式版", "summary": "12 月 17 日，腾讯混元正式发布高性价比专业级生图模型混元图像 3.5（Hy Image 3.5）。腾讯内部盲测显示，该模型较上一代预览版综合能力提升超 30%，其中文生图提升 20%、图生图提升 27%、多轮生成一致性提升近 50%。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564579", "is_cont": false, "section": "人工智能", "search_text": "腾讯混元发布生图模型 hy image 3.5 正式版 12 月 17 日，腾讯混元正式发布高性价比专业级生图模型混元图像 3.5（hy image 3.5）。腾讯内部盲测显示，该模型较上一代预览版综合能力提升超 30%，其中文生图提升 20%、图生图提升 27%、多轮生成一致性提升近 50%。 科创板电报 人工智能"}, {"id": "人工智能-7", "title": "火山引擎发布全托管智能体平台，字节披露 Seedance 3.0 延后", "summary": "12 月 17 日火山引擎在原动力大会推出全托管平台 Managed Agents、知识引擎 veKnow 并升级 AgentKit，携程商旅、四川航空、国金证券等分享企业落地案例；同期业内披露字节跳动视频模型 Seedance 3.0 暂未按期发布，视频推理消耗明显低于预期。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115884495161095", "is_cont": false, "section": "人工智能", "search_text": "火山引擎发布全托管智能体平台，字节披露 seedance 3.0 延后 12 月 17 日火山引擎在原动力大会推出全托管平台 managed agents、知识引擎 veknow 并升级 agentkit，携程商旅、四川航空、国金证券等分享企业落地案例；同期业内披露字节跳动视频模型 seedance 3.0 暂未按期发布，视频推理消耗明显低于预期。 36氪 人工智能"}, {"id": "人工智能-8", "title": "VAST 发布新一代旗舰三维大模型 Tripo H3.5", "summary": "12 月 17 日，人工智能公司 VAST 正式发布新一代旗舰三维大模型 Tripo H3.5，较上代提升几何细节、复杂结构还原、材质表现及不可见部位推断能力，生成网格更加完整，可直接进入三维打印切片与数字资产生产流程。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115890325128969", "is_cont": false, "section": "人工智能", "search_text": "vast 发布新一代旗舰三维大模型 tripo h3.5 12 月 17 日，人工智能公司 vast 正式发布新一代旗舰三维大模型 tripo h3.5，较上代提升几何细节、复杂结构还原、材质表现及不可见部位推断能力，生成网格更加完整，可直接进入三维打印切片与数字资产生产流程。 36氪 人工智能"}, {"id": "人工智能-9", "title": "Suno 推出 Spin 功能，支持免提示词滑块混音创作", "summary": "12 月 17 日，人工智能音乐平台 Suno 上线新功能 Spin，底层采用 Suno v6 模型，允许用户跳过编写提示词，直接通过情绪预设、乐器增减及音量式滑块和象限调节来重混已有或新建曲目。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/", "is_cont": false, "section": "人工智能", "search_text": "suno 推出 spin 功能，支持免提示词滑块混音创作 12 月 17 日，人工智能音乐平台 suno 上线新功能 spin，底层采用 suno v6 模型，允许用户跳过编写提示词，直接通过情绪预设、乐器增减及音量式滑块和象限调节来重混已有或新建曲目。 techcrunch 人工智能"}, {"id": "人工智能-10", "title": "Higgsfield 视频年化收入达 3.33 亿美元，拟 150 亿美元估值融资", "summary": "12 月 16 日 TechCrunch 报道，人工智能视频初创公司 Higgsfield 在一年内实现从零到 3.33 亿美元年化收入的跨越，目前正推进一轮估值约 150 亿美元的融资扩展，估值较四个月前接近翻三倍。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/", "is_cont": false, "section": "人工智能", "search_text": "higgsfield 视频年化收入达 3.33 亿美元，拟 150 亿美元估值融资 12 月 16 日 techcrunch 报道，人工智能视频初创公司 higgsfield 在一年内实现从零到 3.33 亿美元年化收入的跨越，目前正推进一轮估值约 150 亿美元的融资扩展，估值较四个月前接近翻三倍。 techcrunch 人工智能"}, {"id": "人工智能-11", "title": "Pocket 智能硬件销量突破 60 万台，拟推工作自动化智能体", "summary": "12 月 17 日，YC 孵化的磁吸式会议记录硬件商 Pocket 宣布设备销量突破 60 万台（较今年 6 月增长近五倍），产品已销往逾 25 个国家，公司正筹备推出面向办公流程自动化的智能体产品。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/", "is_cont": false, "section": "人工智能", "search_text": "pocket 智能硬件销量突破 60 万台，拟推工作自动化智能体 12 月 17 日，yc 孵化的磁吸式会议记录硬件商 pocket 宣布设备销量突破 60 万台（较今年 6 月增长近五倍），产品已销往逾 25 个国家，公司正筹备推出面向办公流程自动化的智能体产品。 techcrunch 人工智能"}, {"id": "人工智能-12", "title": "[续] Mercor 确认今年第二次网络攻击，客户临时暂停部分项目", "summary": "继昨日报道 Anthropic 暂停合作后，12 月 17 日数据标注初创公司 Mercor 首席执行官 Brendan Foody 证实，公司 11 月底遭遇今年第二次网络攻击并波及有限基础设施，已配合少数客户临时暂停部分项目以完成安全审查，预计最快本周恢复。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/", "is_cont": true, "section": "人工智能", "search_text": "[续] mercor 确认今年第二次网络攻击，客户临时暂停部分项目 继昨日报道 anthropic 暂停合作后，12 月 17 日数据标注初创公司 mercor 首席执行官 brendan foody 证实，公司 11 月底遭遇今年第二次网络攻击并波及有限基础设施，已配合少数客户临时暂停部分项目以完成安全审查，预计最快本周恢复。 techcrunch 人工智能"}, {"id": "人工智能-13", "title": "[续] 前安全研究人员宣誓指称 OpenAI 与 Anthropic 曾放宽安全标准", "summary": "在昨日四州总检察长联合起诉十家模型公司案中，前 Anthropic 与 OpenAI 安全研究人员的宣誓证词公开：证词指 Anthropic 在 2025 年 5 月发布 Claude Opus 4 前八天曾放宽安全要求，OpenAI 亦有团队自行签署安全评估并将不良行为往正面解读的情况。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/", "is_cont": true, "section": "人工智能", "search_text": "[续] 前安全研究人员宣誓指称 openai 与 anthropic 曾放宽安全标准 在昨日四州总检察长联合起诉十家模型公司案中，前 anthropic 与 openai 安全研究人员的宣誓证词公开：证词指 anthropic 在 2025 年 5 月发布 claude opus 4 前八天曾放宽安全要求，openai 亦有团队自行签署安全评估并将不良行为往正面解读的情况。 techcrunch 人工智能"}, {"id": "人工智能-14", "title": "Transluce 报告：前沿大模型实验室未向外部开放心理健康安全测试", "summary": "12 月 17 日，非营利研究机构 Transluce 发布报告指出，前沿聊天机器人开发商未向外部评估机构提供与消费者一致的自动化产品访问权限，使外界无法独立核验长上下文、记忆及社交数据整合是否会加剧心理健康危机或成瘾风险。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/", "is_cont": false, "section": "人工智能", "search_text": "transluce 报告：前沿大模型实验室未向外部开放心理健康安全测试 12 月 17 日，非营利研究机构 transluce 发布报告指出，前沿聊天机器人开发商未向外部评估机构提供与消费者一致的自动化产品访问权限，使外界无法独立核验长上下文、记忆及社交数据整合是否会加剧心理健康危机或成瘾风险。 techcrunch 人工智能"}, {"id": "人工智能-15", "title": "美国参议员致函 Anthropic 与 OpenAI 等五家科技公司问询隐私保护", "summary": "12 月 18 日消息，美国参议员正式致函 Anthropic、OpenAI 等五家人工智能科技公司，就其产品数据处理与用户隐私保护措施提出问询。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "人工智能", "search_text": "美国参议员致函 anthropic 与 openai 等五家科技公司问询隐私保护 12 月 18 日消息，美国参议员正式致函 anthropic、openai 等五家人工智能科技公司，就其产品数据处理与用户隐私保护措施提出问询。 华尔街见闻 人工智能"}, {"id": "人工智能-16", "title": "微软与亚马逊签署白宫《超级智能协议》", "summary": "12 月 17 日，美国总统特朗普表示微软与亚马逊已获准并正式签署白宫《超级智能协议》，推动白宫人工智能产业合作框架进一步扩容。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/articles/3788309", "is_cont": false, "section": "人工智能", "search_text": "微软与亚马逊签署白宫《超级智能协议》 12 月 17 日，美国总统特朗普表示微软与亚马逊已获准并正式签署白宫《超级智能协议》，推动白宫人工智能产业合作框架进一步扩容。 华尔街见闻 人工智能"}, {"id": "人工智能-17", "title": "英国政府十年计划拟战略投资本土人工智能企业并新建数据中心", "summary": "12 月 17 日英国首相伯纳姆公布十年发展计划，提出通过新建数据中心确保国家医疗服务体系（NHS）等公共部门获得本土算力，对符合战略目标的英国人工智能企业与项目进行战略投资，并在公共采购中提高本土人工智能产品份额。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116304616146944", "is_cont": false, "section": "人工智能", "search_text": "英国政府十年计划拟战略投资本土人工智能企业并新建数据中心 12 月 17 日英国首相伯纳姆公布十年发展计划，提出通过新建数据中心确保国家医疗服务体系（nhs）等公共部门获得本土算力，对符合战略目标的英国人工智能企业与项目进行战略投资，并在公共采购中提高本土人工智能产品份额。 36氪 人工智能"}, {"id": "人工智能-18", "title": "Anthropic 联合创始人丹妮拉·阿莫代伊成美国最富白手起家女性", "summary": "12 月 18 日消息，Anthropic 联合创始人兼总裁丹妮拉·阿莫代伊持有公司约 1.4% 股份，受上月公司上市及近期股价飙升（总市值超 1.7 万亿美元）推动，其个人身家已增至约 320 亿美元，成为美国最富有的白手起家女性。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116962087192578", "is_cont": false, "section": "人工智能", "search_text": "anthropic 联合创始人丹妮拉·阿莫代伊成美国最富白手起家女性 12 月 18 日消息，anthropic 联合创始人兼总裁丹妮拉·阿莫代伊持有公司约 1.4% 股份，受上月公司上市及近期股价飙升（总市值超 1.7 万亿美元）推动，其个人身家已增至约 320 亿美元，成为美国最富有的白手起家女性。 36氪 人工智能"}, {"id": "人工智能-19", "title": "潜界科技（LatentVerse）完成数亿元天使轮融资", "summary": "12 月 17 日，具身基座模型公司潜界科技（LatentVerse）完成数亿元天使轮融资，投资方包括祥峰投资、线性资本、源码律动等。公司核心团队由清华大学交叉信息研究院 00 后博士组成，四个月前曾获高瓴创投、智元等数亿元种子轮投资。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564624", "is_cont": false, "section": "人工智能", "search_text": "潜界科技（latentverse）完成数亿元天使轮融资 12 月 17 日，具身基座模型公司潜界科技（latentverse）完成数亿元天使轮融资，投资方包括祥峰投资、线性资本、源码律动等。公司核心团队由清华大学交叉信息研究院 00 后博士组成，四个月前曾获高瓴创投、智元等数亿元种子轮投资。 科创板电报 人工智能"}, {"id": "人工智能-20", "title": "歌渡科技完成数百万元天使轮融资，奇绩创坛独家投资", "summary": "12 月 17 日，具身数据与全身遥操作公司歌渡科技完成数百万元天使轮融资，由奇绩创坛独家投资，资金将用于核心全身数据采集设备 Whole Body UMI 量产落地及多场景真机级数据采集拓展。", "source": "36氪", "url": "https://36kr.com/newsflashes/4116198107498246", "is_cont": false, "section": "人工智能", "search_text": "歌渡科技完成数百万元天使轮融资，奇绩创坛独家投资 12 月 17 日，具身数据与全身遥操作公司歌渡科技完成数百万元天使轮融资，由奇绩创坛独家投资，资金将用于核心全身数据采集设备 whole body umi 量产落地及多场景真机级数据采集拓展。 36氪 人工智能"}, {"id": "人工智能-21", "title": "市场监管总局发布《机器人产品标识码》国家标准，明年 2 月实施", "summary": "12 月 17 日，国家市场监管总局批准发布《机器人产品标识码》国家标准，将于 2027 年 2 月 1 日起实施；标准规定机器人产品标识码采用 20 位字符编码，涵盖制造商识别代码、产品说明代码与顺序号等。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564655", "is_cont": false, "section": "人工智能", "search_text": "市场监管总局发布《机器人产品标识码》国家标准，明年 2 月实施 12 月 17 日，国家市场监管总局批准发布《机器人产品标识码》国家标准，将于 2027 年 2 月 1 日起实施；标准规定机器人产品标识码采用 20 位字符编码，涵盖制造商识别代码、产品说明代码与顺序号等。 科创板电报 人工智能"}]}, {"name": "半导体", "raw_name": "半导体", "en": "SEMICONDUCTORS", "count": 9, "items": [{"id": "半导体-0", "title": "[续] 卢特尼克听证会力挺黄仁勋，预告下月出台芯片地理定位“自毁”规则", "summary": "12 月 17 日，美国商务部长卢特尼克在参议院银行委员会听证会上力挺英伟达首席执行官黄仁勋，称无证据显示其危害国家安全；他同时预告商务部将在未来一个月内出台新规，要求芯片商在软件中加入地理定位功能，一旦出口受限芯片及图形处理器进入中国即自动“变砖”停用。同日美司法部长称暂无起诉黄仁勋的证据，白宫则警告卢特尼克勿让争议外溢。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/", "is_cont": true, "section": "半导体", "search_text": "[续] 卢特尼克听证会力挺黄仁勋，预告下月出台芯片地理定位“自毁”规则 12 月 17 日，美国商务部长卢特尼克在参议院银行委员会听证会上力挺英伟达首席执行官黄仁勋，称无证据显示其危害国家安全；他同时预告商务部将在未来一个月内出台新规，要求芯片商在软件中加入地理定位功能，一旦出口受限芯片及图形处理器进入中国即自动“变砖”停用。同日美司法部长称暂无起诉黄仁勋的证据，白宫则警告卢特尼克勿让争议外溢。 techcrunch 半导体"}, {"id": "半导体-1", "title": "[续] 美参议院要求英伟达董事长等明年 1 月公开作证，纽约州启动调查", "summary": "12 月 17 日，美国参议院银行委员会主席 Tim Scott 与民主党首席成员 Elizabeth Warren 致函英伟达律师，要求董事长 Harvey Jones 及董事会国家安全委员会三名成员于明年 1 月就芯片走私指控公开作证，否则将发传票；同日《华盛顿邮报》披露纽约州总检察长 Letitia James 已对英伟达展开调查。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/", "is_cont": true, "section": "半导体", "search_text": "[续] 美参议院要求英伟达董事长等明年 1 月公开作证，纽约州启动调查 12 月 17 日，美国参议院银行委员会主席 tim scott 与民主党首席成员 elizabeth warren 致函英伟达律师，要求董事长 harvey jones 及董事会国家安全委员会三名成员于明年 1 月就芯片走私指控公开作证，否则将发传票；同日《华盛顿邮报》披露纽约州总检察长 letitia james 已对英伟达展开调查。 techcrunch 半导体"}, {"id": "半导体-2", "title": "美国加州警方截获两辆被盗卡车，追回价值超 2 亿美元英伟达芯片", "summary": "12 月 17 日，美国加州方塔纳警察局通报，警方在洛杉矶周边高速公路截获两辆被盗大型半挂卡车并逮捕两名嫌疑人，成功追回价值超过 2 亿美元（约合 13.4 亿元人民币）的英伟达芯片。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564628", "is_cont": false, "section": "半导体", "search_text": "美国加州警方截获两辆被盗卡车，追回价值超 2 亿美元英伟达芯片 12 月 17 日，美国加州方塔纳警察局通报，警方在洛杉矶周边高速公路截获两辆被盗大型半挂卡车并逮捕两名嫌疑人，成功追回价值超过 2 亿美元（约合 13.4 亿元人民币）的英伟达芯片。 科创板电报 半导体"}, {"id": "半导体-3", "title": "[续] 美光科技第一财季营收飙升 366% 并加码 360 亿美元回购，盘后跌超 6%", "summary": "12 月 18 日美光科技公布第一财季营收同比飙升 366%，宣布加码 360 亿美元股票回购，并预计上半年资本开支约 240 亿美元；但首席执行官警告未来两年存储芯片需求面临压力、DRAM 供应短缺将持续至 2028 年，业绩指引未达高预期，股价盘后一度跌超 6% 至 9%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/articles/3788384", "is_cont": true, "section": "半导体", "search_text": "[续] 美光科技第一财季营收飙升 366% 并加码 360 亿美元回购，盘后跌超 6% 12 月 18 日美光科技公布第一财季营收同比飙升 366%，宣布加码 360 亿美元股票回购，并预计上半年资本开支约 240 亿美元；但首席执行官警告未来两年存储芯片需求面临压力、dram 供应短缺将持续至 2028 年，业绩指引未达高预期，股价盘后一度跌超 6% 至 9%。 华尔街见闻 半导体"}, {"id": "半导体-4", "title": "报道称阿里、腾讯、字节跳动寻求缩减韩国存储芯片订单", "summary": "12 月 18 日报道，阿里巴巴、腾讯与字节跳动正寻求缩减韩国存储芯片采购订单，人工智能算力需求节奏变化正在冲击长期采购计划。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "半导体", "search_text": "报道称阿里、腾讯、字节跳动寻求缩减韩国存储芯片订单 12 月 18 日报道，阿里巴巴、腾讯与字节跳动正寻求缩减韩国存储芯片采购订单，人工智能算力需求节奏变化正在冲击长期采购计划。 华尔街见闻 半导体"}, {"id": "半导体-5", "title": "英伟达拟与云服务商实行图形处理器租赁收入分成", "summary": "12 月 18 日消息，英伟达正计划与云计算服务提供商推行图形处理器（GPU）租赁收入分成合作模式。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "半导体", "search_text": "英伟达拟与云服务商实行图形处理器租赁收入分成 12 月 18 日消息，英伟达正计划与云计算服务提供商推行图形处理器（gpu）租赁收入分成合作模式。 华尔街见闻 半导体"}, {"id": "半导体-6", "title": "SK 海力士发布新一代高带宽内存设计平台 STCO", "summary": "12 月 17 日消息，SK 海力士正式发布新一代高带宽内存（HBM）设计平台 STCO，旨在实现器件层面与人工智能系统的深度协同连接。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "半导体", "search_text": "sk 海力士发布新一代高带宽内存设计平台 stco 12 月 17 日消息，sk 海力士正式发布新一代高带宽内存（hbm）设计平台 stco，旨在实现器件层面与人工智能系统的深度协同连接。 华尔街见闻 半导体"}, {"id": "半导体-7", "title": "三星电子预测 2030 年人工智能推理键值缓存需求将超全球存储芯片总产量", "summary": "12 月 17 日，三星电子存储事业部商品企划负责人崔长锡表示，随着长文档与长对话推理普及，键值缓存（KV Cache）容量需求将以每年 2.5 倍速度激增，预计到 2030 年其需求将超过当前全球 DRAM 与 NAND 闪存总产量。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564651", "is_cont": false, "section": "半导体", "search_text": "三星电子预测 2030 年人工智能推理键值缓存需求将超全球存储芯片总产量 12 月 17 日，三星电子存储事业部商品企划负责人崔长锡表示，随着长文档与长对话推理普及，键值缓存（kv cache）容量需求将以每年 2.5 倍速度激增，预计到 2030 年其需求将超过当前全球 dram 与 nand 闪存总产量。 科创板电报 半导体"}, {"id": "半导体-8", "title": "Omdia：2026 年全球半导体收入预计将达 1.9 万亿美元", "summary": "12 月 17 日，研究机构 Omdia 发布最新数据，预计 2026 年全球半导体总收入将达到 1.9 万亿美元；其中 2026 年第三季度市场创下历史新高，环比增长近 19% 至 5212 亿美元。", "source": "科创板电报", "url": "https://www.chinastarmarket.cn/detail/2564627", "is_cont": false, "section": "半导体", "search_text": "omdia：2026 年全球半导体收入预计将达 1.9 万亿美元 12 月 17 日，研究机构 omdia 发布最新数据，预计 2026 年全球半导体总收入将达到 1.9 万亿美元；其中 2026 年第三季度市场创下历史新高，环比增长近 19% 至 5212 亿美元。 科创板电报 半导体"}]}, {"name": "汽车与能源", "raw_name": "汽车与能源", "en": "AUTOS & ENERGY", "count": 13, "items": [{"id": "汽车与能源-0", "title": "大众旗下 Scout Motors 追加 8 亿美元在美建厂代工越野版奥迪", "summary": "12 月 17 日，大众汽车旗下独立电动越野车品牌 Scout Motors 宣布向南卡罗来纳州工厂追加投资 8 亿美元，为奥迪生产首款美国本土制造的越野车型（预计 2030 年前后投产），其自有车型仍维持 2028 年交付计划。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/", "is_cont": false, "section": "汽车与能源", "search_text": "大众旗下 scout motors 追加 8 亿美元在美建厂代工越野版奥迪 12 月 17 日，大众汽车旗下独立电动越野车品牌 scout motors 宣布向南卡罗来纳州工厂追加投资 8 亿美元，为奥迪生产首款美国本土制造的越野车型（预计 2030 年前后投产），其自有车型仍维持 2028 年交付计划。 techcrunch 汽车与能源"}, {"id": "汽车与能源-1", "title": "美国参议院通过法案禁止中国汽车输美直至 2042 年，中方回应", "summary": "12 月 18 日消息，美国参议院通过法案将禁止中国汽车出口至美国直至 2042 年；中国外交部回应称中方密切关注事态后续发展。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "汽车与能源", "search_text": "美国参议院通过法案禁止中国汽车输美直至 2042 年，中方回应 12 月 18 日消息，美国参议院通过法案将禁止中国汽车出口至美国直至 2042 年；中国外交部回应称中方密切关注事态后续发展。 华尔街见闻 汽车与能源"}, {"id": "汽车与能源-2", "title": "特斯拉向加州车管局申请无人驾驶出租车公共道路测试许可", "summary": "12 月 16 日，加州车管局证实已收到特斯拉提交的公共道路无人驾驶测试许可申请并正在审核，这是特斯拉在加州推进商业化无人驾驶出租车服务的关键监管步骤，也是目前该局唯一在审的同类无安全员测试申请。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/", "is_cont": false, "section": "汽车与能源", "search_text": "特斯拉向加州车管局申请无人驾驶出租车公共道路测试许可 12 月 16 日，加州车管局证实已收到特斯拉提交的公共道路无人驾驶测试许可申请并正在审核，这是特斯拉在加州推进商业化无人驾驶出租车服务的关键监管步骤，也是目前该局唯一在审的同类无安全员测试申请。 techcrunch 汽车与能源"}, {"id": "汽车与能源-3", "title": "千里科技澄清：世界动作模型 WA-JEPA 尚处初步探索阶段", "summary": "12 月 17 日，千里科技发布股价异动公告，澄清子公司开展的面向自动驾驶规划的世界动作模型 WA-JEPA 相关研究尚处于初步探索阶段，尚未应用于具体车型且未实现商业化，对当期及未来一段时期业绩无积极影响。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116220679555332", "is_cont": false, "section": "汽车与能源", "search_text": "千里科技澄清：世界动作模型 wa-jepa 尚处初步探索阶段 12 月 17 日，千里科技发布股价异动公告，澄清子公司开展的面向自动驾驶规划的世界动作模型 wa-jepa 相关研究尚处于初步探索阶段，尚未应用于具体车型且未实现商业化，对当期及未来一段时期业绩无积极影响。 36氪 汽车与能源"}, {"id": "汽车与能源-4", "title": "曹操出行在湘潭成立智行科技公司，注册资本 1000 万元", "summary": "12 月 17 日天眼查显示，曹操智行科技（湘潭）有限公司成立，法定代表人为匡正，注册资本 1000 万元人民币，经营范围含人工智能基础与应用软件开发，由曹操出行关联公司苏州优行千里网络科技全资持股。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115858382604032", "is_cont": false, "section": "汽车与能源", "search_text": "曹操出行在湘潭成立智行科技公司，注册资本 1000 万元 12 月 17 日天眼查显示，曹操智行科技（湘潭）有限公司成立，法定代表人为匡正，注册资本 1000 万元人民币，经营范围含人工智能基础与应用软件开发，由曹操出行关联公司苏州优行千里网络科技全资持股。 36氪 汽车与能源"}, {"id": "汽车与能源-5", "title": "天润工业：商用车电动转向业务已完成 5 家新客户与 7 款新品开发", "summary": "12 月 17 日，天润工业在互动平台表示，公司商用车电动转向业务按计划推进，2025 年已完成平台化开发及 5 家主机厂供应商注册，2026 年上半年新完成 5 家客户与 7 款新产品开发。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115738523600391", "is_cont": false, "section": "汽车与能源", "search_text": "天润工业：商用车电动转向业务已完成 5 家新客户与 7 款新品开发 12 月 17 日，天润工业在互动平台表示，公司商用车电动转向业务按计划推进，2025 年已完成平台化开发及 5 家主机厂供应商注册，2026 年上半年新完成 5 家客户与 7 款新产品开发。 36氪 汽车与能源"}, {"id": "汽车与能源-6", "title": "亿纬锂能旗下成都公司注册资本增至 16.1 亿元，增幅约 112%", "summary": "12 月 17 日天眼查显示，成都亿纬锂能有限公司发生工商变更，注册资本由 7.6 亿元人民币增至 16.1 亿元人民币，增幅约 112%，该公司成立于 2022 年 4 月，由亿纬锂能全资持股。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115991103899396", "is_cont": false, "section": "汽车与能源", "search_text": "亿纬锂能旗下成都公司注册资本增至 16.1 亿元，增幅约 112% 12 月 17 日天眼查显示，成都亿纬锂能有限公司发生工商变更，注册资本由 7.6 亿元人民币增至 16.1 亿元人民币，增幅约 112%，该公司成立于 2022 年 4 月，由亿纬锂能全资持股。 36氪 汽车与能源"}, {"id": "汽车与能源-7", "title": "十三部门联合发文部署加快培育“核技术+”产业", "summary": "12 月 18 日消息，中国十三部门联合印发文件部署加快培育“核技术+”产业，明确提出到 2035 年建成高水平现代化核技术应用产业体系。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "汽车与能源", "search_text": "十三部门联合发文部署加快培育“核技术+”产业 12 月 18 日消息，中国十三部门联合印发文件部署加快培育“核技术+”产业，明确提出到 2035 年建成高水平现代化核技术应用产业体系。 华尔街见闻 汽车与能源"}, {"id": "汽车与能源-8", "title": "[续] 霍尔木兹海峡三天至少七艘船遇袭、一船触雷起火，油价续涨 4%", "summary": "继前一日四艘油轮爆炸后，12 月 17 日晚伊朗军队称霍尔木兹海峡以东又有一艘船只触雷起火；伊方宣布海峡管控进入新阶段，三天内至少七艘船遇袭且打击范围延伸至阿联酋富查伊拉锚地和伊拉克巴士拉港，推升 WTI 与布伦特原油周四双双收涨 4%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": true, "section": "汽车与能源", "search_text": "[续] 霍尔木兹海峡三天至少七艘船遇袭、一船触雷起火，油价续涨 4% 继前一日四艘油轮爆炸后，12 月 17 日晚伊朗军队称霍尔木兹海峡以东又有一艘船只触雷起火；伊方宣布海峡管控进入新阶段，三天内至少七艘船遇袭且打击范围延伸至阿联酋富查伊拉锚地和伊拉克巴士拉港，推升 wti 与布伦特原油周四双双收涨 4%。 华尔街见闻 汽车与能源"}, {"id": "汽车与能源-9", "title": "能源融资平台 Crux 完成 1 亿美元 C 轮融资，服务人工智能电力基建", "summary": "12 月 17 日，能源融资平台 Crux 宣布完成 1 亿美元 C 轮融资，由 G2 Venture Partners 与加州教师退休基金领投，a16z 等参投；公司从可转让税收抵免拓展至全资本栈融资，助力解决人工智能数据中心引发的万亿美元级电力基建需求。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/", "is_cont": false, "section": "汽车与能源", "search_text": "能源融资平台 crux 完成 1 亿美元 c 轮融资，服务人工智能电力基建 12 月 17 日，能源融资平台 crux 宣布完成 1 亿美元 c 轮融资，由 g2 venture partners 与加州教师退休基金领投，a16z 等参投；公司从可转让税收抵免拓展至全资本栈融资，助力解决人工智能数据中心引发的万亿美元级电力基建需求。 techcrunch 汽车与能源"}, {"id": "汽车与能源-10", "title": "Marathon Fusion 完成 2500 万美元 A 轮融资，先切入核医学领域", "summary": "12 月 17 日，聚变能源初创公司 Marathon Fusion 宣布完成 2500 万美元 A 轮融资（由 Collaborative Fund 等参投），公司战略调整为先行开发面向制药行业的聚变医用同位素生产设备，以在商业聚变发电落地前实现阶段性营收。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/", "is_cont": false, "section": "汽车与能源", "search_text": "marathon fusion 完成 2500 万美元 a 轮融资，先切入核医学领域 12 月 17 日，聚变能源初创公司 marathon fusion 宣布完成 2500 万美元 a 轮融资（由 collaborative fund 等参投），公司战略调整为先行开发面向制药行业的聚变医用同位素生产设备，以在商业聚变发电落地前实现阶段性营收。 techcrunch 汽车与能源"}, {"id": "汽车与能源-11", "title": "嘉楠科技美国得州杜瓦尔县 1 吉瓦电力项目获批纳入“第零批次”", "summary": "12 月 18 日消息，嘉楠科技宣布得州电力可靠性委员会（ERCOT）已完成资格复核，将其位于得克萨斯州杜瓦尔县的 1 吉瓦电力项目纳入“第零批次”（Batch Zero）受研究负荷资格路径。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "汽车与能源", "search_text": "嘉楠科技美国得州杜瓦尔县 1 吉瓦电力项目获批纳入“第零批次” 12 月 18 日消息，嘉楠科技宣布得州电力可靠性委员会（ercot）已完成资格复核，将其位于得克萨斯州杜瓦尔县的 1 吉瓦电力项目纳入“第零批次”（batch zero）受研究负荷资格路径。 华尔街见闻 汽车与能源"}, {"id": "汽车与能源-12", "title": "美国六大输油管道运营商致信立法者呼吁放宽长期运输合同限制", "summary": "12 月 18 日消息，六家美国最大的油气及成品油管道运营商联合致信立法者，呼吁联邦监管机构取消禁止在现有管道基础设施上使用长期运输合同的限制，以鼓励对老化原油管道的投资。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "汽车与能源", "search_text": "美国六大输油管道运营商致信立法者呼吁放宽长期运输合同限制 12 月 18 日消息，六家美国最大的油气及成品油管道运营商联合致信立法者，呼吁联邦监管机构取消禁止在现有管道基础设施上使用长期运输合同的限制，以鼓励对老化原油管道的投资。 华尔街见闻 汽车与能源"}]}, {"name": "公司公告", "raw_name": "公司公告", "en": "CORPORATE FILINGS", "count": 20, "items": [{"id": "公司公告-0", "title": "昆仑新材 12 月 18 日起在港招股，发售价每股 9.03 港元", "summary": "12 月 18 日昆仑新材在港交所公告，拟全球发售 4468.4 万股 H 股（香港公开发售占 10%），12 月 18 日至 23 日招股，发售价每股 9.03 港元，每手 500 股，预期 12 月 29 日挂牌；中信建投国际及平安证券（香港）为联席保荐人，募资约 80% 用于产能与全球扩张。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "公司公告", "search_text": "昆仑新材 12 月 18 日起在港招股，发售价每股 9.03 港元 12 月 18 日昆仑新材在港交所公告，拟全球发售 4468.4 万股 h 股（香港公开发售占 10%），12 月 18 日至 23 日招股，发售价每股 9.03 港元，每手 500 股，预期 12 月 29 日挂牌；中信建投国际及平安证券（香港）为联席保荐人，募资约 80% 用于产能与全球扩张。 华尔街见闻 公司公告"}, {"id": "公司公告-1", "title": "瑶芯微 12 月 18 日起在港招股，最高发售价每股 32 港元", "summary": "12 月 18 日瑶芯微在港交所公告，拟全球发售 1893.51 万股 H 股（香港公开发售 189.36 万股、国际发售 1704.15 万股），最高发售价为每股 32 港元，预期股份将于 2026 年 12 月 29 日开始在港交所买卖。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116955004668166", "is_cont": false, "section": "公司公告", "search_text": "瑶芯微 12 月 18 日起在港招股，最高发售价每股 32 港元 12 月 18 日瑶芯微在港交所公告，拟全球发售 1893.51 万股 h 股（香港公开发售 189.36 万股、国际发售 1704.15 万股），最高发售价为每股 32 港元，预期股份将于 2026 年 12 月 29 日开始在港交所买卖。 36氪 公司公告"}, {"id": "公司公告-2", "title": "快手平台因涉“幽灵外卖”被罚没 4.17 亿元", "summary": "12 月 18 日消息，快手平台因涉及“幽灵外卖”违规问题，被监管部门依法处以罚没款合计 4.17 亿元人民币。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "公司公告", "search_text": "快手平台因涉“幽灵外卖”被罚没 4.17 亿元 12 月 18 日消息，快手平台因涉及“幽灵外卖”违规问题，被监管部门依法处以罚没款合计 4.17 亿元人民币。 华尔街见闻 公司公告"}, {"id": "公司公告-3", "title": "欧盟对 TikTok“成瘾性设计”开出 20 亿美元罚单并要求整改", "summary": "12 月 17 日，欧盟委员会以“成瘾性设计”损害用户及未成年人身心健康为由，对 TikTok 处以 20 亿美元（19.1 亿欧元）罚款，并要求其修改无限滚动与自动播放等功能，设置有效使用时长边界与保护机制。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/", "is_cont": false, "section": "公司公告", "search_text": "欧盟对 tiktok“成瘾性设计”开出 20 亿美元罚单并要求整改 12 月 17 日，欧盟委员会以“成瘾性设计”损害用户及未成年人身心健康为由，对 tiktok 处以 20 亿美元（19.1 亿欧元）罚款，并要求其修改无限滚动与自动播放等功能，设置有效使用时长边界与保护机制。 techcrunch 公司公告"}, {"id": "公司公告-4", "title": "法国私募股权巨头 Ardian 遭网络攻击并被勒索 1000 万美元比特币", "summary": "12 月 18 日消息，法国私募股权巨头 Ardian 确认遭遇重大网络安全事件，部分内部系统受影响；黑客组织 Whitearmor 声称已窃取其邮件与基金出资承诺等内部文件，并索要 1000 万美元比特币作为不公开数据的赎金。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "公司公告", "search_text": "法国私募股权巨头 ardian 遭网络攻击并被勒索 1000 万美元比特币 12 月 18 日消息，法国私募股权巨头 ardian 确认遭遇重大网络安全事件，部分内部系统受影响；黑客组织 whitearmor 声称已窃取其邮件与基金出资承诺等内部文件，并索要 1000 万美元比特币作为不公开数据的赎金。 华尔街见闻 公司公告"}, {"id": "公司公告-5", "title": "鸣志电器：上半年机器人业务营收占比约 9%，对全年业绩无重大影响", "summary": "12 月 17 日，鸣志电器发布股价异动公告称，2026 年上半年公司机器人（含人形机器人）相关应用领域业务占营业收入比例约 9%，占比较低，预计对 2026 年度经营业绩不构成重大影响。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116322488518660", "is_cont": false, "section": "公司公告", "search_text": "鸣志电器：上半年机器人业务营收占比约 9%，对全年业绩无重大影响 12 月 17 日，鸣志电器发布股价异动公告称，2026 年上半年公司机器人（含人形机器人）相关应用领域业务占营业收入比例约 9%，占比较低，预计对 2026 年度经营业绩不构成重大影响。 36氪 公司公告"}, {"id": "公司公告-6", "title": "长和公告独立非执行董事詹婧翎辞任，斐历嘉道理获任委员会成员", "summary": "12 月 18 日早间，长和在港交所公告，詹婧翎因投入更多时间于其他公务及个人事务辞任独立非执行董事及审核、可持续发展委员会成员，即日起生效；独立非执行董事斐历嘉道理获委任为可持续发展委员会成员。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "公司公告", "search_text": "长和公告独立非执行董事詹婧翎辞任，斐历嘉道理获任委员会成员 12 月 18 日早间，长和在港交所公告，詹婧翎因投入更多时间于其他公务及个人事务辞任独立非执行董事及审核、可持续发展委员会成员，即日起生效；独立非执行董事斐历嘉道理获委任为可持续发展委员会成员。 华尔街见闻 公司公告"}, {"id": "公司公告-7", "title": "富力地产：广州市中级人民法院冻结公司所持项目公司股权", "summary": "12 月 18 日消息，富力地产披露广州市中级人民法院已对公司持有的部分项目公司股权实施司法冻结。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "公司公告", "search_text": "富力地产：广州市中级人民法院冻结公司所持项目公司股权 12 月 18 日消息，富力地产披露广州市中级人民法院已对公司持有的部分项目公司股权实施司法冻结。 华尔街见闻 公司公告"}, {"id": "公司公告-8", "title": "上海商汤科技开发公司注册资本增至 55 亿元，增幅约 57%", "summary": "12 月 17 日天眼查显示，上海商汤科技开发有限公司发生工商变更，注册资本由 35 亿元人民币增至 55 亿元人民币，增幅约 57%，法定代表人为杨帆，由上海阡伦科技全资持股。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116006059181825", "is_cont": false, "section": "公司公告", "search_text": "上海商汤科技开发公司注册资本增至 55 亿元，增幅约 57% 12 月 17 日天眼查显示，上海商汤科技开发有限公司发生工商变更，注册资本由 35 亿元人民币增至 55 亿元人民币，增幅约 57%，法定代表人为杨帆，由上海阡伦科技全资持股。 36氪 公司公告"}, {"id": "公司公告-9", "title": "Imperial Brands 拒绝 Altria 与日本烟草每股 38 英镑收购要约", "summary": "12 月 17 日，Imperial Brands 董事会宣布一致拒绝 Altria 与日本烟草提出的每股 38 英镑现金收购方案，认为其严重低估公司价值；竞购方须在 12 月 24 日前宣布是否正式发出收购要约。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116005134681861", "is_cont": false, "section": "公司公告", "search_text": "imperial brands 拒绝 altria 与日本烟草每股 38 英镑收购要约 12 月 17 日，imperial brands 董事会宣布一致拒绝 altria 与日本烟草提出的每股 38 英镑现金收购方案，认为其严重低估公司价值；竞购方须在 12 月 24 日前宣布是否正式发出收购要约。 36氪 公司公告"}, {"id": "公司公告-10", "title": "幸运咖中国大区首席执行官潘国飞卸任，蜜雪老将王伟龙接任", "summary": "12 月 17 日 36 氪获悉，幸运咖中国大区首席执行官潘国飞（蜜雪集团 8 号员工）卸任，由蜜雪集团 87 号员工、现任蜜雪冰城马来西亚业务总经理王伟龙接任中国大区负责人。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116107949917701", "is_cont": false, "section": "公司公告", "search_text": "幸运咖中国大区首席执行官潘国飞卸任，蜜雪老将王伟龙接任 12 月 17 日 36 氪获悉，幸运咖中国大区首席执行官潘国飞（蜜雪集团 8 号员工）卸任，由蜜雪集团 87 号员工、现任蜜雪冰城马来西亚业务总经理王伟龙接任中国大区负责人。 36氪 公司公告"}, {"id": "公司公告-11", "title": "胜宏科技：多款高端产品已大规模量产，良率处行业第一梯队", "summary": "12 月 17 日，胜宏科技在互动平台表示目前生产经营正常，多款高端产品已实现大规模量产，且良率处于行业第一梯队。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115853034210822", "is_cont": false, "section": "公司公告", "search_text": "胜宏科技：多款高端产品已大规模量产，良率处行业第一梯队 12 月 17 日，胜宏科技在互动平台表示目前生产经营正常，多款高端产品已实现大规模量产，且良率处于行业第一梯队。 36氪 公司公告"}, {"id": "公司公告-12", "title": "*ST 美谷拟使用不超 3 亿元闲置自有资金开展委托理财", "summary": "12 月 17 日，*ST 美谷公告称，公司及纳入合并报表范围的下属子公司拟使用不超过 3 亿元闲置自有资金购买国债逆回购、银行理财及结构性存款等中低风险短期理财产品。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116310811985926", "is_cont": false, "section": "公司公告", "search_text": "*st 美谷拟使用不超 3 亿元闲置自有资金开展委托理财 12 月 17 日，*st 美谷公告称，公司及纳入合并报表范围的下属子公司拟使用不超过 3 亿元闲置自有资金购买国债逆回购、银行理财及结构性存款等中低风险短期理财产品。 36氪 公司公告"}, {"id": "公司公告-13", "title": "埃森哲第一财季营收 194.4 亿美元超预期，每股收益 4.06 美元", "summary": "12 月 17 日，埃森哲公布第一财季营收 194.4 亿美元（高于预期的 193.3 亿美元），每股收益 4.06 美元（上年同期 3.54 美元）；预计第二财季营收 178.5 亿至 185.0 亿美元，全年营收增长 3% 至 6%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "公司公告", "search_text": "埃森哲第一财季营收 194.4 亿美元超预期，每股收益 4.06 美元 12 月 17 日，埃森哲公布第一财季营收 194.4 亿美元（高于预期的 193.3 亿美元），每股收益 4.06 美元（上年同期 3.54 美元）；预计第二财季营收 178.5 亿至 185.0 亿美元，全年营收增长 3% 至 6%。 华尔街见闻 公司公告"}, {"id": "公司公告-14", "title": "泡泡玛特与央视羊年春晚合作推出吉祥物，港股一度涨超 5.2%", "summary": "12 月 18 日，泡泡玛特在港交所股价一度上涨逾 5.2%，迈向逾六周最大涨幅；此前央视羊年春晚宣布与泡泡玛特合作推出“星星人”吉祥物。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "公司公告", "search_text": "泡泡玛特与央视羊年春晚合作推出吉祥物，港股一度涨超 5.2% 12 月 18 日，泡泡玛特在港交所股价一度上涨逾 5.2%，迈向逾六周最大涨幅；此前央视羊年春晚宣布与泡泡玛特合作推出“星星人”吉祥物。 华尔街见闻 公司公告"}, {"id": "公司公告-15", "title": "SpaceX 放宽马斯克限售限制以向儿童账户赠股，并否认自研芯片", "summary": "12 月 17 日 SpaceX 宣布自 12 月 18 日起放宽高盛对马斯克的股份限售限制，以便马斯克向 12 月 31 日前认领“特朗普账户”的符合条件美国新生儿各赠予 1 股 SpaceX 股票；同日马斯克否认了与博通合作研发自有芯片的报道。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "公司公告", "search_text": "spacex 放宽马斯克限售限制以向儿童账户赠股，并否认自研芯片 12 月 17 日 spacex 宣布自 12 月 18 日起放宽高盛对马斯克的股份限售限制，以便马斯克向 12 月 31 日前认领“特朗普账户”的符合条件美国新生儿各赠予 1 股 spacex 股票；同日马斯克否认了与博通合作研发自有芯片的报道。 华尔街见闻 公司公告"}, {"id": "公司公告-16", "title": "Optimum Communications 在美国得州申请第 11 章破产保护", "summary": "12 月 17 日消息，Optimum Communications 已在美国得克萨斯州正式申请第 11 章破产保护。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "公司公告", "search_text": "optimum communications 在美国得州申请第 11 章破产保护 12 月 17 日消息，optimum communications 已在美国得克萨斯州正式申请第 11 章破产保护。 华尔街见闻 公司公告"}, {"id": "公司公告-17", "title": "一加 Turbo 7 系列发布，2649 元起售配最高 10000mAh 电池", "summary": "12 月 18 日一加发布 Turbo 7 系列两款机型：标准版 2649 元起售，配自研独显芯片 A4 与 10000mAh 电池；Pro 版 3699 元起售，首发第五代骁龙 8、185Hz 东方屏与 9000mAh 电池。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4117190506547204", "is_cont": false, "section": "公司公告", "search_text": "一加 turbo 7 系列发布，2649 元起售配最高 10000mah 电池 12 月 18 日一加发布 turbo 7 系列两款机型：标准版 2649 元起售，配自研独显芯片 a4 与 10000mah 电池；pro 版 3699 元起售，首发第五代骁龙 8、185hz 东方屏与 9000mah 电池。 36氪 公司公告"}, {"id": "公司公告-18", "title": "苏宁易购联合超百家企业成立出海生态联盟", "summary": "12 月 17 日苏宁易购在南京举办出海伙伴大会，联合亚马逊、TikTok Shop、顺丰速运、美的、海尔等超百家平台、物流及品牌企业成立出海生态联盟，打通货、店、仓、服全链条。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4117144676059142", "is_cont": false, "section": "公司公告", "search_text": "苏宁易购联合超百家企业成立出海生态联盟 12 月 17 日苏宁易购在南京举办出海伙伴大会，联合亚马逊、tiktok shop、顺丰速运、美的、海尔等超百家平台、物流及品牌企业成立出海生态联盟，打通货、店、仓、服全链条。 36氪 公司公告"}, {"id": "公司公告-19", "title": "Robinhood 向美国货币监理署申请成为国家信托银行", "summary": "12 月 17 日消息，券商 Robinhood 已于 12 月 8 日向美国货币监理署（OCC）提交申请，拟设立国家信托银行以提供受托加密资产托管及客户指令交易等服务。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "公司公告", "search_text": "robinhood 向美国货币监理署申请成为国家信托银行 12 月 17 日消息，券商 robinhood 已于 12 月 8 日向美国货币监理署（occ）提交申请，拟设立国家信托银行以提供受托加密资产托管及客户指令交易等服务。 华尔街见闻 公司公告"}]}, {"name": "宏观与市场", "raw_name": "宏观与市场", "en": "MARKETS & MACRO", "count": 19, "items": [{"id": "宏观与市场-0", "title": "欧洲央行年内第三次加息 25 基点，2027 年通胀预期上调至 3.1%", "summary": "12 月 17 日，欧洲央行如期年内第三次加息 25 个基点，行长拉加德举行任期内最后一次例行发布会；受伊朗战争能源冲击影响，央行将 2027 年通胀预期大幅上调至 3.1%，部分官员对明年 3 月继续加息持开放态度。此前，国际清算银行负责人德科斯已获批将于 2027 年 2 月接任欧洲央行行长。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/articles/3788356", "is_cont": false, "section": "宏观与市场", "search_text": "欧洲央行年内第三次加息 25 基点，2027 年通胀预期上调至 3.1% 12 月 17 日，欧洲央行如期年内第三次加息 25 个基点，行长拉加德举行任期内最后一次例行发布会；受伊朗战争能源冲击影响，央行将 2027 年通胀预期大幅上调至 3.1%，部分官员对明年 3 月继续加息持开放态度。此前，国际清算银行负责人德科斯已获批将于 2027 年 2 月接任欧洲央行行长。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-1", "title": "英国央行意外按兵不动，删除“不遵循预设路径”暗示 2 月或加息", "summary": "12 月 17 日，英国央行意外维持基准利率不变，同时下调明年通胀预测，但删除了“不遵循预设路径”的表述；交易员预计英国央行最早明年 2 月重启加息，全年或加息三次各 25 基点。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "英国央行意外按兵不动，删除“不遵循预设路径”暗示 2 月或加息 12 月 17 日，英国央行意外维持基准利率不变，同时下调明年通胀预测，但删除了“不遵循预设路径”的表述；交易员预计英国央行最早明年 2 月重启加息，全年或加息三次各 25 基点。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-2", "title": "美股周四科技股引领反弹，纳指涨超 4%、英伟达飙升 12%", "summary": "12 月 17 日美股收盘科技股全线领涨，纳斯达克综合指数涨超 4%，纳指 100 股指期货尾盘涨 3.81%、标普 500 股指期货涨 2.97%、道指期货涨 2.28%；个股中英伟达大涨 12%，莫德纳受膀胱癌疫苗进展带动暴涨超 40%，纳斯达克金龙中国指数涨近 1%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "美股周四科技股引领反弹，纳指涨超 4%、英伟达飙升 12% 12 月 17 日美股收盘科技股全线领涨，纳斯达克综合指数涨超 4%，纳指 100 股指期货尾盘涨 3.81%、标普 500 股指期货涨 2.97%、道指期货涨 2.28%；个股中英伟达大涨 12%，莫德纳受膀胱癌疫苗进展带动暴涨超 40%，纳斯达克金龙中国指数涨近 1%。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-3", "title": "欧股周四普遍收涨，欧洲 STOXX 50 涨 1.64%、德债收益率跳升", "summary": "12 月 17 日欧股普遍收高，欧洲 STOXX 50 指数涨 1.64%、德国 DAX 30 涨 1.37%、意大利股指涨 2.08%（银行指数涨 2.5%）、英国与法国股指分别涨 0.86% 与 0.74%；两年期德债收益率跳涨 13 个基点报 3.042%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "宏观与市场", "search_text": "欧股周四普遍收涨，欧洲 stoxx 50 涨 1.64%、德债收益率跳升 12 月 17 日欧股普遍收高，欧洲 stoxx 50 指数涨 1.64%、德国 dax 30 涨 1.37%、意大利股指涨 2.08%（银行指数涨 2.5%）、英国与法国股指分别涨 0.86% 与 0.74%；两年期德债收益率跳涨 13 个基点报 3.042%。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-4", "title": "12 月 17 日亚太收盘：恒指跌 0.38%、沪指跌 0.12%、日经涨 3%", "summary": "12 月 17 日收盘，恒生指数跌 0.38%、恒生科技指数跌 0.08%（南向资金净买入 22.35 亿港元），上证指数跌 0.12%，日经 225 指数收涨 3%。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116039641138952", "is_cont": false, "section": "宏观与市场", "search_text": "12 月 17 日亚太收盘：恒指跌 0.38%、沪指跌 0.12%、日经涨 3% 12 月 17 日收盘，恒生指数跌 0.38%、恒生科技指数跌 0.08%（南向资金净买入 22.35 亿港元），上证指数跌 0.12%，日经 225 指数收涨 3%。 36氪 宏观与市场"}, {"id": "宏观与市场-5", "title": "12 月 18 日早午盘：恒指盘中涨 1.1%，A 股沪指午盘涨 0.28%", "summary": "12 月 18 日早盘港股高开走强，恒生指数盘中涨 1.1%、恒生科技指数涨 1.5%；A 股三大指数午间涨跌不一，沪指涨 0.28%、深成指与创业板指微跌 0.11% 与 0.1%，海南自贸港概念领涨，主力资金早间净流入银行与公用事业、抛售通信板块。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4117181839099913", "is_cont": false, "section": "宏观与市场", "search_text": "12 月 18 日早午盘：恒指盘中涨 1.1%，a 股沪指午盘涨 0.28% 12 月 18 日早盘港股高开走强，恒生指数盘中涨 1.1%、恒生科技指数涨 1.5%；a 股三大指数午间涨跌不一，沪指涨 0.28%、深成指与创业板指微跌 0.11% 与 0.1%，海南自贸港概念领涨，主力资金早间净流入银行与公用事业、抛售通信板块。 36氪 宏观与市场"}, {"id": "宏观与市场-6", "title": "纽约尾盘汇市与贵金属：现货黄金涨 1.04%，非美货币普涨", "summary": "12 月 17 日纽约尾盘，现货黄金涨 1.04% 报 3694.69 美元/盎司，现货白银涨 2.31%，COMEX 铜期货涨 3.6%；汇市方面非美货币普遍走强，欧元兑美元涨 0.57% 报 1.0731，英镑报 1.2799，巴西雷亚尔涨 1.68%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "纽约尾盘汇市与贵金属：现货黄金涨 1.04%，非美货币普涨 12 月 17 日纽约尾盘，现货黄金涨 1.04% 报 3694.69 美元/盎司，现货白银涨 2.31%，comex 铜期货涨 3.6%；汇市方面非美货币普遍走强，欧元兑美元涨 0.57% 报 1.0731，英镑报 1.2799，巴西雷亚尔涨 1.68%。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-7", "title": "中国商务部回应中美关税休战协议：将落实吉隆坡磋商安排进一步延期", "summary": "12 月 17 日，中国商务部新闻发言人回应称，中美经贸团队将在两国元首重要共识引领下，落实吉隆坡经贸磋商联合安排进一步延期，为双方企业提供稳定预期和良好环境。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/articles/3788325", "is_cont": false, "section": "宏观与市场", "search_text": "中国商务部回应中美关税休战协议：将落实吉隆坡磋商安排进一步延期 12 月 17 日，中国商务部新闻发言人回应称，中美经贸团队将在两国元首重要共识引领下，落实吉隆坡经贸磋商联合安排进一步延期，为双方企业提供稳定预期和良好环境。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-8", "title": "美联储鹰派放话明年仍需加息，副主席鲍曼称可考虑取消点阵图", "summary": "12 月 17 日，克利夫兰联储主席 Hammack 表示降低通胀是首要任务、2027 年仍需加息几次；同日美联储负责监管事务的副主席鲍曼表示，点阵图传递的信号常与主席表态及决议矛盾，她不反对取消利率预期点阵图。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/articles/3788352", "is_cont": false, "section": "宏观与市场", "search_text": "美联储鹰派放话明年仍需加息，副主席鲍曼称可考虑取消点阵图 12 月 17 日，克利夫兰联储主席 hammack 表示降低通胀是首要任务、2027 年仍需加息几次；同日美联储负责监管事务的副主席鲍曼表示，点阵图传递的信号常与主席表态及决议矛盾，她不反对取消利率预期点阵图。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-9", "title": "美国初请失业金降至 57 年新低但遭网络攻击，成屋签约销售再创历史新低", "summary": "12 月 17 日数据显示，美国上周首次申领失业救济人数降至 18.1 万（追平 1960 年代以来最低水平），但因多州申领系统遭遇网络攻击，数据可靠性存疑；同日 11 月成屋签约销售指数环比降 0.6% 至 62.7，连续三个月创 2001 年有记录以来新低。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/articles/3788362", "is_cont": false, "section": "宏观与市场", "search_text": "美国初请失业金降至 57 年新低但遭网络攻击，成屋签约销售再创历史新低 12 月 17 日数据显示，美国上周首次申领失业救济人数降至 18.1 万（追平 1960 年代以来最低水平），但因多州申领系统遭遇网络攻击，数据可靠性存疑；同日 11 月成屋签约销售指数环比降 0.6% 至 62.7，连续三个月创 2001 年有记录以来新低。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-10", "title": "摩根大通预计季末投资组合再平衡将带来 1400 亿美元股票买盘", "summary": "12 月 17 日，摩根大通策略师团队将本季度末全球养老金与平衡基金再平衡预计带来的股票买盘及债券抛售规模，由一周前预测的 1000 亿美元大幅上调至约 1400 亿美元。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "摩根大通预计季末投资组合再平衡将带来 1400 亿美元股票买盘 12 月 17 日，摩根大通策略师团队将本季度末全球养老金与平衡基金再平衡预计带来的股票买盘及债券抛售规模，由一周前预测的 1000 亿美元大幅上调至约 1400 亿美元。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-11", "title": "摩根士丹利预计人工智能借贷热潮或于 2027 年见顶", "summary": "12 月 18 日消息，摩根士丹利全球债务资本市场主管阿尼什·沙阿预计，人工智能领域的借贷热潮将在 2027 年达到本轮投资周期峰值，2028 年起随投资转化为经营现金流，债券发行规模将逐渐回落。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "摩根士丹利预计人工智能借贷热潮或于 2027 年见顶 12 月 18 日消息，摩根士丹利全球债务资本市场主管阿尼什·沙阿预计，人工智能领域的借贷热潮将在 2027 年达到本轮投资周期峰值，2028 年起随投资转化为经营现金流，债券发行规模将逐渐回落。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-12", "title": "英国首相伯纳姆公布“英国希望”十年计划，设 600 亿英镑住房基金", "summary": "12 月 17 日，英国首相伯纳姆公布“英国希望”十年发展计划，提出设立 600 亿英镑地方议会住房交付基金、停推碳捕集与封存项目、推进水务公有化改革及英格兰公交重归公共管理，并拟推进以民选参议院取代上议院的宪政改革。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116959837800705", "is_cont": false, "section": "宏观与市场", "search_text": "英国首相伯纳姆公布“英国希望”十年计划，设 600 亿英镑住房基金 12 月 17 日，英国首相伯纳姆公布“英国希望”十年发展计划，提出设立 600 亿英镑地方议会住房交付基金、停推碳捕集与封存项目、推进水务公有化改革及英格兰公交重归公共管理，并拟推进以民选参议院取代上议院的宪政改革。 36氪 宏观与市场"}, {"id": "宏观与市场-13", "title": "阿根廷经济连续两季度萎缩陷入技术性衰退", "summary": "12 月 17 日消息，阿根廷官方数据显示 2026 年三季度经季节性调整后国内生产总值环比萎缩 1.6%，继二季度萎缩 1% 后连续两季度负增长，已陷入技术性衰退。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116012877268737", "is_cont": false, "section": "宏观与市场", "search_text": "阿根廷经济连续两季度萎缩陷入技术性衰退 12 月 17 日消息，阿根廷官方数据显示 2026 年三季度经季节性调整后国内生产总值环比萎缩 1.6%，继二季度萎缩 1% 后连续两季度负增长，已陷入技术性衰退。 36氪 宏观与市场"}, {"id": "宏观与市场-14", "title": "澳新银行因人工智能热潮上调韩国 2027 年经济增长预测至 4%", "summary": "12 月 17 日，澳新银行发布报告称，受持续半导体需求支撑投资及家庭消费走强带动，将韩国 2026 年国内生产总值增长预测上调至 3.9%，2027 年增长预测上调至 4%。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115856079783429", "is_cont": false, "section": "宏观与市场", "search_text": "澳新银行因人工智能热潮上调韩国 2027 年经济增长预测至 4% 12 月 17 日，澳新银行发布报告称，受持续半导体需求支撑投资及家庭消费走强带动，将韩国 2026 年国内生产总值增长预测上调至 3.9%，2027 年增长预测上调至 4%。 36氪 宏观与市场"}, {"id": "宏观与市场-15", "title": "中金展望 2027 年：看好液冷与电源新技术带来竞争格局重构", "summary": "12 月 18 日，中金公司发布 2027 年展望称，人工智能基础设施需求仍具增长韧性，能源基建链更重结构性增长，看好液冷与电源新技术、新场景带来的斜率提升及格局重构。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4116963255257090", "is_cont": false, "section": "宏观与市场", "search_text": "中金展望 2027 年：看好液冷与电源新技术带来竞争格局重构 12 月 18 日，中金公司发布 2027 年展望称，人工智能基础设施需求仍具增长韧性，能源基建链更重结构性增长，看好液冷与电源新技术、新场景带来的斜率提升及格局重构。 36氪 宏观与市场"}, {"id": "宏观与市场-16", "title": "韩国央行各部门负责人呼吁立即停止迁出首尔讨论", "summary": "12 月 17 日，韩国央行总部各部门及地区分行负责人发表声明，呼吁立即停止将央行迁出首尔的讨论，担忧此举削弱国内外对韩国央行体系信心及国际经济信誉。", "source": "36氪", "url": "https://www.36kr.com/newsflashes/4115727413970691", "is_cont": false, "section": "宏观与市场", "search_text": "韩国央行各部门负责人呼吁立即停止迁出首尔讨论 12 月 17 日，韩国央行总部各部门及地区分行负责人发表声明，呼吁立即停止将央行迁出首尔的讨论，担忧此举削弱国内外对韩国央行体系信心及国际经济信誉。 36氪 宏观与市场"}, {"id": "宏观与市场-17", "title": "日本预计 2027 财年将新发行约 40 万亿日元国债", "summary": "12 月 17 日报道，日本政府预计 2027 财年将新发行约 40 万亿日元国债。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "日本预计 2027 财年将新发行约 40 万亿日元国债 12 月 17 日报道，日本政府预计 2027 财年将新发行约 40 万亿日元国债。 华尔街见闻 宏观与市场"}, {"id": "宏观与市场-18", "title": "美国与哥伦比亚完成对等贸易协议磋商，取消部分 12.5% 关税", "summary": "12 月 17 日，美国与哥伦比亚完成对等贸易协议磋商，哥方将撤销对美农产品非关税壁垒并简化美药械审批流程，美方将对哥伦比亚鲜花等部分商品取消 12.5% 关税。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "宏观与市场", "search_text": "美国与哥伦比亚完成对等贸易协议磋商，取消部分 12.5% 关税 12 月 17 日，美国与哥伦比亚完成对等贸易协议磋商，哥方将撤销对美农产品非关税壁垒并简化美药械审批流程，美方将对哥伦比亚鲜花等部分商品取消 12.5% 关税。 华尔街见闻 宏观与市场"}]}, {"name": "其他", "raw_name": "其他", "en": "VENTURE, BIOTECH & BEYOND", "count": 15, "items": [{"id": "其他-0", "title": "莫德纳与默沙东 mRNA 膀胱癌疫苗中期临床初显成效，莫德纳暴涨", "summary": "12 月 17 日，莫德纳与默沙东宣布双方联合开发的癌症疫苗 intismeran 在肌层浸润性膀胱癌中期临床试验期中分析中达到设定门槛、初显疗效，支持扩大研究；受此刺激莫德纳美股盘前暴涨逾 40%，默沙东涨近 8%。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "其他", "search_text": "莫德纳与默沙东 mrna 膀胱癌疫苗中期临床初显成效，莫德纳暴涨 12 月 17 日，莫德纳与默沙东宣布双方联合开发的癌症疫苗 intismeran 在肌层浸润性膀胱癌中期临床试验期中分析中达到设定门槛、初显疗效，支持扩大研究；受此刺激莫德纳美股盘前暴涨逾 40%，默沙东涨近 8%。 华尔街见闻 其他"}, {"id": "其他-1", "title": "诺和诺德下一代强效减重注射剂 Glemway 获美国药监局批准", "summary": "12 月 17 日，美国食品药品监督管理局正式批准诺和诺德下一代强效减重注射剂 Glemway 在美上市，以应对礼来 Zepbound 的竞争。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "其他", "search_text": "诺和诺德下一代强效减重注射剂 glemway 获美国药监局批准 12 月 17 日，美国食品药品监督管理局正式批准诺和诺德下一代强效减重注射剂 glemway 在美上市，以应对礼来 zepbound 的竞争。 华尔街见闻 其他"}, {"id": "其他-2", "title": "以色列与德国签署约 50 亿美元精确制导导弹防务大单", "summary": "12 月 17 日，以色列国防部宣布与德国签署总价约 50 亿美元的防务交易（含 9.55 亿美元政府间协议及约 40 亿美元商业合同），向德国提供精确制导地对地导弹及训练弹，并在德合作建线。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/us-stock", "is_cont": false, "section": "其他", "search_text": "以色列与德国签署约 50 亿美元精确制导导弹防务大单 12 月 17 日，以色列国防部宣布与德国签署总价约 50 亿美元的防务交易（含 9.55 亿美元政府间协议及约 40 亿美元商业合同），向德国提供精确制导地对地导弹及训练弹，并在德合作建线。 华尔街见闻 其他"}, {"id": "其他-3", "title": "金融科技风投 Ribbit Capital 申报拟募资至多 15 亿美元设立三只新基金", "summary": "12 月 16 日提交给美国证监会的备案文件显示，硅谷金融科技风投机构 Ribbit Capital 披露设立 Ribbit Capital A、B 及 Ribbit Leap AB 三只新基金，每只拟募资 5 亿美元，合计最高达 15 亿美元。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/", "is_cont": false, "section": "其他", "search_text": "金融科技风投 ribbit capital 申报拟募资至多 15 亿美元设立三只新基金 12 月 16 日提交给美国证监会的备案文件显示，硅谷金融科技风投机构 ribbit capital 披露设立 ribbit capital a、b 及 ribbit leap ab 三只新基金，每只拟募资 5 亿美元，合计最高达 15 亿美元。 techcrunch 其他"}, {"id": "其他-4", "title": "Navigate Ventures 披露“投前先规划退出”策略，3.7 年实现 3.1 倍回报", "summary": "12 月 17 日 Crunchbase 报道，Valarian 完成由 NEA 领投的 5000 万美元成长期融资，早期投资方 Navigate Ventures 借此退出并录得 3.7 年 3.1 倍现金回报及 36% 内部收益率；其创始人 Ivan Nikkhoo 主张在投资前即设计好成长期退出路径。", "source": "Crunchbase", "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/", "is_cont": false, "section": "其他", "search_text": "navigate ventures 披露“投前先规划退出”策略，3.7 年实现 3.1 倍回报 12 月 17 日 crunchbase 报道，valarian 完成由 nea 领投的 5000 万美元成长期融资，早期投资方 navigate ventures 借此退出并录得 3.7 年 3.1 倍现金回报及 36% 内部收益率；其创始人 ivan nikkhoo 主张在投资前即设计好成长期退出路径。 crunchbase 其他"}, {"id": "其他-5", "title": "工业管道自动化公司 Autofac 获 450 万美元种子轮融资", "summary": "12 月 17 日，工业流体管道自动化制造初创公司 Autofac 宣布完成 450 万美元种子轮融资，由 Root Ventures 领投，旨在用自动化工厂重构航空、化工及数据中心液冷金属管道供应链。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/", "is_cont": false, "section": "其他", "search_text": "工业管道自动化公司 autofac 获 450 万美元种子轮融资 12 月 17 日，工业流体管道自动化制造初创公司 autofac 宣布完成 450 万美元种子轮融资，由 root ventures 领投，旨在用自动化工厂重构航空、化工及数据中心液冷金属管道供应链。 techcrunch 其他"}, {"id": "其他-6", "title": "路肯医疗完成数千万元 A+ 轮融资，获产业资本加持", "summary": "12 月 17 日 36 氪获悉，成立于 2011 年的上海腔镜器械设备生产商路肯医疗完成数千万元 A+ 轮融资，获得产业资本加持，洛杉资本担任财务顾问。", "source": "36氪", "url": "https://36kr.com/p/4115760150955781", "is_cont": false, "section": "其他", "search_text": "路肯医疗完成数千万元 a+ 轮融资，获产业资本加持 12 月 17 日 36 氪获悉，成立于 2011 年的上海腔镜器械设备生产商路肯医疗完成数千万元 a+ 轮融资，获得产业资本加持，洛杉资本担任财务顾问。 36氪 其他"}, {"id": "其他-7", "title": "谷歌在 iPhone 推出独立 Google Finance 应用，支持投资问答", "summary": "12 月 17 日，谷歌面向 iPhone 推出独立 Google Finance 应用，用户可用自然语言提问获取附带网页信源的投资回答，并跨端管理自选股、持仓配置与集中度风险。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/", "is_cont": false, "section": "其他", "search_text": "谷歌在 iphone 推出独立 google finance 应用，支持投资问答 12 月 17 日，谷歌面向 iphone 推出独立 google finance 应用，用户可用自然语言提问获取附带网页信源的投资回答，并跨端管理自选股、持仓配置与集中度风险。 techcrunch 其他"}, {"id": "其他-8", "title": "Readwise 推出 Readwise Books 一体化阅读应用", "summary": "12 月 17 日，Readwise 推出集电子书购买、阅读与阅读进度追踪于一体的应用 Readwise Books，支持导入无数字版权保护 EPUB 文件、同步 Kindle 网页版并拍照记录纸质书页。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/", "is_cont": false, "section": "其他", "search_text": "readwise 推出 readwise books 一体化阅读应用 12 月 17 日，readwise 推出集电子书购买、阅读与阅读进度追踪于一体的应用 readwise books，支持导入无数字版权保护 epub 文件、同步 kindle 网页版并拍照记录纸质书页。 techcrunch 其他"}, {"id": "其他-9", "title": "Pool 推出“照片登录”开发者工具，按需授权相册图片", "summary": "12 月 17 日，相册整理初创公司 Pool 推出开发者工具 Sign in with Photos，允许消费应用按场景仅申请读取所需类型的用户相册截图或照片，无需获取整个相册的完整访问权限。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/", "is_cont": false, "section": "其他", "search_text": "pool 推出“照片登录”开发者工具，按需授权相册图片 12 月 17 日，相册整理初创公司 pool 推出开发者工具 sign in with photos，允许消费应用按场景仅申请读取所需类型的用户相册截图或照片，无需获取整个相册的完整访问权限。 techcrunch 其他"}, {"id": "其他-10", "title": "Spotify 新增跨设备上传与串流个人音频功能", "summary": "12 月 17 日，Spotify 宣布用户可将个人创作曲目、语音备忘或课堂录音上传至曲库，实现在手机、电脑与电视等设备间跨端串流播放及向密友分享。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/", "is_cont": false, "section": "其他", "search_text": "spotify 新增跨设备上传与串流个人音频功能 12 月 17 日，spotify 宣布用户可将个人创作曲目、语音备忘或课堂录音上传至曲库，实现在手机、电脑与电视等设备间跨端串流播放及向密友分享。 techcrunch 其他"}, {"id": "其他-11", "title": "网络安全高管调查：自动化攻击激增令一线防御团队普遍承压", "summary": "12 月 17 日 TechCrunch 采访近十位企业与安全响应高管指出，2026 年人工智能驱动的网络攻击规模空前且年内已多次导致银行与保险机构宕机，防御团队因人手与资源不足普遍面临严重职业倦怠。", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/", "is_cont": false, "section": "其他", "search_text": "网络安全高管调查：自动化攻击激增令一线防御团队普遍承压 12 月 17 日 techcrunch 采访近十位企业与安全响应高管指出，2026 年人工智能驱动的网络攻击规模空前且年内已多次导致银行与保险机构宕机，防御团队因人手与资源不足普遍面临严重职业倦怠。 techcrunch 其他"}, {"id": "其他-12", "title": "麻省理工科技评论剖析中国稀土管控引发全球高度关注的原因", "summary": "12 月 17 日《麻省理工科技评论》发文指出，镝等稀土元素是芯片、汽车电机及风力涡轮机的关键原料，中国在精炼加工领域占据主导地位，近期出口放缓及新限制已使其成为 G20 峰会核心议题。", "source": "麻省理工科技评论", "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/", "is_cont": false, "section": "其他", "search_text": "麻省理工科技评论剖析中国稀土管控引发全球高度关注的原因 12 月 17 日《麻省理工科技评论》发文指出，镝等稀土元素是芯片、汽车电机及风力涡轮机的关键原料，中国在精炼加工领域占据主导地位，近期出口放缓及新限制已使其成为 g20 峰会核心议题。 麻省理工科技评论 其他"}, {"id": "其他-13", "title": "美团数据显示 12 月“跨年好去处”搜索量同比增长 230%", "summary": "12 月 17 日美团数据显示，12 月 1 日至 17 日“跨年好去处”搜索量同比增长 230%，元旦假期异地酒店预订量同比增长约 17%，上海、北京、广州等位居关注度前列。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "其他", "search_text": "美团数据显示 12 月“跨年好去处”搜索量同比增长 230% 12 月 17 日美团数据显示，12 月 1 日至 17 日“跨年好去处”搜索量同比增长 230%，元旦假期异地酒店预订量同比增长约 17%，上海、北京、广州等位居关注度前列。 华尔街见闻 其他"}, {"id": "其他-14", "title": "以军调查称炮弹初速设置过高误击联合国驻叙利亚维和设施", "summary": "当地时间 12 月 17 日晚，以色列国防军公布调查结果称，16 日叙利亚南部联合国缓冲区维和设施遭炮击系人为操作失误致炮弹初速设置过高所致，事件造成 4 名尼泊尔籍维和人员死亡。", "source": "华尔街见闻", "url": "https://wallstreetcn.com/live/hk-stock", "is_cont": false, "section": "其他", "search_text": "以军调查称炮弹初速设置过高误击联合国驻叙利亚维和设施 当地时间 12 月 17 日晚，以色列国防军公布调查结果称，16 日叙利亚南部联合国缓冲区维和设施遭炮击系人为操作失误致炮弹初速设置过高所致，事件造成 4 名尼泊尔籍维和人员死亡。 华尔街见闻 其他"}]}], "total_news": 98}</script>
+<script>
+(function() {
+  const DATA = JSON.parse(document.getElementById("briefing-data").textContent);
+  const STORAGE_KEY = "ft_briefing_read_" + DATA.edition_key;
+
+  let readSet = new Set();
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    if (Array.isArray(saved)) readSet = new Set(saved);
+  } catch (e) {}
+
+  let state = {
+    activeTab: "front", // "front" | "ipo" | section.name
+    mode: "curated",    // "curated" | "all"
+    compact: false,     // false = full summary, true = headline stream
+    query: "",
+    hideRead: false,
+    expandedSections: new Set(),
+  };
+
+  function saveRead() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...readSet])); } catch (e) {}
+    updateReadCounter();
+  }
+
+  function updateReadCounter() {
+    document.getElementById("readCounter").textContent = `已读 ${readSet.size}/${DATA.total_news}`;
+  }
+
+  function escapeHtml(s) {
+    return (s || "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function renderHeader() {
+    document.getElementById("mastTitle").textContent = DATA.title;
+    document.getElementById("mastMeta").innerHTML =
+      `<span>${DATA.meta_html}</span>` +
+      `<span>IPO 近期变动 <strong>${DATA.ipos.length}</strong> 家 · 行业新闻 <strong>${DATA.total_news}</strong> 条</span>`;
+    document.getElementById("ipoCountLabel").textContent = `共 ${DATA.ipos.length} 家`;
+    updateReadCounter();
+  }
+
+  function renderTabs() {
+    const tabs = [
+      { id: "front", label: "头版全览" },
+      { id: "ipo", label: `IPO 追踪 (${DATA.ipos.length})` },
+      ...DATA.sections.map(s => ({ id: s.name, label: `${s.name} (${s.count})` })),
+    ];
+    const el = document.getElementById("sectionTabs");
+    el.innerHTML = tabs.map(t =>
+      `<button class="tab-btn ${state.activeTab === t.id ? "active" : ""}" data-tab="${escapeHtml(t.id)}">${escapeHtml(t.label)}</button>`
+    ).join("");
+    el.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.activeTab = btn.dataset.tab;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
+  function renderIpoCards(targetEl, ipos) {
+    targetEl.innerHTML = ipos.map(ipo => `
+      <div class="ipo-card">
+        <div class="ipo-top">
+          <span class="ipo-tag">${escapeHtml(ipo.tag)}</span>
+          ${ipo.primary_url ? `<a class="ipo-pdf-btn" href="${escapeHtml(ipo.primary_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ipo.primary_label)} ↗</a>` : ""}
+        </div>
+        <h4>${escapeHtml(ipo.company)}</h4>
+        <div class="ipo-meta">${ipo.node_html}</div>
+        <div class="ipo-meta"><strong>主营业务：</strong>${ipo.biz_html}</div>
+        <div class="ipo-fin"><strong>基础财务：</strong>${ipo.fin_html}</div>
+      </div>
+    `).join("");
+  }
+
+  function renderFrontPage() {
+    const frontEl = document.getElementById("frontPage");
+    const showFront = state.activeTab === "front" && !state.query;
+    frontEl.classList.toggle("hidden", !showFront);
+    if (!showFront) return;
+
+    const lead = DATA.sections[0]?.items[0];
+    const sub1 = DATA.sections[1]?.items[0];
+    const sub2 = DATA.sections[4]?.items[0];
+
+    document.getElementById("leadContainer").innerHTML = lead ? `
+      <article class="lead-card">
+        <div class="kicker">LEAD STORY · 头版头条 · ${escapeHtml(lead.section)}</div>
+        <h3>${escapeHtml(lead.title)}</h3>
+        <p class="news-summary">${escapeHtml(lead.summary)}</p>
+        <div class="news-footer">
+          <span><a href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(lead.source)} ↗</a></span>
+        </div>
+      </article>
+    ` : "";
+
+    document.getElementById("subLeadsContainer").innerHTML = [sub1, sub2].filter(Boolean).map(item => `
+      <article class="sub-lead-card">
+        <div class="kicker">${escapeHtml(item.section)}</div>
+        <h4>${escapeHtml(item.title)}</h4>
+        <p class="news-summary">${escapeHtml(item.summary)}</p>
+        <div class="news-footer">
+          <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.source)} ↗</a>
+        </div>
+      </article>
+    `).join("");
+
+    renderIpoCards(document.getElementById("ipoList"), DATA.ipos);
+    document.getElementById("snapshotBox").innerHTML =
+      `<strong>全市场在审快照</strong><ul>${DATA.snapshot_html.map(s => `<li>${s}</li>`).join("")}</ul>`;
+  }
+
+  function renderIpoTab() {
+    const el = document.getElementById("ipoFullSection");
+    const q = state.query.trim().toLowerCase();
+    const matchedIpos = q ? DATA.ipos.filter(x => x.search_text.includes(q)) : DATA.ipos;
+    const show = (state.activeTab === "ipo") || (q && matchedIpos.length > 0 && state.activeTab === "front");
+    el.classList.toggle("hidden", !show);
+    if (!show) return;
+
+    el.innerHTML = `
+      <div class="section-head">
+        <div class="section-head-left">
+          <div class="kicker">EQUITY CAPITAL MARKETS</div>
+          <h2>官方 IPO 追踪 · 近期变动</h2>
+        </div>
+        <span class="section-count">显示 ${matchedIpos.length} / ${DATA.ipos.length} 家</span>
+      </div>
+      <div class="news-grid" id="ipoTabGrid"></div>
+      <div class="snapshot-box"><strong>全市场在审快照</strong><ul>${DATA.snapshot_html.map(s => `<li>${s}</li>`).join("")}</ul></div>
+    `;
+    const grid = document.getElementById("ipoTabGrid");
+    grid.innerHTML = matchedIpos.map(ipo => `
+      <article class="news-card">
+        <div>
+          <div class="ipo-top">
+            <span class="ipo-tag">${escapeHtml(ipo.tag)}</span>
+            ${ipo.primary_url ? `<a class="ipo-pdf-btn" href="${escapeHtml(ipo.primary_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ipo.primary_label)} ↗</a>` : ""}
+          </div>
+          <h3>${escapeHtml(ipo.company)}</h3>
+          <p class="news-summary">${ipo.node_html}</p>
+          <p class="news-summary"><strong>主营业务：</strong>${ipo.biz_html}</p>
+          <div class="ipo-fin"><strong>基础财务：</strong>${ipo.fin_html}</div>
+        </div>
+      </article>
+    `).join("");
+  }
+
+  function renderNewsSections() {
+    const container = document.getElementById("newsSections");
+    const q = state.query.trim().toLowerCase();
+
+    if (state.activeTab === "ipo" && !q) {
+      container.innerHTML = "";
+      document.getElementById("emptyState").classList.add("hidden");
+      return;
+    }
+
+    const targetSections = (state.activeTab === "front" || state.activeTab === "ipo")
+      ? DATA.sections
+      : DATA.sections.filter(s => s.name === state.activeTab);
+
+    let totalRendered = 0;
+    const htmlChunks = [];
+
+    for (const sec of targetSections) {
+      let items = sec.items;
+      if (q) items = items.filter(it => it.search_text.includes(q));
+      if (state.hideRead) items = items.filter(it => !readSet.has(it.id));
+      if (!items.length) continue;
+
+      const isSingleSection = state.activeTab === sec.name;
+      const showAllHere = state.mode === "all" || !!q || isSingleSection || state.expandedSections.has(sec.name);
+      const visibleItems = showAllHere ? items : items.slice(0, 4);
+      const remaining = items.length - visibleItems.length;
+      totalRendered += visibleItems.length;
+
+      const cardsHtml = visibleItems.map(it => {
+        const isRead = readSet.has(it.id);
+        const cleanTitle = it.title.replace(/^\[续\]\s*/, "");
+        const badge = it.is_cont ? `<span class="cont-badge">续</span>` : "";
+        return `
+          <article class="news-card ${isRead ? "is-read" : ""} ${state.compact ? "compact" : ""}" data-id="${escapeHtml(it.id)}">
+            <div>
+              <div class="news-card-head">
+                <h3 class="news-title">${badge}${escapeHtml(cleanTitle)}</h3>
+              </div>
+              <p class="news-summary">${escapeHtml(it.summary)}</p>
+            </div>
+            <div class="news-footer">
+              <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.source)} ↗</a>
+              <label class="read-check">
+                <input type="checkbox" class="read-box" data-id="${escapeHtml(it.id)}" ${isRead ? "checked" : ""} />
+                已读
+              </label>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      const expandBar = remaining > 0 ? `
+        <div class="expand-bar">
+          <button class="expand-btn" data-expand="${escapeHtml(sec.name)}">展开「${escapeHtml(sec.name)}」其余 ${remaining} 条新闻</button>
+        </div>
+      ` : "";
+
+      htmlChunks.push(`
+        <section class="section-block">
+          <div class="section-head">
+            <div class="section-head-left">
+              <div class="kicker">${escapeHtml(sec.en)}</div>
+              <h2>${escapeHtml(sec.name)}</h2>
+            </div>
+            <span class="section-count">共 ${items.length} 条${remaining > 0 ? `（当前显示精选 ${visibleItems.length} 条）` : ""}</span>
+          </div>
+          <div class="news-grid">${cardsHtml}</div>
+          ${expandBar}
+        </section>
+      `);
+    }
+
+    container.innerHTML = htmlChunks.join("");
+
+    // Bind events
+    container.querySelectorAll(".news-title").forEach(h3 => {
+      h3.addEventListener("click", () => {
+        const card = h3.closest(".news-card");
+        if (card.classList.contains("compact")) {
+          card.classList.toggle("expanded");
+        }
+      });
+    });
+
+    container.querySelectorAll(".read-box").forEach(chk => {
+      chk.addEventListener("change", () => {
+        const id = chk.dataset.id;
+        if (chk.checked) readSet.add(id);
+        else readSet.delete(id);
+        saveRead();
+        if (state.hideRead) renderAll();
+        else chk.closest(".news-card").classList.toggle("is-read", chk.checked);
+      });
+    });
+
+    container.querySelectorAll(".expand-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.expandedSections.add(btn.dataset.expand);
+        renderNewsSections();
+      });
+    });
+
+    const ipoVisible = !document.getElementById("ipoFullSection").classList.contains("hidden");
+    const frontVisible = !document.getElementById("frontPage").classList.contains("hidden");
+    document.getElementById("emptyState").classList.toggle("hidden", totalRendered > 0 || ipoVisible || frontVisible);
+  }
+
+  function renderAll() {
+    renderTabs();
+    renderFrontPage();
+    renderIpoTab();
+    renderNewsSections();
+  }
+
+  document.getElementById("modeCurated").addEventListener("click", () => {
+    state.mode = "curated";
+    state.expandedSections.clear();
+    document.getElementById("modeCurated").classList.add("active");
+    document.getElementById("modeAll").classList.remove("active");
+    renderAll();
+  });
+
+  document.getElementById("modeAll").addEventListener("click", () => {
+    state.mode = "all";
+    document.getElementById("modeAll").classList.add("active");
+    document.getElementById("modeCurated").classList.remove("active");
+    renderAll();
+  });
+
+  document.getElementById("densityToggle").addEventListener("click", (e) => {
+    state.compact = !state.compact;
+    e.target.classList.toggle("active", state.compact);
+    e.target.textContent = state.compact ? "切换：完整摘要" : "切换：极简标题流";
+    renderNewsSections();
+  });
+
+  document.getElementById("searchBox").addEventListener("input", (e) => {
+    state.query = e.target.value;
+    renderAll();
+  });
+
+  document.getElementById("hideReadChk").addEventListener("change", (e) => {
+    state.hideRead = e.target.checked;
+    renderAll();
+  });
+
+  renderHeader();
+  renderAll();
+})();
+</script>
+</body>
+</html>
