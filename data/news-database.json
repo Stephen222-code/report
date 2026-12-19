@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:17:27",
+  "updated_at": "2026-12-19 09:42:20",
   "latest_date": "2026-12-19",
   "dates": [
     "2026-12-19",
@@ -5362,6 +5362,26 @@
   ],
   "podcasts": [
     {
+      "id": "bc:lutnick-testifies-market-rallies-rsi-potential-b",
+      "slug": "lutnick-testifies-market-rallies-rsi-potential-b",
+      "date": "2026-12-19",
+      "show_id": "allin",
+      "show_name": "All-In",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+      "title_orig": "Chamath Palihapitiya × Jason Calacanis × David Sacks × David Friedberg",
+      "dek": "NVIDIA’s nearly 12% “Lutnick rally” leaves unresolved whether durable differentiation can defend hardware returns or stronger software will erode AI-chip and memory scarcity premiums. Chamath reads an Anthropic chart as compressing 5,300 employees’ March workload into 3.8 hours by October; Sacks’s two-to-three-year export-control window and AEI’s 2030 Chinese self-sufficiency projection make domestic compute and energy buildout the key watchpoint.",
+      "lang": "EN",
+      "duration_min": 78,
+      "chips": [
+        "ai_software",
+        "semis",
+        "equities",
+        "person:Chamath Palihapitiya"
+      ],
+      "url": "https://bidclub.ai/episodes/lutnick-testifies-market-rallies-rsi-potential-b",
+      "source_url": "https://www.youtube.com/watch?v=5MY_uE3aTmk"
+    },
+    {
       "id": "bc:episode-207-december-18-2026",
       "slug": "episode-207-december-18-2026",
       "date": "2026-12-18",
@@ -5937,26 +5957,6 @@
       ],
       "url": "https://bidclub.ai/episodes/todd-combs-learning-from-buffett-backing-anthrop",
       "source_url": "https://www.youtube.com/watch?v=YYp8i_GjTSA"
-    },
-    {
-      "id": "bc:gaonengliang-2026-12-15-vol-248",
-      "slug": "gaonengliang-2026-12-15-vol-248",
-      "date": "2026-12-15",
-      "show_id": "gaonengliang",
-      "show_name": "高能量",
-      "title": "Vol.248 访问思考者2｜对话刘海龙：出圈、网暴与舆论逻辑",
-      "title_orig": "李翔 × 李丰 × 刘海龙",
-      "dek": "传统媒体收缩不等于传播业萎缩：刘海龙称自媒体约1亿—2亿、专业主播约3000万—4000万，行业前所未有地发达。二创与低成本AI短剧释放参与和长尾需求，但平台闭环、流量激励加重治理责任，AI影响消费者的路径或更隐蔽。",
-      "lang": "ZH",
-      "duration_min": 134,
-      "chips": [
-        "consumer",
-        "ai_software",
-        "person:李翔",
-        "person:李丰"
-      ],
-      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-15-vol-248",
-      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b20df80ee39310e2efda766"
     }
   ],
   "briefings": {
@@ -6022,28 +6022,28 @@
       "label": "BidClub 播客 · 核心总结与素材推荐",
       "updated": "2026-12-19",
       "summary": [
+        "All-In｜Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will：NVIDIA’s nearly 12% “Lutnick rally” leaves unresolved whether durable differentiation can defend har",
         "Biotech Hangout｜Episode 207 - December 18, 2026：Roughly $150 billion in biotech M&A rewarded new biology and standalone businesses; Insmed’s favorab",
-        "The Cognitive Revolution｜AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?：Astra 6.3’s better taste and task completion strengthen whole-job delegation; Warp reports PR costs ",
-        "The a16z Show｜How Blue Owl Went From Lending Money to Building Data Centers With Meta：Blue Owl’s data-center model uses typically 20-year leases with rent escalators, relying on hypersca"
+        "The Cognitive Revolution｜AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?：Astra 6.3’s better taste and task completion strengthen whole-job delegation; Warp reports PR costs "
       ],
       "career": [
         {
-          "title": "Episode 207 - December 18, 2026",
-          "angle": "职场切口：提炼 Biotech Hangout 中的可迁移工作方法与行业趋势。"
+          "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+          "angle": "职场切口：提炼 All-In 中的可迁移工作方法与行业趋势。"
         },
         {
-          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
-          "angle": "职场切口：提炼 The Cognitive Revolution 中的可迁移工作方法与行业趋势。"
+          "title": "Episode 207 - December 18, 2026",
+          "angle": "职场切口：提炼 Biotech Hangout 中的可迁移工作方法与行业趋势。"
         }
       ],
       "finance": [
         {
-          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
-          "angle": "罗尼财经切口：提炼 The Cognitive Revolution 中的宏观/资本周期与商业壁垒判断。"
+          "title": "Episode 207 - December 18, 2026",
+          "angle": "罗尼财经切口：提炼 Biotech Hangout 中的宏观/资本周期与商业壁垒判断。"
         },
         {
-          "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
-          "angle": "罗尼财经切口：提炼 The a16z Show 中的宏观/资本周期与商业壁垒判断。"
+          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
+          "angle": "罗尼财经切口：提炼 The Cognitive Revolution 中的宏观/资本周期与商业壁垒判断。"
         }
       ]
     }
