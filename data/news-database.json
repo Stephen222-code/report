@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:42:20",
+  "updated_at": "2026-12-19 16:31:52",
   "latest_date": "2026-12-19",
   "dates": [
     "2026-12-19",
@@ -5362,6 +5362,26 @@
   ],
   "podcasts": [
     {
+      "id": "bc:20vc-10-investing-lessons-from-1-000-angel-inves",
+      "slug": "20vc-10-investing-lessons-from-1-000-angel-inves",
+      "date": "2026-12-19",
+      "show_id": "20vc",
+      "show_name": "20VC",
+      "title": "Ed Lando: 10 lessons from 1,000 angel investments",
+      "title_orig": "Harry Stebbings × Ed Lando",
+      "dek": "Lando makes about 100 initial investments yearly, using quick low-six-figure checks to build access before larger bets on familiar founders. His team passed on Etched around $25 million; Hugging Face’s pet app led him to miss four or five chances. Juicebox took 18–24 months to find direction, underscoring the value of founder diligence and fresh follow-on conviction over headline growth.",
+      "lang": "EN",
+      "duration_min": 76,
+      "chips": [
+        "ai_software",
+        "biotech",
+        "vc_pe",
+        "person:Harry Stebbings"
+      ],
+      "url": "https://bidclub.ai/episodes/20vc-10-investing-lessons-from-1-000-angel-inves",
+      "source_url": "https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando"
+    },
+    {
       "id": "bc:lutnick-testifies-market-rallies-rsi-potential-b",
       "slug": "lutnick-testifies-market-rallies-rsi-potential-b",
       "date": "2026-12-19",
@@ -5937,26 +5957,6 @@
       ],
       "url": "https://bidclub.ai/episodes/greenoaks-thrive-sequoia-s-200m-bet-ai-security",
       "source_url": "https://www.youtube.com/watch?v=AyjA4JRhgoA"
-    },
-    {
-      "id": "bc:todd-combs-learning-from-buffett-backing-anthrop",
-      "slug": "todd-combs-learning-from-buffett-backing-anthrop",
-      "date": "2026-12-15",
-      "show_id": "iltb",
-      "show_name": "Invest Like the Best",
-      "title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
-      "title_orig": "Patrick O'Shaughnessy × Todd Combs",
-      "dek": "Berkshire’s scale shrank Combs’s relevant universe from 500–1,000 companies to roughly 50, leaving even his strongest years just 200–300 basis points ahead. At JPMorgan, $10 billion of permanent capital backs later-stage private companies after proof reduces uncertainty; he preferred Anthropic at $350 billion to earlier, less certain rounds, while requiring substantial upside to justify the price.",
-      "lang": "EN",
-      "duration_min": 121,
-      "chips": [
-        "ai_software",
-        "equities",
-        "vc_pe",
-        "person:Patrick O'Shaughnessy"
-      ],
-      "url": "https://bidclub.ai/episodes/todd-combs-learning-from-buffett-backing-anthrop",
-      "source_url": "https://www.youtube.com/watch?v=YYp8i_GjTSA"
     }
   ],
   "briefings": {
@@ -6022,28 +6022,28 @@
       "label": "BidClub 播客 · 核心总结与素材推荐",
       "updated": "2026-12-19",
       "summary": [
+        "20VC｜Ed Lando: 10 lessons from 1,000 angel investments：Lando makes about 100 initial investments yearly, using quick low-six-figure checks to build access ",
         "All-In｜Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will：NVIDIA’s nearly 12% “Lutnick rally” leaves unresolved whether durable differentiation can defend har",
-        "Biotech Hangout｜Episode 207 - December 18, 2026：Roughly $150 billion in biotech M&A rewarded new biology and standalone businesses; Insmed’s favorab",
-        "The Cognitive Revolution｜AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?：Astra 6.3’s better taste and task completion strengthen whole-job delegation; Warp reports PR costs "
+        "Biotech Hangout｜Episode 207 - December 18, 2026：Roughly $150 billion in biotech M&A rewarded new biology and standalone businesses; Insmed’s favorab"
       ],
       "career": [
         {
-          "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
-          "angle": "职场切口：提炼 All-In 中的可迁移工作方法与行业趋势。"
+          "title": "Ed Lando: 10 lessons from 1,000 angel investments",
+          "angle": "职场切口：提炼 20VC 中的可迁移工作方法与行业趋势。"
         },
         {
-          "title": "Episode 207 - December 18, 2026",
-          "angle": "职场切口：提炼 Biotech Hangout 中的可迁移工作方法与行业趋势。"
+          "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+          "angle": "职场切口：提炼 All-In 中的可迁移工作方法与行业趋势。"
         }
       ],
       "finance": [
         {
-          "title": "Episode 207 - December 18, 2026",
-          "angle": "罗尼财经切口：提炼 Biotech Hangout 中的宏观/资本周期与商业壁垒判断。"
+          "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+          "angle": "罗尼财经切口：提炼 All-In 中的宏观/资本周期与商业壁垒判断。"
         },
         {
-          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
-          "angle": "罗尼财经切口：提炼 The Cognitive Revolution 中的宏观/资本周期与商业壁垒判断。"
+          "title": "Episode 207 - December 18, 2026",
+          "angle": "罗尼财经切口：提炼 Biotech Hangout 中的宏观/资本周期与商业壁垒判断。"
         }
       ]
     }
