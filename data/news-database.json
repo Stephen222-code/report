@@ -1,13 +1,649 @@
 {
-  "updated_at": "2026-12-19 16:31:52",
-  "latest_date": "2026-12-19",
+  "updated_at": "2026-12-20 08:24:36",
+  "latest_date": "2026-12-20",
   "dates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16"
   ],
   "articles": [
+    {
+      "id": "d7d0f9733b2d",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "腾讯 WorkBuddy 内置模型接入 2.4 万亿参数千问 Qwen4-Max",
+      "fact": "12 月 19 日，腾讯 WorkBuddy 宣布内置模型接入阿里最新一代千问大模型 Qwen4-Max；该模型基于 Qwen4 全新架构，拥有 2.4 万亿参数，具备原生视觉能力并支持百万级上下文窗口；因算力资源紧张，目前优先向订阅用户开放调用，后续随资源充裕逐步面向全体用户开放。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566761",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "25412d5cb7df",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "美国联邦航空局局长私下推动人工智能接管部分空管工作",
+      "fact": "12 月 19 日媒体援引美国联邦航空局内部人员及近期会议记录称，局长布莱恩·贝德福德正大力推动人工智能接手部分原由空中交通管制员承担的工作；该构想仍处早期且无明确时间表、可能耗时数年，但较该局公开表述更为激进。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118600563625988",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "35f9009797f4",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "监管",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "美国参议院民主党领袖舒默称新一届国会优先推动人工智能监管立法",
+      "fact": "继前一日众议院民主党公布新国会首月人工智能“权利法案”议程后，12 月 18 日美国国会参议院民主党领袖查克·舒默表示，为人工智能设置监管护栏将是民主党在新一届国会的“最高优先事项”，计划在履职初期推进相关立法。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566850",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "d1ba49e278fa",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "甲骨文与 OpenAI 新墨西哥州数据中心配套天然气管道二度延期至 5 月",
+      "fact": "管道开发商 Energy Transfer LP 于 12 月 18 日提交文件显示，甲骨文为 OpenAI 在新墨西哥州建设的“木星计划”大型数据中心配套“绿辣椒”天然气管道投运时间再延三个月至 2027 年 5 月 17 日（原定 2026 年 8 月 15 日，后延至 2 月 1 日）；双方已敦促联邦监管加快审批并警示延期可能拖累数据中心投产。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566702",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "11dabcb05ff3",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "江苏辉星动力全球首发第四类双星齿轮减速器，拟 3 至 5 个月上市",
+      "fact": "12 月 18 日，江苏辉星动力科技全球首发谐波、RV、行星之外的第四类（双星齿轮）减速器，采用原创 2Z-X(E)/元星构型与波浪形对称齿廓，主打型号整机长度较传统行星减速器缩短 40 毫米以上且可依托国产设备生产；目前已进入小规模量产验证阶段，主力型号预计 3 至 5 个月投放市场。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566699",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "1948d7609bb1",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "产品",
+      "is_major": true,
+      "xhs_tags": [
+        "新赛道/估值锚"
+      ],
+      "title": "北京人形机器人创新中心推出共生计划，五年拟投 30 亿元生态资源",
+      "fact": "12 月 19 日，北京人形机器人创新中心总经理熊友军发布共生计划与冠军之约马拉松联队招募计划：未来五年拟投入 30 亿元生态资源覆盖产业、学术、开发者与标准四大圈层，配套千台本体学术共创、十万图形处理器小时算力扶持、场景悬赏及亿元标杆项目扶持，并面向全球招募联合战队依托马拉松赛事打磨运动控制、感知与动态平衡技术。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566859",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "30亿元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "ecb697be7bee",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [
+        "新赛道/估值锚"
+      ],
+      "title": "北京人形发布量产级通用轮式人形机器人天轶 3.0",
+      "fact": "12 月 19 日，在“万物·生”大会现场，北京人形正式发布最新款量产级通用轮式人形机器人天轶 3.0，面向工业制造、物流仓储、电力运检及科研实验等真实产业场景。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566860",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "ada5d46429bd",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "世界人工智能合作组织在上海进入实体化运行新阶段",
+      "fact": "12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行，审议通过理事会议事规则与秘书处工作条例、任命首任秘书长并部署 2027 年重点工作；外交部长王毅出席致辞称，作为人工智能领域首个政府间国际组织，应让安全可控成为压舱石，坚持以人为本、向上向善、普惠包容。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566844",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "2cdcfbd5f187",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "a16z 合伙人 Martin Casado 称无需恐慌人工智能网络安全末日",
+      "fact": "12 月 18 日，曾早期投资 Cursor、OpenRouter 与 World Labs 并具美国国防部及劳伦斯利弗莫尔国家实验室网安背景的 a16z 合伙人 Martin Casado 受访表示，人工智能虽降低黑客门槛，但也同步武装防御者，网络安全属低风险且行业具备成熟预案；他将当前宕机潮类比“千年虫”系统修补阵痛期，认为暴露漏洞终将催生更安全系统，但坦言对人工智能生物武器风险暂无把握。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "546d13df7ead",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "Anthropic 限制下一代 Opus 参与大模型预训练研究，马斯克质疑波及过宽",
+      "fact": "继前一日推迟预训练六周引发华尔街增速分歧后，当地时间 12 月 18 日 Anthropic 联合创始人萨姆·麦坎德利什宣布扩大 Claude 安全防护：从下一代 Opus 模型起禁止用于大语言模型预训练研究，被拦截任务在应用中自动回退至较早版本（开发者接口可选启用），且自 Fable 5.2 起已调整训练以放缓大语言模型研发能力增幅、避免显著超过 Opus 5.5（不涉非大语言模型编程及机器学习）；马斯克回应称安全防护波及过广，以 Tim Sweeney 进行数学研究遭封号为例警示或冲击技术开发者。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566735",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "2a8caeed5b07",
+      "date": "2026-12-20",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "Anthropic 周五股价涨超 12%，总市值突破 2 万亿美元",
+      "fact": "继前一日获摩根大通与富国银行首次覆盖并给出超配评级后，12 月 18 日美股收盘科技股整体走强，Anthropic 股价单日大涨超 12%，总市值正式突破 2 万亿美元；同日特斯拉涨超 4%，微软、苹果、英伟达涨超 2%，热门中概股小鹏集团涨超 6%、蔚来涨超 5%、爱奇艺涨超 3%。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118445388828932",
+      "is_followup": true,
+      "metrics": [
+        {
+          "v": "12%",
+          "hl": "up"
+        },
+        {
+          "v": "4%",
+          "hl": "warn"
+        },
+        {
+          "v": "2%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "dc6eb9991e7b",
+      "date": "2026-12-20",
+      "sector": "半导体",
+      "signal": "融资",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "航天级硅光企业聿凡领光完成近亿元 Pre-A+ 连续多轮融资",
+      "fact": "12 月 19 日，聚焦星上激光通信单机、光传输子系统及硅光异质集成的上海聿凡领光通信宣布完成 Pre-A+ 连续多轮近亿元融资，上海厚毅资本、合肥产投、合肥兴泰与一元航天新进，老股东广州科学城与誉华资本跟投；公司已有近 30 台/套产品在轨并连续建链超 6000 小时，本轮资金将推动其向太空算力基础设施光传输延伸及产线量产升级。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566825",
+      "is_followup": false,
+      "metrics": [],
+      "deal": {
+        "target": "航天级硅光企业聿凡领光",
+        "deal_type": "融资",
+        "stage": "早期",
+        "round": "Pre-A+",
+        "amount": "近亿元",
+        "valuation": "—",
+        "multiple": "—",
+        "investors": "—",
+        "is_mega": false
+      }
+    },
+    {
+      "id": "879b4da7b20f",
+      "date": "2026-12-20",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "本田因线束过热短路风险在美国召回 1634 辆 NC750X 摩托车",
+      "fact": "12 月 19 日美国国家公路交通安全管理局通报，本田将在美国召回 1634 辆 2024 至 2026 款 NC750X 摩托车，因交流发电机定子线束连接器压接不当，可能导致过热并引发电气短路及起火风险。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118919836487688",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "12b285771fe7",
+      "date": "2026-12-20",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "国家能源局：11 月全社会用电量 8720 亿千瓦时，同比增 4.3% 创下半年新高",
+      "fact": "12 月 19 日国家能源局数据显示，2026 年 11 月全国全社会用电量达 8720 亿千瓦时，同比增长 4.3%，较 9 月与 10 月分别提高 3.1 和 2.8 个百分点，创下半年以来最高增速。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118822736760839",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "4.3%",
+          "hl": "up"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "7fb247b50970",
+      "date": "2026-12-20",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "三部门通报“尊界 V800”制动踏板支架断裂属设计问题，江淮汽车启动召回",
+      "fact": "12 月 19 日，工信部、中央网信办与市场监管总局联合调查组通报，尊界 V800 制动踏板总成支架断裂发生于销轴孔处、属常温瞬时过载断裂，主因江淮汽车基于同平台修改方案时未充分评估结构变化对承载能力的影响、存在结构强度设计问题，未发现制造工艺或装配质量问题；江淮汽车已完成设计改进并制定召回方案，同日公告称初步评估召回对当期经营业绩不产生重大影响，对部分车型销售产生一定影响。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118460919779590",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "04834265dcf0",
+      "date": "2026-12-20",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "追觅确认退出 2027 年国际消费电子展，转向聚焦产品与交付",
+      "fact": "12 月 19 日，追觅方面确认退出 2027 年国际消费电子展（CES），表示原计划以主营业务参展但临时协调困难，现阶段希望将更多资源投入产品、交付与用户服务。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118756397371398",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "fe221e2a99fa",
+      "date": "2026-12-20",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "贵州茅台定调 2027 年以市场稳定为重中之重，保持渠道低库存",
+      "fact": "12 月 19 日贵州茅台官微披露 12 月 14 日市场工作会精神，要求推动市场生态由“规模导向”转向“质量导向”，将市场稳定作为 2027 年工作的重中之重，以真实动销指导投放、科学把握供给节奏，保持渠道低库存与动销顺畅。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118878674882566",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "035dd538ba30",
+      "date": "2026-12-20",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "苹果将 iPhone 6s Plus 与 XS Max 列入停产名单，不再提供官方维修",
+      "fact": "12 月 19 日，苹果更新过时与停产产品清单，将 iPhone 6s Plus 与 iPhone XS Max 正式划入停产产品，苹果及授权服务商不再提供官方硬件维修服务及原装零部件供应。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118559842881538",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "66578a3e9be4",
+      "date": "2026-12-20",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "段永平现身泡泡玛特纽约第五大道美国首家旗舰店开业剪彩",
+      "fact": "继前一日披露泡泡玛特美国首家旗舰店开业及回购股份后，12 月 19 日获悉知名投资人段永平现身纽约第五大道旗舰店开业现场，与创始人王宁共同剪彩；泡泡玛特目前在美已开设超 100 家门店，明年将继续深化旗舰店布局。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566784",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "af18532bea65",
+      "date": "2026-12-20",
+      "sector": "公司公告",
+      "signal": "并购",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "中信资本被传考虑出售麦当劳中国部分股权，回应称不置评",
+      "fact": "12 月 18 日外媒报道称中信资本正考虑出售麦当劳中国部分股权并拟动用约 5000 万美元出售所得偿还债务；中信资本回应不对市场传闻置评，消息人士称中信资本联合体仍将为控股股东；自 2017 年初 20.8 亿美元入主以来，麦当劳中国门店已由两千余家增至约 8400 家。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118758463688963",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "5000万美元",
+          "hl": "warn"
+        },
+        {
+          "v": "20.8亿美元",
+          "hl": "warn"
+        }
+      ],
+      "deal": {
+        "target": "中信资本被传考虑出售麦当劳中国部分股权，回应称不",
+        "deal_type": "并购",
+        "stage": "并购",
+        "round": "并购/收购",
+        "amount": "未披露",
+        "valuation": "—",
+        "multiple": "—",
+        "investors": "—",
+        "is_mega": false
+      }
+    },
+    {
+      "id": "94a42b5a9773",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "首批主动交易型开放式指数基金上市满月，部分产品换仓超三成",
+      "fact": "12 月 19 日上证报梳理每日申购赎回清单发现，首批主动 ETF 上市近一个月调仓提速，部分产品在持股数量不变情况下更换超三成重仓股，增配方向集中于医药生物与机械设备板块，银行与电子板块则更重个股精选。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118560546541826",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "693378418ad2",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "美韩领导人同意继续磋商应对双边贸易逆差扩大",
+      "fact": "12 月 19 日韩国官员透露，美国总统特朗普与韩国总统李在明同意继续开展双边磋商，讨论如何应对不断扩大的美韩贸易逆差。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118672392392960",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "7f251e8b81c7",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "纳斯达克 100 指数年度调整 12 月 21 日生效，Anthropic 等五家公司获纳入",
+      "fact": "纳斯达克公布纳斯达克 100 指数年度重组结果，Anthropic（依快速纳入规则）、通用汽车、希尔顿、金佰利与 Medline 获纳入，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology 与 Old Dominion Freight Line 被剔除，调整将于 2026 年 12 月 21 日周一开盘前生效。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118780136542217",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "a48c5599c840",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "河南省印发“十五五”美丽河南规划，支持企业发行绿色债券与推广绿色保险",
+      "fact": "12 月 19 日河南省政府印发《美丽河南建设“十五五”规划》，提出加大财政支持、巩固黄河流域横向生态补偿、推进信阳市等气候投融资试点，并明确支持符合条件的企业发行绿色债券、引导保险机构推广绿色保险产品。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118753322799106",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "d5d28f70c856",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "国际问题专家杨希雨：美国对华科技限制现路线分歧，中国具中长期规划优势",
+      "fact": "12 月 18 日在 Alpha 峰会上，杨希雨指出美国对外高科技限制分化为“逢先进必堵”与“次先进可卖”两种思路，后者以特朗普和黄仁勋为代表，意在避免全面禁售倒逼强大竞争对手；并称在中美人工智能竞赛中中国具备五年及中长期规划的连续性优势，而美国受四年大选周期制约难以维持长远规划。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3788441",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "813b456e5572",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "国际问题专家杨希雨警示 2027 年下半年美债上限与美国政府关门风险",
+      "fact": "12 月 18 日在 Alpha 峰会上，国际问题评论员杨希雨称 2027 年全球市场最确定的“黑天鹅”可能是美债及 2027 年下半年债务上限与政府关门风险，指出债务高企背景下特朗普政府无缩减开支意图，且国防预算拟由 9000 多亿美元进一步申请至 1.5 万亿美元。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3788443",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "82b6633bea6f",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "国内足金饰品克价小幅回落，周生生报 1110 元跌 9 元",
+      "fact": "12 月 19 日国内黄金珠宝品牌境内足金首饰价格微调，周生生报价 1110 元/克（较昨日跌 9 元）、周大福报价 1111 元/克（跌 5 元）、老凤祥报价 1106 元/克（跌 9 元）。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118772622856454",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "4de9b9de95d9",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "上交所与中证指数公司将于 12 月 21 日发布两条上证公募不动产信托基金指数",
+      "fact": "12 月 18 日，上交所和中证指数公司公告将于 12 月 21 日正式发布上证 REITs 全收益指数与上证 REITs 价格指数，以沪市上市公募 REITs 为样本，提供统一表征基准与投资标尺。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118561371607303",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "9a3e0d2b010e",
+      "date": "2026-12-20",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "A 股消费电子板块融资余额止跌回升至逾 2598 亿元，16 只超跌股获高增长预期",
+      "fact": "12 月 19 日证券时报统计万得消费电子板块 166 只概念股显示，截至 12 月 17 日融资余额超 2598 亿元、较 11 月末增约 20 亿元并终结连降五个月；截至 12 月 18 日板块指数年内跌 7.11%，56 股逆势上涨（胜蓝股份、共达电声、风华高科、东尼电子涨超 80%），16 只年内跌超 10% 个股获机构一致预测 2026 与 2027 年净利增幅均超 30%。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118557609201668",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "2598亿元",
+          "hl": "down"
+        },
+        {
+          "v": "20亿元",
+          "hl": "warn"
+        },
+        {
+          "v": "7.11%",
+          "hl": "down"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "85c936bdfa68",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "美国交通部长达菲再催国会拨款升级航空交通管制系统",
+      "fact": "12 月 18 日美国交通部长肖恩·达菲表示，上月全美航班停飞事件后交通部已推进联邦航空局航空通信网络监管改革，多家科技企业正提供技术协助，目前需要国会追加更多资金用于升级航空交通管制系统。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2566818",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "b18d7a0ddc24",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "秘鲁 Poderosa 金矿通报十天内遭遇第二次袭击",
+      "fact": "12 月 19 日消息，秘鲁大型金矿企业 Poderosa 报告其矿区在十天内遭遇第二次袭击。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "6471771f0208",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [
+        "新赛道/估值锚"
+      ],
+      "title": "百亿美元独角兽 Colossal 遭纽约时报质疑恐狼基因编辑实情",
+      "fact": "12 月 18 日 TechCrunch 援引《纽约时报》专利核查称，估值 100 亿美元的 Colossal Biosciences 去年展示的三只“恐狼”中，两只仅含 5 处犬类基因编辑、并未引入古恐狼脱氧核糖核酸；第三只虽有恐狼启发编辑，但由雄性细胞克隆在子宫发育为雌性并出生带皮肤溃疡，另一未公开姐妹幼崽出生 10 天夭折；前高管兼专利共同发明人 James Kehler 指证专利涵盖全部编辑，公司否认误导并于上月起诉其窃密；另悉公司参股的 Warhound 10 月已募资 2 亿美元联合 Anduril 研制基因编辑军警犬。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "100亿美元",
+          "hl": "warn"
+        },
+        {
+          "v": "2亿美元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "33b53fffbfb9",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "澳门开通首条国产大飞机 C919 定期商业航线，首航支持空地互联上网",
+      "fact": "12 月 19 日澳门回归祖国 27 周年前夕，中国东方航空由国产大飞机 C919 执飞的 MU2007 航班从上海飞抵澳门，标志着澳门首条 C919 定期商业航线开通；首航客机为全球首架具备空地互联功能的 C919，搭载国产机载卫星通信系统支持空中无线上网。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "76ee820e3e35",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "国家级物流大数据平台“物流有数”正式发布",
+      "fact": "12 月 19 日，在中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布，作为物流供应链行业国家数据公共基础设施承担国家物流一张网的数据联接中枢与标准规范接口职能，打通区域、行业与物流枢纽间的信息共享堵点。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118921646526466",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "8629d59f4d9b",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "融资",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "印度消费物流企业 Prozo 完成 33 亿印度卢比 C 轮融资，路威凯腾领投",
+      "fact": "12 月 19 日消息，路威凯腾已签署最终协议领投印度消费物流企业 Prozo 的 33 亿印度卢比（INR 330 crore）C 轮融资，Oister Global 参与本轮跟投。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4118755141947648",
+      "is_followup": false,
+      "metrics": [],
+      "deal": {
+        "target": "印度消费物流企业 Prozo",
+        "deal_type": "融资",
+        "stage": "成长期",
+        "round": "C轮",
+        "amount": "未披露",
+        "valuation": "—",
+        "multiple": "—",
+        "investors": "—",
+        "is_mega": false
+      }
+    },
+    {
+      "id": "ff3b62ea322d",
+      "date": "2026-12-20",
+      "sector": "其他",
+      "signal": "产品",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "中国硬件厂商 Xteink 推出 59 美元口袋墨水屏阅读器 X4 Classic",
+      "fact": "12 月 19 日 TechCrunch 实测中国公司 Xteink 新款迷你电子书阅读器 X4 Classic：高约 4.5 英寸略大于信用卡、售价 59 美元，电池由前代 650 毫安时升级至 920 毫安时且可磁吸手机背面，但取消 USB-C 改用四针磁吸接口、无触屏与前光灯；开放生态支持第三方固件与应用商店，可自定义谷歌日程锁屏、小组件、笔记与数独游戏。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "59美元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
     {
       "id": "4462ae63e437",
       "date": "2026-12-19",
@@ -1183,36 +1819,6 @@
           "hl": "warn"
         }
       ],
-      "deal": null
-    },
-    {
-      "id": "b18d7a0ddc24",
-      "date": "2026-12-19",
-      "sector": "其他",
-      "signal": "动态",
-      "is_major": false,
-      "xhs_tags": [],
-      "title": "俄方通报扎波罗热地区因外部主干电网事故发生供电中断",
-      "fact": "12 月 18 日晚，俄方任命的扎波罗热地区行政长官巴利茨基通报，位于该地区之外的主干电网发生事故断电，导致扎波罗热地区供电中断。",
-      "source": "华尔街见闻",
-      "url": "https://wallstreetcn.com/live/us-stock",
-      "is_followup": false,
-      "metrics": [],
-      "deal": null
-    },
-    {
-      "id": "33b53fffbfb9",
-      "date": "2026-12-19",
-      "sector": "其他",
-      "signal": "产品",
-      "is_major": false,
-      "xhs_tags": [],
-      "title": "中国中药附属同济堂制药牵头编制的 ISO 淫羊藿国际标准正式发布",
-      "fact": "12 月 18 日，中国中药公告旗下国药集团同济堂（贵州）制药牵头编制的 ISO 20255:2026《中医药-淫羊藿》国际标准正式发布，填补全球淫羊藿药材国际质量标准空白并已达成多项海内外合作意向。",
-      "source": "华尔街见闻",
-      "url": "https://wallstreetcn.com/live/hk-stock",
-      "is_followup": false,
-      "metrics": [],
       "deal": null
     },
     {
@@ -5962,36 +6568,36 @@
   "briefings": {
     "news": {
       "label": "行业新闻 · 核心总结与素材推荐",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "summary": [
-        "人工智能｜赛迪顾问：2027 年国内智能体市场规模预计达 337.4 亿元，增 85.3%：12 月 18 日赛迪顾问发布《2027 年智能体市场趋势洞察》称，2026 年上半年国内智能体市场规模达 71.2 亿元（互联网、金融、政务合计占超五成），预计 2027 年增至 337.4 亿元（同比增 85.3%）",
-        "人工智能｜电子前沿基金会促谷歌全面开放关闭搜索人工智能，并推浏览器插件：继谷歌本周以 10 亿美元与联邦贸易委员会和解并允许学校关闭搜索内人工智能功能后，12 月 18 日数字权利组织电子前沿基金会（EFF）呼吁谷歌向所有用户提供关闭开关，并推出跨浏览器免费插件 Just the Links",
-        "人工智能｜特斯拉在加州训练 Optimus 人形机器人，公开招聘 22 个数据采集岗：12 月 18 日消息，特斯拉正在美国加州托伦斯服务中心开展 Optimus 人形机器人数据训练且员工已作业数月；截至周四特斯拉官网挂出 22 个 Optimus 数据采集职位，操作员每日需步行超 7 小时以采集动作数据"
+        "人工智能｜腾讯 WorkBuddy 内置模型接入 2.4 万亿参数千问 Qwen4-Max：12 月 19 日，腾讯 WorkBuddy 宣布内置模型接入阿里最新一代千问大模型 Qwen4-Max；该模型基于 Qwen4 全新架构，拥有 2.4 万亿参数，具备原生视觉能力并支持百万级上下文窗口；因算力资源紧张，",
+        "人工智能｜美国参议院民主党领袖舒默称新一届国会优先推动人工智能监管立法：继前一日众议院民主党公布新国会首月人工智能“权利法案”议程后，12 月 18 日美国国会参议院民主党领袖查克·舒默表示，为人工智能设置监管护栏将是民主党在新一届国会的“最高优先事项”，计划在履职初期推进相关立法。",
+        "人工智能｜甲骨文与 OpenAI 新墨西哥州数据中心配套天然气管道二度延期至 5 月：管道开发商 Energy Transfer LP 于 12 月 18 日提交文件显示，甲骨文为 OpenAI 在新墨西哥州建设的“木星计划”大型数据中心配套“绿辣椒”天然气管道投运时间再延三个月至 2027 年 5 月 "
       ],
       "career": [
         {
-          "title": "赛迪顾问：2027 年国内智能体市场规模预计达 337.4 亿元，增 85.3%",
-          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：12 月 18 日赛迪顾问发布《2027 年智能体市场趋势洞察》称，2026 年上半年国内智能体市场规模达 71.2 亿元（互联网、金融、政务合计占超五成），预计 2027 年增至"
+          "title": "腾讯 WorkBuddy 内置模型接入 2.4 万亿参数千问 Qwen4-Max",
+          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：12 月 19 日，腾讯 WorkBuddy 宣布内置模型接入阿里最新一代千问大模型 Qwen4-Max；该模型基于 Qwen4 全新架构，拥有 2.4 万亿参数，具备原生视觉能力"
         },
         {
-          "title": "电子前沿基金会促谷歌全面开放关闭搜索人工智能，并推浏览器插件",
-          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：继谷歌本周以 10 亿美元与联邦贸易委员会和解并允许学校关闭搜索内人工智能功能后，12 月 18 日数字权利组织电子前沿基金会（EFF）呼吁谷歌向所有用户提供关闭开关，并推出跨浏览"
+          "title": "美国参议院民主党领袖舒默称新一届国会优先推动人工智能监管立法",
+          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：继前一日众议院民主党公布新国会首月人工智能“权利法案”议程后，12 月 18 日美国国会参议院民主党领袖查克·舒默表示，为人工智能设置监管护栏将是民主党在新一届国会的“最高优先事项"
         }
       ],
       "finance": [
         {
-          "title": "赛迪顾问：2027 年国内智能体市场规模预计达 337.4 亿元，增 85.3%",
-          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：12 月 18 日赛迪顾问发布《2027 年智能体市场趋势洞察》称，2026 年上半年国内智能体市场规模达 71.2 亿元（互联网、金融、政务合计占超五成），预计 2027 年增至"
+          "title": "腾讯 WorkBuddy 内置模型接入 2.4 万亿参数千问 Qwen4-Max",
+          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：12 月 19 日，腾讯 WorkBuddy 宣布内置模型接入阿里最新一代千问大模型 Qwen4-Max；该模型基于 Qwen4 全新架构，拥有 2.4 万亿参数，具备原生视觉能力"
         },
         {
-          "title": "电子前沿基金会促谷歌全面开放关闭搜索人工智能，并推浏览器插件",
-          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：继谷歌本周以 10 亿美元与联邦贸易委员会和解并允许学校关闭搜索内人工智能功能后，12 月 18 日数字权利组织电子前沿基金会（EFF）呼吁谷歌向所有用户提供关闭开关，并推出跨浏览"
+          "title": "美国参议院民主党领袖舒默称新一届国会优先推动人工智能监管立法",
+          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：继前一日众议院民主党公布新国会首月人工智能“权利法案”议程后，12 月 18 日美国国会参议院民主党领袖查克·舒默表示，为人工智能设置监管护栏将是民主党在新一届国会的“最高优先事项"
         }
       ]
     },
     "deals": {
       "label": "投融资板块 · 核心总结与素材推荐",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "summary": [
         "生鹜医药（种子轮 / 超亿元 / 估值 —）：12 月 18 日，人工智能驱动蛋白质工程的创新生物医药企业生鹜医药完成超亿元种子轮融资，由启明创投领投，元禾控股、本草资本、医睿星资本、孚腾资本及天鹜科技跟投。",
         "瑞萨电子将以 22.5 亿美元现金从 GI Partne…（并购/收购 / 22.5亿美元 / 估值 —）：12 月 18 日，日本芯片大厂瑞萨电子宣布签署最终协议，将通过收购间接控股公司的方式，以 22.5 亿美元现金从私募股权机构 GI Partners 手中收购产品生命周期管理软件商 Ara",
@@ -6020,7 +6626,7 @@
     },
     "bidclub": {
       "label": "BidClub 播客 · 核心总结与素材推荐",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "summary": [
         "20VC｜Ed Lando: 10 lessons from 1,000 angel investments：Lando makes about 100 initial investments yearly, using quick low-six-figure checks to build access ",
         "All-In｜Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will：NVIDIA’s nearly 12% “Lutnick rally” leaves unresolved whether durable differentiation can defend har",
