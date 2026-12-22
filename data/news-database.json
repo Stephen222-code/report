@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:13:21",
+  "updated_at": "2026-12-22 10:18:13",
   "latest_date": "2026-12-22",
   "dates": [
     "2026-12-22",
@@ -943,6 +943,31 @@
       "deal": null
     },
     {
+      "id": "8ccf95e53b63",
+      "date": "2026-12-22",
+      "sector": "半导体",
+      "signal": "融资",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "固态纳米孔公司洞察科技完成数千万元 Pre-A++ 轮融资，一年三轮累计近亿元扩建芯片产线",
+      "fact": "12 月 22 日 36 氪获悉，固态纳米孔技术公司“洞察科技”近期完成数千万元 Pre-A++ 轮融资，由东莞科创领投，星博生辉、前海长城跟投，老股东天图资本第三次加注；算上此前联想创投和山蓝资本领投的 Pre-A、Pre-A+ 轮，公司一年内连融三轮累计近亿元，本轮资金将主要用于芯片产线与自动化产线搭建及集成电路等半导体应用拓展。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4122738559766529",
+      "is_followup": false,
+      "metrics": [],
+      "deal": {
+        "target": "固态纳米孔公司洞察科技",
+        "deal_type": "融资",
+        "stage": "早期",
+        "round": "Pre-A+",
+        "amount": "数千万元",
+        "valuation": "—",
+        "multiple": "—",
+        "investors": "东莞科创",
+        "is_mega": false
+      }
+    },
+    {
       "id": "2ee5fbd14db7",
       "date": "2026-12-22",
       "sector": "半导体",
@@ -1142,6 +1167,21 @@
       "deal": null
     },
     {
+      "id": "057f0819e705",
+      "date": "2026-12-22",
+      "sector": "汽车与能源",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "小鹏 Robotaxi 正式面向公众开放，广州成为商业化第一站",
+      "fact": "12 月 22 日 36 氪获悉，小鹏集团董事长、首席执行官何小鹏发文宣布，小鹏自动驾驶出租车（Robotaxi）正式面向公众开放，广州作为其 Robotaxi 商业化运营的第一站。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4122740442517765",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
       "id": "a80efd63d099",
       "date": "2026-12-22",
       "sector": "汽车与能源",
@@ -1193,6 +1233,21 @@
       "fact": "12 月 21 日中国石油集团召开党组会议，董事长戴厚良提出用好国家“两新”“两重”政策推动炼化与装备向先进制造转型，将生物制造作为公司主营业务进行总体谋划并推动规模化发展；同时深入实施“数智石油”战略，部署算力建设，加快具身智能在油气田、炼化与销售场景规模应用。",
       "source": "华尔街见闻",
       "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "5c39d3ea6af4",
+      "date": "2026-12-22",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "LG 电子扩大与谷歌汽车软件合作，将测试 3D 渲染及 Gemini 车载功能",
+      "fact": "12 月 22 日财联社消息，LG 电子宣布扩大与谷歌在汽车软件领域的战略合作，将谷歌汽车软件及服务整合至 LG 汽车平台，并测试 3D 渲染、谷歌 Gemini 应用等车载功能，双方合作覆盖 Android Automotive OS（AAOS）、AAOS SDV 及内置谷歌服务的汽车平台。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4122727810617607",
       "is_followup": false,
       "metrics": [],
       "deal": null
@@ -1671,6 +1726,21 @@
           "hl": "warn"
         }
       ],
+      "deal": null
+    },
+    {
+      "id": "3a4d71eefcc3",
+      "date": "2026-12-22",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "容大感光：2026 年度向特定对象发行股票申请获深交所受理",
+      "fact": "12 月 22 日容大感光公告称，公司于 2026 年 12 月 21 日收到深交所通知，深交所对公司报送的向特定对象发行股票申请文件核对后认为齐备，决定予以受理。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4122699481501703",
+      "is_followup": false,
+      "metrics": [],
       "deal": null
     },
     {
@@ -2250,6 +2320,21 @@
           "hl": "warn"
         }
       ],
+      "deal": null
+    },
+    {
+      "id": "6dce949db2bb",
+      "date": "2026-12-22",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "澳大利亚总理召集全国内阁会议应对网络攻击浪潮，呼吁推广通行密钥与多因素认证",
+      "fact": "12 月 22 日新浪财经报道，针对近期澳大利亚接连遭遇针对政府网站、零售商与财富管理机构的黑客攻击，澳大利亚总理阿尔巴尼斯在悉尼召集全国内阁会议协调国家级应对措施，承诺保障供应链在假期稳定运转，并重申呼吁民众为在线服务启用通行密钥（passkeys）与多因素认证。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4122735664877825",
+      "is_followup": false,
+      "metrics": [],
       "deal": null
     },
     {
@@ -13730,89 +13815,112 @@
   ],
   "briefings": {
     "news": {
-      "label": "行业新闻 · 核心总结与素材推荐",
+      "label": "行业新闻 · 核心总结",
       "updated": "2026-12-22",
       "summary": [
-        "人工智能｜谷歌发布新模型 Gemini Helium，评分追平 Claude Opus 5 且任务成本降七成：12 月 21 日据华尔街见闻盘前要闻披露，谷歌正式推出新一代模型 Gemini Helium，其基准评测评分追平 Anthropic 的 Claude Opus 5，而执行同类任务的运行成本大幅降低七成；受新品发布提振",
-        "人工智能｜谷歌删除承认人工智能搜索致网页点击锐减的云端博客，归咎于“编辑疏失”并致歉：12 月 21 日 TechCrunch 报道，谷歌紧急撤下一篇在谷歌云博客发布的营销文章并就“编辑疏失”致歉；该文为推销 Cloud CDN 向出版商提供精简爬虫页面的服务，在开头承认人工智能搜索导致“点击进入原始来源",
-        "人工智能｜谷歌 DeepMind 机械可解释性负责人 Neel Nanda 辞职加入 METR，警示思维链监控仅剩半年至一年：继前一日媒体曝光三大实验室半年内逾 20 名安全伦理员工离职后，12 月 21 日 TechCrunch 报道，谷歌 DeepMind 机械可解释性团队负责人 Neel Nanda 于上周末辞职并将加入独立人工智能安全评"
+        "大模型与智能体：Anthropic 推出 Claude Opus/Sonnet 5.6（维持原价并新增 3D Build 工件）；谷歌发布 Gemini Helium（追平 Opus 5、成本降七成）；OpenAI 向 AMD/Shopify 开放未发布模型 GPT-Ada 并上线网安模型 GPT-6.2 Cyber；Earendil 开源多智能体系统 Pi Roam 并融 2,500 万美元。",
+        "算力与半导体：中国移动第二批 266.5 亿元 AI 超节点集采落地（华鲲振宇两批合计 88 亿、长江计算 31.78 亿）；三星拟投 20 万亿韩元建 16 万片 HBM4E 产线，但外资持股降至 45.61% 创 17 年半新低；特斯拉与 SpaceX 得州 Terafab 投资扩至 80 亿美元。",
+        "宏观与产业：纽约联储调查 11 月美国劳动者“保留薪资”升至 90,016 美元新高；斯坦福调研 1,234 家 VC 显示单笔尽调缩至 70 小时、平均目标持股由 23% 降至 13%；小鹏 Robotaxi 正式在广州向公众开放。"
       ],
       "career": [
         {
-          "title": "谷歌发布新模型 Gemini Helium，评分追平 Claude Opus 5 且任务成本降七成",
-          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：12 月 21 日据华尔街见闻盘前要闻披露，谷歌正式推出新一代模型 Gemini Helium，其基准评测评分追平 Anthropic 的 Claude Opus 5，而执行同类任"
+          "title": "斯坦福十年 VC 调研：尽调缩到 70 小时、持股从 23% 降到 13%，职场人看懂“快决策时代”的筛选规则",
+          "angle": "借 1,234 家 VC 交割周期从 83 天压到 55 天的变化，拆解高节奏行业里“先验证最小样本、快速拿结果”的求职与业务推进策略。"
         },
         {
-          "title": "谷歌删除承认人工智能搜索致网页点击锐减的云端博客，归咎于“编辑疏失”并致歉",
-          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：12 月 21 日 TechCrunch 报道，谷歌紧急撤下一篇在谷歌云博客发布的营销文章并就“编辑疏失”致歉；该文为推销 Cloud CDN 向出版商提供精简爬虫页面的服务，在开"
+          "title": "美国劳动者跳槽心理底薪飙到 9 万美元创新高，但实际报价预期却在走低：职场“预期差”怎么算账？",
+          "angle": "以纽约联储 11 月保留薪资 90,016 美元与报价预期背离为切口，拆解跳槽议价时的现金确定性、AI 替代敞口与跳槽时机。"
         }
       ],
       "finance": [
         {
-          "title": "谷歌发布新模型 Gemini Helium，评分追平 Claude Opus 5 且任务成本降七成",
-          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：12 月 21 日据华尔街见闻盘前要闻披露，谷歌正式推出新一代模型 Gemini Helium，其基准评测评分追平 Anthropic 的 Claude Opus 5，而执行同类任"
+          "title": "前沿模型同周分化：Claude Opus 5.6 守价登顶，Gemini Helium 降本七成却令幻觉翻倍，大模型定价逻辑变了",
+          "angle": "对比 Anthropic 稳价抢专业工件（3D/代码）与谷歌极限打穿推理成本，讲透大模型从“跑分军备”转向“单位可靠 Token 经济账”。"
         },
         {
-          "title": "谷歌删除承认人工智能搜索致网页点击锐减的云端博客，归咎于“编辑疏失”并致歉",
-          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：12 月 21 日 TechCrunch 报道，谷歌紧急撤下一篇在谷歌云博客发布的营销文章并就“编辑疏失”致歉；该文为推销 Cloud CDN 向出版商提供精简爬虫页面的服务，在开"
+          "title": "三星砸 20 万亿韩元扩 HBM4E、韩国半导体出口创新高，外资持股却跌到 17 年半新低：为什么景气与定价彻底劈叉？",
+          "angle": "结合三星外资持股 45.61%、SK 海力士跌破 50% 与韩国 12 月前 20 日出口同比暴增 83.5%，拆解存储周期高点上的外资筹码博弈。"
         }
       ]
     },
     "deals": {
-      "label": "投融资板块 · 核心总结与素材推荐",
+      "label": "投融资板块 · 核心总结",
       "updated": "2026-12-22",
       "summary": [
-        "Trane Technologies（并购/收购 / 67.5亿美元 / 估值 —）：12 月 21 日 Trane Technologies 宣布与 Amsted Industries 达成最终协议，拟以 67.5 亿美元（扣除税收优惠后净价 62.3 亿美元）收购冷却技术",
-        "Crunchbase 数据：2026 年初创企业（并购/收购 / 600亿美元 / 估值 —）：12 月 21 日 Crunchbase 统计显示，截至 12 月中旬全球风险投资支持初创企业已披露并购总额突破 3200 亿美元，同比 2025 年的约 2280 亿美元增长 40.5%、",
-        "英伟达 130 亿美元（并购/收购 / 130亿美元 / 估值 —）：12 月 21 日华尔街见闻盘前要闻及美股快讯披露，英伟达斥资约 130 亿美元（披露价 129 亿美元）收购开源人工智能平台 Hugging Face 的交易，已确定将交由欧盟委员会实施统"
+        "海外巨额并购主导退出：Crunchbase 数据显示 2026 年全球创企并购额飙升 40.5% 至 3,200 亿美元（笔数仅 2,509 笔基本持平），前四大 AI 巨单独揽 886 亿美元；Trane Technologies 拟 67.5 亿美元（16.3x FY27E EBITDA）收购数据中心液冷商 BAC；英伟达 130 亿美元收购 Hugging Face 交由欧盟统一审查。",
+        "国内硬科技密集落袋：互联芯片商星拓微电子完成近 20 亿元 Pre-IPO；信达生物 15 亿元现金并购浦合医药；具身大模型中科第五纪连获 A3/Pre-B 轮跻身独角兽；固态纳米孔芯片商洞察科技一年连融三轮近亿元；开源多智能体 Pi Roam 完成 2,500 万美元种子轮。"
       ],
       "career": [
         {
-          "title": "Trane Technologies 拟 67.5 亿美元收购液冷与热管理商 Baltimore Aircoil",
-          "angle": "职场切口：顺着一级市场资金流向看高景气赛道岗位机会：12 月 21 日 Trane Technologies 宣布与 Amsted Industries 达成最终协议，拟以 67.5 亿美元（扣除税收优惠后净价 62.3 亿美元）收"
+          "title": "2026 年初创并购额飙到 3,200 亿美元但笔数没涨：中小公司“卖身大厂”时代，选公司怎么看退出赔率？",
+          "angle": "用 Crunchbase 2026 年报（四笔 AI 巨单吃掉全部增量）拆解加入小团队时的关键指标：卡位巨头刚需底座、技术不可替代性与期权清算优先权。"
         },
         {
-          "title": "Crunchbase 数据：2026 年初创企业并购额飙升 40.5% 至 3200 亿美元，人工智能巨单主导",
-          "angle": "职场切口：顺着一级市场资金流向看高景气赛道岗位机会：12 月 21 日 Crunchbase 统计显示，截至 12 月中旬全球风险投资支持初创企业已披露并购总额突破 3200 亿美元，同比 2025 年的约 2280 亿美元增长 4"
+          "title": "从 Trane 67.5 亿美元买液冷、星拓微 20 亿 Pre-IPO 到洞察科技一年三轮：算力外溢的“卖水基建”在批量招人",
+          "angle": "顺着一级市场真金白银流向，梳理液冷热管理、高速互联芯片、存算协同与半导体核心零部件等高确定性硬科技岗位。"
         }
       ],
       "finance": [
         {
-          "title": "Trane Technologies 拟 67.5 亿美元收购液冷与热管理商 Baltimore Aircoil",
-          "angle": "罗尼财经切口：从最新交易估值锚拆解资本定价逻辑：12 月 21 日 Trane Technologies 宣布与 Amsted Industries 达成最终协议，拟以 67.5 亿美元（扣除税收优惠后净价 62.3 亿美元）收"
+          "title": "67.5 亿美元买一家冷却公司（16.3 倍 FY27E EBITDA）：AI 算力竞赛的利润，正在流向液冷与热管理",
+          "angle": "以 Trane 收购 Baltimore Aircoil 为估值锚，拆解超大规模数据中心扩张下，卖铲子之外“卖冷却与电力”的稳定现金流溢价。"
         },
         {
-          "title": "Crunchbase 数据：2026 年初创企业并购额飙升 40.5% 至 3200 亿美元，人工智能巨单主导",
-          "angle": "罗尼财经切口：从最新交易估值锚拆解资本定价逻辑：12 月 21 日 Crunchbase 统计显示，截至 12 月中旬全球风险投资支持初创企业已披露并购总额突破 3200 亿美元，同比 2025 年的约 2280 亿美元增长 4"
+          "title": "3,200 亿美元并购几乎全靠四笔 AI 巨单撑起：一级市场退出为什么越来越像“寡头收割游戏”？",
+          "angle": "结合 SpaceX 600 亿收 Cursor、英伟达 129 亿收 Hugging Face 及欧盟/DOJ 反垄断博弈，讲透头部创企放弃独立 IPO 转投巨头怀抱的财务账。"
         }
       ]
     },
     "bidclub": {
-      "label": "BidClub 播客 · 核心总结与素材推荐",
+      "label": "BidClub 播客 · 核心总结",
       "updated": "2026-12-22",
       "summary": [
-        "Latent Space｜How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed：Friedman says YC is building free founder software around Bookface, financed by venture returns from",
-        "The a16z Show｜Roblox’s Former Chief Product Officer on How AI Will Change Gaming：AI lowers creation costs, but Bronstein says taste and editing still separate compelling work from a",
-        "Empire｜Let Satoshi's Coins Be Stolen, 60% in Eli Lilly & Streamers Eating Media | Tulip King：Tulip estimates Eli Lilly is roughly 60% of his portfolio, betting visible weight-loss results can t"
+        "AI 编程与极简组织：Latent Space 专访 YC Jared Friedman 披露 2026 夏批创企 3 个月冲到 200 万美元 ARR、4 人团队做到千万 ARR 且硬科技占比破 20%；Lex Fridman #507 中 Anthropic 工程双核称 Claude 已写 100% 自家代码一年，迁 Rust 降 70% CPU 与 80% 内存。",
+        "物理世界边界：张小珺 #161 专访斯坦福丛乐指 AI4S 瓶颈在物理验证与独有数据而非 Token；《硅谷 101》E265 披露 SkyDive 提速 17–26 倍但通用机器人 72 项接触任务准确率仍为 0%、商业广告成本从 10 万美元压至 1 万。",
+        "硬科技与内容品味：Sourcery 专访 Ashlee Vance 披露 Neuralink 患者破 30 人并直指美国再工业化产能与电机供应链短板；The a16z Show 中前 Roblox CPO 称 AI 打穿创作成本后，品味与编辑力成最大分水岭。"
       ],
       "career": [
         {
-          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-          "angle": "职场切口：提炼 Latent Space 中的可迁移工作方法与行业趋势。"
+          "title": "Claude 写了 100% 的自家代码、4 人团队做到千万 ARR：2027 年职场最值钱的只剩“品味 + 系统判断”",
+          "angle": "串联 Anthropic 工程双核、YC Jared Friedman 与前 Roblox CPO 观点，把普通职场人从“代码/文档执行者”转向“问题定义与验收把关者”的路径写透。"
         },
         {
-          "title": "Roblox’s Former Chief Product Officer on How AI Will Change Gaming",
-          "angle": "职场切口：提炼 The a16z Show 中的可迁移工作方法与行业趋势。"
+          "title": "商业广告成本从 10 万美元压到 1 万、YC 团队 3 个月冲 200 万 ARR：小团队借 AI 杠杆怎么重做工作流？",
+          "angle": "提炼 Latent Space 与《硅谷 101》里的实操案例，总结非技术岗用多 Agent 压缩交付周期的三步法。"
         }
       ],
       "finance": [
         {
-          "title": "Roblox’s Former Chief Product Officer on How AI Will Change Gaming",
-          "angle": "罗尼财经切口：提炼 The a16z Show 中的宏观/资本周期与商业壁垒判断。"
+          "title": "大模型写代码提效十倍，但机器人 72 项接触任务准确率仍为 0：AI 商业化的真实边界在哪？",
+          "angle": "把斯坦福丛乐（AI4S 卡在物理验证）与《硅谷 101》（接触任务 0% 准确率）做交叉印证，区分“纯比特高毛利”与“物理世界重验证”两类 AI 公司的估值逻辑。"
         },
         {
-          "title": "Let Satoshi's Coins Be Stolen, 60% in Eli Lilly & Streamers Eating Media | Tulip King",
-          "angle": "罗尼财经切口：提炼 Empire 中的宏观/资本周期与商业壁垒判断。"
+          "title": "深拍 Neuralink 两年揭露真相：美国想再工业化却缺百倍产能、人形机器人离不开中国电机",
+          "angle": "借 Ashlee Vance 一手田野观察，拆解中美硬科技与具身智能供应链的真实互补与估值折价。"
+        }
+      ]
+    },
+    "ipo": {
+      "label": "港股与 A 股 IPO · 核心总结",
+      "updated": "2026-12-22",
+      "summary": [
+        "港股 IPO 活跃度回升：截至 12 月 21 日年内 134 家港股上市（同比增 28.85%），基石认购达 1,646.34 亿港元占募资总额 39.7%；芯天下、曦华科技、优艾智合、精实测控、昆仑新材等多家硬科技进入密集招股期。",
+        "A 股本窗 3 家推进：江苏神州半导体（科创板注册生效，2025 营收 6.54 亿 / 净利 2.09 亿 / 毛利率 66.65%）、广东龙行天下（上交所主板注册生效，2025 营收 58.34 亿）、深圳博恩新材料（创业板受理，切入 1.6T 光模块导热凝胶，2026H1 毛利率回落至 38.10%）。"
+      ],
+      "career": [
+        {
+          "title": "同是算力供应链 IPO：神州半导体毛利率守住 66%、博恩新材却滑到 38%——跳槽前怎么用招股书看护城河？",
+          "angle": "对比两家 12 月 21 日新披露的招股书毛利率与大客户结构，教职场人 5 分钟看穿公司到底是“不可替代核心部件”还是“卷价格的耗材”。"
+        }
+      ],
+      "finance": [
+        {
+          "title": "港股年内 134 家 IPO、基石吃下近四成筹码（1,646 亿港元）：港股打新回暖背后，谁在真正接盘？",
+          "angle": "拆解港股基石占比 39.7% 背后的国际长线资金与产业资本定价机制，以及 12 月底芯天下、曦华科技等硬科技新股的估值锚。"
+        },
+        {
+          "title": "神州半导体科创板注册生效、毛利率 66.65%：为什么半导体“设备核心零部件”比整机更抗周期？",
+          "angle": "结合神州半导体 2023–2026Q3 营收与利润持续高增（2026 全年预计 8.5–9 亿），拆解射频电源/等离子体源等国产替代卡脖子环节的盈利模型。"
         }
       ]
     }
