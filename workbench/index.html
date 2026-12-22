@@ -1393,6 +1393,21 @@
     margin: 4px 0 0;
     padding-left: 18px;
   }
+  body.news-embed-mode {
+    overflow: hidden;
+  }
+  .embed-news-host {
+    width: 100%;
+    height: calc(100vh - 54px);
+    background: var(--paper);
+  }
+  .embed-news-frame {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    background: var(--paper);
+  }
 
   .news-chapter {
     margin-bottom: 34px;
@@ -1803,6 +1818,7 @@
 
 <div id="subToolbar"></div>
 <div id="mainContainer"></div>
+<div id="dailyNewsEmbedHost" class="embed-news-host hidden"></div>
 <div id="detailView" class="DetailWrap hidden">
   <article id="detailArticle"></article>
 </div>
@@ -2008,7 +2024,7 @@
       : "项目看板";
     const tabs = [
       { id: "workbench", label: "我的工作台", cnt: wbBadge },
-      { id: "news", label: "每日晨报", cnt: NEWS_ITEMS.length },
+      { id: "news", label: "每日新闻", cnt: NEWS_ITEMS.length },
       { id: "investlog", label: "我的投资工作记录", cnt: invCount }
     ];
     document.getElementById("topTabsNav").innerHTML = tabs.map(t => `
@@ -3832,23 +3848,70 @@
     }
   }
 
+  function syncEmbedPrefs() {
+    const fr = document.getElementById("dailyNewsEmbedFrame");
+    if (!fr || !fr.contentWindow) return;
+    const theme = document.documentElement.getAttribute("data-theme") || "light";
+    const size = document.documentElement.getAttribute("data-size") === "lg" ? "lg" : "md";
+    try { fr.contentWindow.postMessage({ type: "wb-sync-prefs", theme, size }, "*"); } catch (e) {}
+  }
+
+  function hideNewsEmbed() {
+    const host = document.getElementById("dailyNewsEmbedHost");
+    if (host) host.classList.add("hidden");
+    document.body.classList.remove("news-embed-mode");
+  }
+
+  function renderNewsEmbedTab() {
+    document.getElementById("subToolbar").innerHTML = "";
+    document.getElementById("subToolbar").classList.add("hidden");
+    document.getElementById("mainContainer").classList.add("hidden");
+    document.getElementById("detailView").classList.add("hidden");
+    const host = document.getElementById("dailyNewsEmbedHost");
+    if (!host) return;
+    host.classList.remove("hidden");
+    document.body.classList.add("news-embed-mode");
+    const hdr = document.querySelector("header.sitehead");
+    if (hdr) host.style.height = `calc(100vh - ${Math.ceil(hdr.getBoundingClientRect().height)}px)`;
+    if (!document.getElementById("dailyNewsEmbedFrame")) {
+      const theme = document.documentElement.getAttribute("data-theme") || "light";
+      const size = document.documentElement.getAttribute("data-size") === "lg" ? "lg" : "md";
+      const fr = document.createElement("iframe");
+      fr.id = "dailyNewsEmbedFrame";
+      fr.className = "embed-news-frame";
+      fr.title = "每日新闻 · 行业情报 / 投融资 / BidClub 播客 / 选题池";
+      fr.src = `./daily-news.html?embed=1&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.addEventListener("load", syncEmbedPrefs);
+      host.appendChild(fr);
+    } else {
+      syncEmbedPrefs();
+    }
+  }
+
   function renderActiveTab() {
     renderTopNav();
     document.getElementById("detailView").classList.add("hidden");
+
+    if (state.tab === "news") {
+      renderNewsEmbedTab();
+      return;
+    }
+
+    hideNewsEmbed();
     document.getElementById("subToolbar").classList.remove("hidden");
     document.getElementById("mainContainer").classList.remove("hidden");
 
-    if (state.tab === "news") renderNewsTab();
-    else if (state.tab === "investlog") renderInvestLogTab();
+    if (state.tab === "investlog") renderInvestLogTab();
     else renderWorkbenchTab();
   }
 
   function route() {
     const h = location.hash || "";
     const mt = h.match(/^#\/topic\/(.+)$/);
-    if (mt) { renderTopNav(); renderTopicDetail(decodeURIComponent(mt[1])); return; }
+    if (mt) { hideNewsEmbed(); renderTopNav(); renderTopicDetail(decodeURIComponent(mt[1])); return; }
     const mp = h.match(/^#\/project\/(.+)$/);
     if (mp) {
+      hideNewsEmbed();
       const targetDomId = state.pendingScrollDomId || "";
       state.pendingScrollDomId = "";
       renderTopNav();
@@ -4248,12 +4311,14 @@
     const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
     localStorage.setItem("ronnie_theme", next);
+    syncEmbedPrefs();
   });
   document.getElementById("sizeToggle").addEventListener("click", () => {
     const next = document.documentElement.getAttribute("data-size") === "lg" ? "md" : "lg";
     if (next === "lg") document.documentElement.setAttribute("data-size", "lg");
     else document.documentElement.removeAttribute("data-size");
     localStorage.setItem("ronnie_size", next);
+    syncEmbedPrefs();
   });
 
   window.addEventListener("hashchange", route);
