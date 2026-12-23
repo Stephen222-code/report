@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:18:13",
+  "updated_at": "2026-12-22 22:30:05",
   "latest_date": "2026-12-22",
   "dates": [
     "2026-12-22",
@@ -13214,6 +13214,125 @@
   ],
   "podcasts": [
     {
+      "id": "bc:from-cage-kradle-multi-agent-real-time-evals-rai",
+      "slug": "from-cage-kradle-multi-agent-real-time-evals-rai",
+      "date": "2026-12-22",
+      "show_id": "cogrev",
+      "show_name": "The Cognitive Revolution",
+      "title": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid",
+      "title_orig": "Nathan Labenz × Kemal El Moujahid",
+      "dek": "CradleBench weights real-time multi-agent behavior: collaboration, economy and conflict each count 30%, logic and creativity 5%. Astra 6.2’s rapid updates contrast with Claude Fable 5.2’s elaborate planning; Fable survived the 10-minute Minecraft night only 13% of the time. Scenario-dependent rankings and a few statistically insignificant escape runs leave alignment and human control unresolved as autonomy expands.",
+      "lang": "EN",
+      "duration_min": 120,
+      "chips": [
+        "ai_software",
+        "person:Nathan Labenz",
+        "person:Kemal El Moujahid"
+      ],
+      "url": "https://bidclub.ai/episodes/from-cage-kradle-multi-agent-real-time-evals-rai",
+      "source_url": "https://www.youtube.com/watch?v=mAmsZtWst5w"
+    },
+    {
+      "id": "bc:jeremy-stern-art-culture-politics-shadow-ai",
+      "slug": "jeremy-stern-art-culture-politics-shadow-ai",
+      "date": "2026-12-22",
+      "show_id": "iltb",
+      "show_name": "Invest Like the Best",
+      "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "title_orig": "Patrick O'Shaughnessy × Jeremy Stern",
+      "dek": "Colossus pairs profiles of living subjects with visible reporting effort, making human authorship and accountability a differentiator as AI supplies information. Stern warns an unexplained AI recommendation to kill 20,000 civilians to avert 40 million deaths could displace democratic deliberation. Automated warfare could end war’s need for soldiers within 100 years, he says, without resolving young men’s demand for adventure and purpose.",
+      "lang": "EN",
+      "duration_min": 80,
+      "chips": [
+        "ai_software",
+        "consumer",
+        "person:Patrick O'Shaughnessy",
+        "person:Jeremy Stern"
+      ],
+      "url": "https://bidclub.ai/episodes/jeremy-stern-art-culture-politics-shadow-ai",
+      "source_url": "https://colossus.com/episode/human-watermarks/"
+    },
+    {
+      "id": "bc:2027-predictions-25k-bitcoin-50t-perps-bank-hack",
+      "slug": "2027-predictions-25k-bitcoin-50t-perps-bank-hack",
+      "date": "2026-12-22",
+      "show_id": "empirepod",
+      "show_name": "Empire",
+      "title": "2027 Predictions: $25K Bitcoin, $50T Perps, Bank Hacks & Multi-Billion AI Funds",
+      "title_orig": "Jason Yanowitz × Santiago Roel Santos",
+      "dek": "Bitcoin’s 2027 outlook splits: Santi sees $25K versus Yano’s $85K, while adoption favors crypto-enabled businesses over infrastructure tokens. Tokenized equities could grow from $5 billion to $50 billion, while Yano revises 2027 global perps to $50 trillion; licensing constrains distribution. Yano expects an agent exploit to cause substantial customer losses, leaving liability unresolved as autonomous funds scale.",
+      "lang": "EN",
+      "duration_min": 90,
+      "chips": [
+        "blockchain",
+        "finance",
+        "crypto",
+        "equities"
+      ],
+      "url": "https://bidclub.ai/episodes/2027-predictions-25k-bitcoin-50t-perps-bank-hack",
+      "source_url": "https://www.youtube.com/watch?v=j0QaAnFafqc"
+    },
+    {
+      "id": "bc:conversation-jensen-huang-rebuilding-trust-throu",
+      "slug": "conversation-jensen-huang-rebuilding-trust-throu",
+      "date": "2026-12-22",
+      "show_id": "nopriors",
+      "show_name": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "title_orig": "Sarah Guo × Gavin Baker × Jensen Huang",
+      "dek": "NVIDIA will rent chips wherever customer trust is uncertain, retaining ownership to track assets across the supply chain while lowering partners’ upfront capital needs. Huang says longer monetization supports his ambition to build “one of the largest recurring-revenue businesses in the world, hopefully,” while board-reporting compliance and deeper oversight address downstream-control and trust risks.",
+      "lang": "EN",
+      "duration_min": 39,
+      "chips": [
+        "semis",
+        "equities",
+        "person:Sarah Guo",
+        "person:Gavin Baker"
+      ],
+      "url": "https://bidclub.ai/episodes/conversation-jensen-huang-rebuilding-trust-throu",
+      "source_url": "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+    },
+    {
+      "id": "bc:20vc-2026-startup-awards-best-founder-best-inves",
+      "slug": "20vc-2026-startup-awards-best-founder-best-inves",
+      "date": "2026-12-22",
+      "show_id": "20vc",
+      "show_name": "20VC",
+      "title": "20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year",
+      "title_orig": "Harry Stebbings",
+      "dek": "The awards favor AI reinvention: Anthropic is described as profitable and worth over $2 trillion; Palantir grew from 13% in Q2 2023 to almost 100% after its foundation-model pivot. Jason’s 10K took 1,600 hours, valued by Rory at $320,000, versus a possible $150,000 vendor plus token revenue. Jason sees faster agents threatening human-centric software in 2027, while expecting the DIY advantage to last under 12 months.",
+      "lang": "EN",
+      "duration_min": 53,
+      "chips": [
+        "ai_software",
+        "equities",
+        "vc_pe",
+        "person:Harry Stebbings"
+      ],
+      "url": "https://bidclub.ai/episodes/20vc-2026-startup-awards-best-founder-best-inves",
+      "source_url": "https://thetwentyminutevc.libsyn.com/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year"
+    },
+    {
+      "id": "bc:gaonengliang-2026-12-22-vol-143",
+      "slug": "gaonengliang-2026-12-22-vol-143",
+      "date": "2026-12-22",
+      "show_id": "gaonengliang",
+      "show_name": "高能量",
+      "title": "Vol.143｜线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己 ｜串台「高能量」",
+      "title_orig": "李翔 × 王淮",
+      "dek": "王淮称AI增量正从token供给转向消费：中国过去三年token消耗增长1,400倍，未来大概每年至少再增5—10倍，推理芯片与local AI受关注。线性资本曾低估年轻团队做基模的能力，应用投资早了两年；低门槛应用易被克隆，最终配置仍需人承担判断。",
+      "lang": "ZH",
+      "duration_min": 51,
+      "chips": [
+        "ai_software",
+        "robotics",
+        "vc_pe",
+        "person:李翔"
+      ],
+      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-22-vol-143",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b2a1169f59d3cbe2273e89b"
+    },
+    {
       "id": "bc:y-combinator-reinvented-itself-ai-jared-friedman",
       "slug": "y-combinator-reinvented-itself-ai-jared-friedman",
       "date": "2026-12-21",
@@ -13691,126 +13810,6 @@
       ],
       "url": "https://bidclub.ai/episodes/it-s-over-again",
       "source_url": "https://www.youtube.com/watch?v=4VLJBB_pbkE"
-    },
-    {
-      "id": "bc:why-venture-capital-may-still-be-too-small",
-      "slug": "why-venture-capital-may-still-be-too-small",
-      "date": "2026-12-17",
-      "show_id": "a16z",
-      "show_name": "The a16z Show",
-      "title": "Why the Biggest Winners in Tech Can Still Be Underestimated",
-      "title_orig": "Jen Kha × David George × Brian Borton",
-      "dek": "Venture may be undersized for Borton’s expectation that the next decade’s market-cap creation will be a multiple of the prior cycle’s roughly $25 trillion. Over the last decade, about 70% of realized venture profits came from 100 companies; StepStone found no >3x growth fund spreading 80% of capital across more than 16 companies. Scale may be justified when earned, but AI adaptability and durable seven-to-ten-year product cycles remain key tests.",
-      "lang": "EN",
-      "duration_min": 52,
-      "chips": [
-        "ai_software",
-        "vc_pe",
-        "person:Jen Kha",
-        "person:David George"
-      ],
-      "url": "https://bidclub.ai/episodes/why-venture-capital-may-still-be-too-small",
-      "source_url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ"
-    },
-    {
-      "id": "bc:2027-predictions-ai-cracks-physics-quantum-compu",
-      "slug": "2027-predictions-ai-cracks-physics-quantum-compu",
-      "date": "2026-12-17",
-      "show_id": "moonshots",
-      "show_name": "Moonshots",
-      "title": "2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323",
-      "title_orig": "Peter Diamandis × Emad Mostaque × Salim Ismail × Dave Blundin × Alexander Wissner-Gross",
-      "dek": "Blundin expects about 1% of Americans to operate 1,000 agents around the clock by end-2027, while Mostaque sees digital-twin replacement beginning in H2 and unemployment rising by Q4. Mostaque forecasts digital advertising peaks in H1 2027 as agents and generated, ad-free alternatives threaten roughly $220 billion in advertising revenue each at Google and Meta.",
-      "lang": "EN",
-      "duration_min": 106,
-      "chips": [
-        "ai_software",
-        "crypto",
-        "person:Peter Diamandis",
-        "person:Emad Mostaque"
-      ],
-      "url": "https://bidclub.ai/episodes/2027-predictions-ai-cracks-physics-quantum-compu",
-      "source_url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c"
-    },
-    {
-      "id": "bc:state-agent-engineering-harrison-chase-julia-sch",
-      "slug": "state-agent-engineering-harrison-chase-julia-sch",
-      "date": "2026-12-17",
-      "show_id": "latentspace",
-      "show_name": "Latent Space",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "title_orig": "Harrison Chase × Julia Schottenstein × swyx × Vibhu",
-      "dek": "LangChain’s “own your intelligence” strategy centers on controlling agent behavior through the harness, business logic, feedback, and improvement. Chase cites Workday’s roughly $600 million in revenue as all powered through agents and LinkedIn’s roughly half-billion-dollar talent-assistant business built on LangChain’s stack, not LangChain revenue. Engine automates trace-based fixes, but autonomous improvement and safe memory permissions remain unresolved enterprise-scale constraints.",
-      "lang": "EN",
-      "duration_min": 80,
-      "chips": [
-        "ai_software",
-        "person:Harrison Chase",
-        "person:Julia Schottenstein",
-        "person:swyx"
-      ],
-      "url": "https://bidclub.ai/episodes/state-agent-engineering-harrison-chase-julia-sch",
-      "source_url": "https://www.youtube.com/watch?v=SX1e13JPYvA"
-    },
-    {
-      "id": "bc:what-s-next-ai-2027-rsi-biology-robotics-cyberse",
-      "slug": "what-s-next-ai-2027-rsi-biology-robotics-cyberse",
-      "date": "2026-12-17",
-      "show_id": "nopriors",
-      "show_name": "No Priors",
-      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
-      "title_orig": "Elad Gil × Sarah Guo",
-      "dek": "Gil sees vertically integrated AI firms potentially becoming trillion-dollar biopharma leaders within ten years, while clinical trials may protect incumbents. Claude learned a robotic arm in 30 minutes; hardware–software co-design may emerge within one or two years, with semiconductor constraints leaving four-to-five-year openings. Agent teams may arrive next year, outpacing vulnerability testing and patching; oversight and DevSecOps upgrades become pressing needs.",
-      "lang": "EN",
-      "duration_min": 28,
-      "chips": [
-        "ai_software",
-        "biotech",
-        "person:Elad Gil",
-        "person:Sarah Guo"
-      ],
-      "url": "https://bidclub.ai/episodes/what-s-next-ai-2027-rsi-biology-robotics-cyberse",
-      "source_url": "https://www.youtube.com/watch?v=mWmSEsssR9Y"
-    },
-    {
-      "id": "bc:20vc-will-openai-be-acquired-by-microsoft-or-ipo",
-      "slug": "20vc-will-openai-be-acquired-by-microsoft-or-ipo",
-      "date": "2026-12-17",
-      "show_id": "20vc",
-      "show_name": "20VC",
-      "title": "OpenAI: Microsoft Acquisition or 2027 IPO? | Investment Committee",
-      "title_orig": "Harry Stebbings × Jason",
-      "dek": "Horizontal agents may define H1 2027, but Gmail and WhatsApp restrictions make platform access a survival constraint and expose stealth churn in incumbent software. OpenAI's reported 42% Q4 business-product miss and Anthropic's roughly 1.6× scale frame a discounted IPO versus a low-odds Microsoft deal, while neocloud financing costs and construction delays remain risks even as compute demand holds.",
-      "lang": "EN",
-      "duration_min": 80,
-      "chips": [
-        "ai_software",
-        "semis",
-        "equities",
-        "vc_pe"
-      ],
-      "url": "https://bidclub.ai/episodes/20vc-will-openai-be-acquired-by-microsoft-or-ipo",
-      "source_url": "https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber"
-    },
-    {
-      "id": "bc:gpu-biology-adrian-veres-sam-sinai-dyno-therapeu",
-      "slug": "gpu-biology-adrian-veres-sam-sinai-dyno-therapeu",
-      "date": "2026-12-17",
-      "show_id": "latentspace",
-      "show_name": "Latent Space",
-      "title": "🔬 Why Gene Therapy Has an Alignment Problem — Dyno Therapeutics",
-      "title_orig": "Brandon Anderson × RJ Honicky × Adrian Veres × Sam Sinai",
-      "dek": "LEAP may skip a year-long, roughly $1 million discovery round, proposing candidates for validation instead of screening 200,000 designs. Barcoding measures hundreds of thousands of designs, including failures, feeding Dyno’s reusable delivery platform. Four large-pharma partnerships across three organ areas within three years signal demand, but shells had not reached clinic at recording; human safety, immunity and redosing remain unresolved.",
-      "lang": "EN",
-      "duration_min": 116,
-      "chips": [
-        "biotech",
-        "ai_software",
-        "person:Brandon Anderson",
-        "person:RJ Honicky"
-      ],
-      "url": "https://bidclub.ai/episodes/gpu-biology-adrian-veres-sam-sinai-dyno-therapeu",
-      "source_url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk"
     }
   ],
   "briefings": {
