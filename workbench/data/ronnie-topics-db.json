@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:56:55 CST",
+  "updated_at": "2026-12-23 12:30:08 CST",
   "latest_date": "2026-12-22",
   "cutoff_30d": "2026-11-23",
   "daily_runs": [
@@ -175,6 +175,11 @@
   ],
   "recent_written": [
     {
+      "date": "2026-12-23",
+      "title": "交完两千万学费后的买方复盘：线性资本王淮的AI投资逻辑",
+      "status": "本地已成稿"
+    },
+    {
       "date": "2026-12-22",
       "title": "Anthropic做药、GPT-6倒试管：斯坦福教授摊牌AI科学万倍壁垒",
       "status": "本地已成稿"
@@ -317,11 +322,6 @@
     {
       "date": "2026-12-16",
       "title": "Databricks 两千亿美元巨头拒交招股书",
-      "status": "本地已成稿"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Manifest AI评测与验证基础设施",
       "status": "本地已成稿"
     }
   ],
