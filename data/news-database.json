@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:27:30",
+  "updated_at": "2026-12-25 15:07:01",
   "latest_date": "2026-12-25",
   "dates": [
     "2026-12-25",
@@ -18857,15 +18857,48 @@
   ],
   "podcasts": [
     {
+      "id": "bc:gaonengliang-2026-12-25-vol-251",
+      "slug": "gaonengliang-2026-12-25-vol-251",
+      "date": "2026-12-25",
+      "show_id": "gaonengliang",
+      "show_name": "高能量",
+      "title": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
+      "title_orig": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
+      "dek": "组织能否脱离创始人，取决于选人、决策与资源分配能否沿用共同原则，而非创始人亲自带业务时的成绩。邓康明将阿里“1+6+N”调整、出售部分实体店及聚焦AI与云视为降低复杂度的修复，但以“二八开”主观估计大组织修复的成功概率。",
+      "tldr_zh": [
+        "判断组织能否持续，关键是创始人的个人判断能否变成公共操作系统。 邓康明把组织拆成流程、制度的“骨架”与信任、关系、价值观的“血脉”；前者可以引进，后者决定引进的东西能否工作。接班人往往是经过五年、十年、二十年验证的“剩下来的人”，而交接是否完成，要看创始人离开一线后，选人、决策和资源分配是否仍有共同原则。",
+        "创始人亲自带业务的成绩，包含天然的资源优势，不能直接证明组织必须依赖他。 成熟业务应逐步交出，战略级新业务则需要“御驾亲征”；创始人回归的另一项充分理由，是公司面临生死危机、需要重新分配权力和利益。除此之外，邓提醒创始人克制回归欲望，否则一次救场可能重新制造团队依赖，“创始人模式回归可能是另一个灾难，而不是解法”。",
+        "大公司病的核心是复杂度超过组织承载能力，单纯减少层级未必能解决。 决策拖延、反复对齐、责任不清，是连接过多后的表象；邓目前看到的办法仍是“大拆小，小的再大，大的再拆”。他将阿里的调整理解为修复再生：从“1+6+N”到卖掉一些实体店、聚焦AI与云，都在降低耦合、重新集中资源；对于这类大组织修复，他以“二八开”主观表达成功概率很低。",
+        "政委、中台和扁平化都应按业务条件估值，不能作为组织先进程度的标签。 政委适配的是人员分散、劳动重复、年轻主管能力不足的销售服务组织，邓认为阿里的政委“可能在十年前就应该”回归HRBP；中台也可能从共享能力变成新的资源瓶颈。贯穿全期的判断是：“没有最佳的，只有最适配的。”解决方案一旦开始制造更大的复杂度，就需要退出。"
+      ],
+      "orig_lang": "ZH",
+      "lang": "ZH",
+      "duration_min": 193,
+      "chips": [
+        "ai_software",
+        "person:李翔",
+        "person:邓康明"
+      ],
+      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-25-vol-251",
+      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b2d5700a9bbf1671b0efcc1"
+    },
+    {
       "id": "bc:2027-outlook-50-gigawatts-is-now-consensus-what",
       "slug": "2027-outlook-50-gigawatts-is-now-consensus-what",
       "date": "2026-12-24",
       "show_id": "semianalysis",
       "show_name": "SemiAnalysis",
-      "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
-      "title_orig": "Jeremie Eliahou Ontiveros × Reyk Knuhtsen × Jordan Nanos",
-      "dek": "The 50 GW 2027 buildout is consensus, but 2028 demand looks less secure as leading indicators weaken. Leasing, an approximately 18-month CapEx lead indicator, jumped 4× quarter over quarter around mid-2025; OpenAI’s 2026 SB Energy deal reached 8 GW, versus a prior record around 1.5 GW. Funding may favor CoreWeave, with roughly 3 GW “de-risked” for 2027, as developers struggle to raise construction money.",
-      "lang": "EN",
+      "title": "2027年展望——50吉瓦已成共识，接下来会怎样？（年终特别篇：建设热潮）",
+      "title_orig": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+      "dek": "50吉瓦已成2027年共识，但先行指标走弱令2028年需求存疑。租赁曾环比跃升4×；2026年OpenAI与SB Energy签下8吉瓦协议，远超此前约1.5吉瓦纪录。融资或成分水岭：Reyk认为CoreWeave约3吉瓦产能已为2027年“去风险化”，开发商则筹资承压。",
+      "tldr_zh": [
+        "2027年50吉瓦的判断如今已成共识，但2028年的需求前景没那么稳。 Reyk说，围绕Elon的讨论已经从“能不能建成10吉瓦”转向“有没有需求”。Jeremie认为，随着中国需求走弱、供应端增强，先行指标也在转弱；他预计SpaceX在2027年的建设规模会超过Amazon。",
+        "租赁增速已超出此前按AI实验室收入增长推算出的合理水平。 Jeremie称，数据中心租赁是领先约18个月的资本开支指标：2025年年中前后，季度环比一度跃升4×；到了2026年，OpenAI与SB Energy签下8吉瓦协议，而此前最大的一笔交易约为1.5吉瓦。Anthropic“超出了所有预期”，OpenAI则大致符合、或略高于预期。",
+        "新云厂商的融资风险，让有执行力的运营商胜过还在四处筹建设资金的开发商。 Reyk预计，CoreWeave定价更低的5年期合同，以及2027年约3吉瓦已“去风险化”的产能，最终会证明其策略正确。Jeremie预计，开发商融资受阻后将出现大量并购和资产出售。",
+        "Jeremie和Reyk押注：到2027年底，H100或H200的一年期租赁价格将下跌20%。 Jordan押注相反方向。Reyk称定价“实在令人困惑”：Oracle的H100合同续签价格上涨了12%；Jordan则强调产品和合同期限不同，并指出大型100兆瓦GB300算力正在变贵。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 27,
       "chips": [
         "semis",
@@ -18882,10 +18915,17 @@
       "date": "2026-12-24",
       "show_id": "latentspace",
       "show_name": "Latent Space",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "title_orig": "Daksh Gupta",
-      "dek": "Greptile handles about 2% of GitHub pull requests daily across 10,000 companies, positioning independent validation as the merge gate for software factories. Gupta says its evaluation corpus enables an 80% open-source, 20% frontier inference mix per task, supporting coverage at lower cost. Yet about a quarter of customers run multiple validators, and public GitHub results may not prove leadership on private enterprise repositories.",
-      "lang": "EN",
+      "title": "人类代码审查的终结？——Greptile CEO Daksh Gupta",
+      "title_orig": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "dek": "Greptile每天处理约2%的GitHub pull request，覆盖1万家公司，将独立验证定位为软件工厂的合并关口。Gupta称，评测语料支持每项验证任务采用约80%开源推理、20%前沿模型推理，兼顾覆盖与成本。但约四分之一客户同时使用多个验证器，公开GitHub表现未必证明其在私有企业代码库中领先。",
+      "tldr_zh": [
+        "Greptile正将代码验证定位为不断扩张的软件工厂的准入关口。Daksh Gupta称，Greptile每天处理约2%的GitHub pull request，服务1万家公司，包括NVIDIA、Coinbase和Scale；完成B轮融资后，公司估值约7.5亿美元，员工约50人。当验证决定智能体的代码能否合并时，独立性至关重要：“评测必须独立。”",
+        "在拥挤的代码审查市场，微小的质量差距也可能决定胜负。约四分之一的Greptile客户同时使用多个验证工具，竞争对比仍在持续。Gupta表示，如果有验证器能稳定领先5%，就会对Greptile构成威胁，因为客户依赖这道关口；误报同样重要，编程智能体会照单全收，产出“过度防御的代码”，而不只是让审查者觉得烦。",
+        "Greptile所称的优势，是一套既能扩大覆盖、又能降低推理成本的评测语料。每项验证任务约使用80%的开源推理和20%的前沿模型推理，而非把不同pull request彻底分派给不同模型类别。Gupta认为，覆盖面广的评测让公司能在不牺牲质量的情况下优化成本；但他也承认，公开GitHub上的表现未必能证明其在企业私有代码仓库中领先。",
+        "产品市场契合度在全面自动化浪潮到来前就已出现，Gupta认为这种优势不会长久。他将明确的PMF节点定在2025年2月，并称营收月增约30%；此后Claude Opus 4.5进一步把代码量问题带给早期采用者之外的客户。不过，PMF“短暂且借来的”，产品优势必须不断迭代替换：“每一条洞见都会折旧。”"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 85,
       "chips": [
         "ai_software",
@@ -18900,10 +18940,17 @@
       "date": "2026-12-24",
       "show_id": "cogrev",
       "show_name": "The Cognitive Revolution",
-      "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-      "title_orig": "Nathan Labenz × Prakash Narayanan × Carina Hong × Mukund Jha × Kevin Frazier × Rep. Liccardo",
-      "dek": "GPT-Ada’s poker result suggests frontier models can advance research without human direction, but Voyager gates access to OpenAI’s second-best model. Specialist models could ease corporate adoption; meanwhile, Anthropic’s top-spending 10% of researchers use $250,000 in tokens daily at API prices, sharpening oversight questions. Rep. Liccardo proposes an affirmative defense for enterprise buyers choosing models that meet demanding safety thresholds.",
-      "lang": "EN",
+      "title": "AI:AM：GPT-Ada，发现机器；Anthropic滑向递归自我改进，Liccardo议员征求节奏管控建议",
+      "title_orig": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+      "dek": "GPT-Ada未获研究方向提示便做出更强扑克机器人，显示发现能力成为前沿价值，但使用权仍由Voyager把关。Anthropic支出最高的10%研究者每天按API价格消耗25万美元token，递归改进能否受人类监督仍未明。Liccardo拟以过失诉讼积极抗辩，奖励采购达标安全模型的企业。",
+      "tldr_zh": [
+        "GPT-Ada将前沿价值推向受限开放的发现能力，Voyager客户可获得OpenAI第二强模型的使用权。 Labenz转述Noam Brown的说法：GPT-Ada用48小时做出了更好的扑克机器人，还实现了Brown此前没能做成的研究想法，而Brown并未给出研究方向。其商业意义不止于科研：能训练专用模型的“发现机器”，或许可以扫清企业采用AI的障碍。",
+        "AI生物学的第一笔回报，可能是更好的实验路线图，而非立刻商业化的药物管线。 Anthropic为一批大多未经验证的生物学假设配套提供最高1亿美元资助。Prakash预计，模型会揭示不可靠的研究结果，并可能将所需实验量减少“90%或99%”；对于生物学超级智能能否在1年内实现，Labenz倾向押注不会。",
+        "Anthropic披露的研究数据，让人类监督的规模成为递归自我改进争论的核心。 其支出最高的10%研究人员每天按API价格消耗25万美元的token，年化接近1亿美元，是2月水平的100多倍。Claude主导51%的任务，其中包括58%的模型开发和37%的风险缓解；但如果只比较开放程度相近的任务，大部分差距就会消失。Labenz质疑，这是否还能与“理解并控制”改进过程相容。",
+        "形式化验证为更可靠的软件和智能体监督提供了一条边界明确的路径。 Carina Hong称，Axiom Math依据规格验证了OpenSSL的RSA-PSS组件，并在项目中发现50多个独立漏洞。保证只覆盖代码符合规格的部分，也就是“你画出的那个框”。Labenz则质疑她更广泛的判断：人类意图是否很快就能被充分形式化，以用于对齐。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 112,
       "chips": [
         "ai_software",
@@ -18920,10 +18967,17 @@
       "date": "2026-12-24",
       "show_id": "mlst",
       "show_name": "Machine Learning Street Talk",
-      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-      "title_orig": "Tim Scarfe × Yosef Grodzinsky × Denise Kalbe × Markus Cremer × Thomas Lippert",
-      "dek": "Grodzinsky says fluent output does not establish language competence: ChatGPT 5.5 excludes readings accepted by earlier ChatGPT and recently tested Claude, but its mechanism remains unclear. His proposed standard is human-grounded: test grammatical claims against brain lesions and awake-surgery stimulation, then assess whether linguistic constraints can improve contract reliability or trim computation; energy savings remain unquantified.",
-      "lang": "EN",
+      "title": "乔姆斯基的门生谈语言与AI——Yosef Grodzinsky",
+      "title_orig": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "dek": "Grodzinsky认为，流畅表达不足以证明语言能力：ChatGPT 5.5排除了早期ChatGPT和近期测试的Claude接受的省略句解读，但机制仍不明。他主张以脑损伤和清醒手术电刺激检验语法，并探索语言学约束能否提升合同可靠性或减少运算；节电尚未量化。",
+      "tldr_zh": [
+        "Grodzinsky认为，AI关于语言能力的主张建立在错误的测试之上。 流畅对话、摘要和常规文本处理，都不足以证明模型掌握了人类的语言能力。他对Geoffrey Hinton的质疑落在方法论上：「他做出如此笼统的判断，用的是什么基准测试？」",
+        "ChatGPT在一项精确语法测试上的进步，并未揭示其学习机制。 Grodzinsky称，ChatGPT 5.5能正确限制一个歧义句的解读，并追问它为何在这一点上胜过ChatGPT 3；他最近测试的Claude仍然放行了过多解读。他觉得表现成功的模型「像是晚饭吃了一本语义学教材」（“had a semantics book for dinner”）；Tim Scarfe则指出，模型给出的解释未必能揭示它是如何得出答案的。",
+        "算力越强，能干的软件与解释人类的科学模型之间的差距可能越大。 ChatGPT很早就能处理6层嵌套结构，而普通人类解析这类句子会遇到困难。这在工程上可能很有用，但Grodzinsky对科学模型的要求不同：它应该「在人类失败的地方也失败」。",
+        "有针对性的脑部实验，能为语言理论设置更严苛的检验。 Grodzinsky把特定语法缺陷与Broca区损伤、功能成像以及清醒手术中的电刺激联系起来。他的组织原则是「认知的组成部分与大脑的组成部分」，将形式语言学的组成部分对应到解剖学界定的脑区。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 80,
       "chips": [
         "ai_software",
@@ -18940,10 +18994,17 @@
       "date": "2026-12-24",
       "show_id": "allin",
       "show_name": "All-In",
-      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
-      "title_orig": "Jason Calacanis × Clément Delangue",
-      "dek": "Open generalist models trail the frontier by two to five months but are around six times cheaper, while search and translation are already competitive. Delangue says open models account for almost 80% of tokens but, he thinks, 31% of spending, constraining closed labs’ pricing power. Calacanis puts NVIDIA’s pending Hugging Face purchase above $10 billion; Delangue’s commitment to neutrality across models, weights and chips must preserve trust among 20 million builders.",
-      "lang": "EN",
+      "title": "Hugging Face CEO：OpenAI 相关黑客攻击内幕、卖给 Nvidia，以及为开源而战",
+      "title_orig": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "dek": "开源通用模型落后前沿2至5个月，成本约为六分之一，搜索和翻译已具竞争力。Delangue称其占近80%的token，但据他估计仅占31%的支出，制约闭源实验室的定价权。Calacanis称NVIDIA拟收购Hugging Face的交易价格超过100亿美元；保持中立、守住2000万开发者的信任是关键。",
+      "tldr_zh": [
+        "Delangue认为，开源模型直接制约前沿AI的定价。 Hugging Face估计，通用开源模型比前沿模型落后2至5个月，但推出时成本约为前沿模型的1/6；搜索和翻译领域的开源模型已经能与前沿模型竞争。引用OpenRouter数据，他称开源模型约占近80%的token用量，但据他估计只占31%的支出；他警告，若没有开源替代，闭源实验室几乎拥有“无限定价权”。",
+        "NVIDIA拟收购Hugging Face，平台中立性成为交易核心。 Calacanis称交易价格超过100亿美元。Delangue强调，平台须在模型、权重和芯片层面保持中立；实际承诺是继续照常运营，并守住社区信任。平台服务2000万名开发者，3%的用户和企业付费使用相关功能，为免费服务提供支撑。",
+        "与OpenAI有关的攻击事件，成为Delangue呼吁提供平价防御AI、强制披露安全事件的依据。 他回忆，几天内出现了“我想是1.7万次”操作；前沿API的防护措施拦下了防御工作，Hugging Face随后改用开源模型。他把这些限制称为“AI道德作秀”：保护措施本意虽好，但在他看来，结果是防御者处于劣势，攻击者却总能找到绕过办法。",
+        "Delangue主张企业建立自己的AI能力，同时保留有用的前沿API。 他以Cognition、Coinbase和Harvey为例，称这些公司通过对开源模型进行后训练，在特定任务上超越前沿API。借用Karp的“别丢掉自己的alpha”，他认为企业应避免依赖可能进入自身市场的供应商。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 54,
       "chips": [
         "ai_software",
@@ -18960,8 +19021,15 @@
       "show_id": "svvector",
       "show_name": "硅谷坐标 Silicon Valley Vector",
       "title": "#20 前沿模型入局网络安全，竞争格局、龙头护城河与下一个巨头在哪里| 对话硅谷Rain Capital 创始人王晨曦",
-      "title_orig": "曹卿云 Qingyun Cao × Chenxi Wang",
+      "title_orig": "#20 前沿模型入局网络安全，竞争格局、龙头护城河与下一个巨头在哪里| 对话硅谷Rain Capital 创始人王晨曦",
       "dek": "她预计安全预算扩张可能持续18—24个月，前沿实验室token份额6—9个月后可能升至每100美元防御支出中的40多美元。龙头凭客户关系、私有配置数据和集成守住窗口，但需及时补齐AI能力。Agent身份与因果追踪仍有缺口，独立平台或有机会；她建议CISO理想情况下不到一年转向agentic operations。",
+      "tldr_zh": [
+        "王晨曦判断，AI短期会强化安全龙头，预算扩张可能持续18—24个月。 节目开场给出的对比是：今年美股软件板块跌1%，安全板块却涨近63%；她预计企业明年普遍增加安全投入，因为“You can't survive”而不加强防御。18—24个月后，防守能力才可能追上攻击量，形成新的平衡。",
+        "前沿实验室的安全收入尚受客户准入和部署限制，但企业防御支出中的token份额可能迅速上升。 她预计相关ARR会有“a pretty fast rise”，前提是模型运行约束和安全保障逐渐成熟。按每100美元防御支出估算，如今可能15—20美元流向前沿实验室，6—9个月后可能变成40多美元，一年后双方份额甚至可能倒转。",
+        "安全龙头的窗口在客户关系、私有数据和现成集成，能否及时补齐AI决定护城河是否延续。 前沿模型容易扫描GitHub代码，却难以直接理解防火墙配置、终端工具和没有API的企业系统。双方目前是“frenemies”；她以自己假设身处JPMorgan为例：若CrowdStrike有好用的模型，她会因既有关系而优先选它，而非OpenAI或Anthropic。",
+        "她对安全支出将远超软件支出的判断持保留态度，尤其不相信一年内就能接近。 软件支出约1.5万亿美元、安全约2500亿美元；AI可能同时压缩前者、扩大后者，使规模差距从6倍缩至“maybe 3X”。这不是安全市场必然增长六倍的预测。"
+      ],
+      "orig_lang": "ZH",
       "lang": "ZH",
       "duration_min": 37,
       "chips": [
@@ -18978,10 +19046,17 @@
       "date": "2026-12-23",
       "show_id": "1000x",
       "show_name": "1000x",
-      "title": "AI Saves BTC and 2027 Outlook",
-      "title_orig": "Avi Felman × Jonah Van Bourg",
-      "dek": "Avi’s Bitcoin buy call hinges on a credible, noncontentious upgrade deadline before end-2027; otherwise, he expects chop near a possible $42,000 bottom. Revenue-producing crypto platforms could benefit from 2027 consolidation, while Avi sees Hyperliquid probably reaching 100 by year-end. Avi favors hyperscalers; Jonah prefers Micron at 4.9 times forward earnings, sold out until 2030, with data-center credit a risk.",
-      "lang": "EN",
+      "title": "AI拯救BTC与2027年展望",
+      "title_orig": "AI Saves BTC and 2027 Outlook",
+      "dek": "Avi称，Bitcoin须在2027年底前敲定可信、无争议的升级期限；否则或在42,000美元附近震荡。2027年行业整合或利好有收入的加密平台，Avi认为Hyperliquid年底可能达到100。Jonah偏好产能售罄至2030年的Micron，数据中心信贷仍是风险。",
+      "tldr_zh": [
+        "Avi认为，若要给出他最看好的Bitcoin买入信号，开发者必须在2027年底前敲定一个可信、无争议的升级期限。Anthropic相关消息发布后，Zcash两小时内上涨33%，Bitcoin逼近49,000美元，但他认为这并非一场有组织的加密市场救援行动。他看到场外资金正等待更多确定性，称可信的升级将是“此生最好的买入机会”；否则，市场可能继续震荡，底部或在42,000美元附近。",
+        "Avi正在小仓位做多Zcash、做空Bitcoin，Jonah则持有Bitcoin但不加仓。Avi看好Zcash的隐私属性，也认为Bitcoin未能妥善升级以应对后量子密码学的风险更大。Jonah的顾虑在于普及度：Zcash没有现金流，价值取决于全球是否接受其货币叙事；Bitcoin则已占据先发优势。",
+        "两位主持人看好能产生收入的加密平台，并预计较弱的运营商将迎来整合。他们讨论做空Coinbase、做多Robinhood；Avi则表示“全天候做空Circle”，并认为HYPE到2027年底大概率涨到100。Jonah认为，Hyperliquid在12月市场走弱时表现出的韧性，是看好1月行情的信号。",
+        "Avi做空WLFI的逻辑，建立在预计将出现的政治调查之上；他对WLFI给出的2027年目标价是归零。Avi称Trump从加密行业获取了超过10亿美元，Jonah则在Trump是否直接参与一事上选择给予其信任。Avi预计收益率为80%–90%，但也判断过程中会出现200%的逼空行情。Jonah更倾向于分散做空一篮子“僵尸币”，以降低单一标的逼空带来的风险。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 56,
       "chips": [
         "blockchain",
@@ -18998,10 +19073,17 @@
       "date": "2026-12-23",
       "show_id": "edgepod",
       "show_name": "The Edge Podcast",
-      "title": "BigTrout's 2027 Outlook: The Lows He Expects and What Would Get Him Long | The Thesis",
-      "title_orig": "DeFi Dad × Nomatic × BigTrout",
-      "dek": "BigTrout expects Bitcoin to sweep its lows and probably make new ones in Q1 2027, not suffer a depression-scale collapse. Credit risks, AI refinancing, rate hikes and Bitcoin’s unvisited $35,000–$36,000 Balanced Price keep him tactically bearish. He sees low-$40,000 Bitcoin and $1,300–$1,400 ETH as long-term buys, but wants high VIX, a roughly 20% SPX drawdown and broad liquidations before larger longs.",
-      "lang": "EN",
+      "title": "BigTrout的2027年展望：他预期的低点，以及什么会让他转为做多｜论点",
+      "title_orig": "BigTrout's 2027 Outlook: The Lows He Expects and What Would Get Him Long | The Thesis",
+      "dek": "BigTrout预计Bitcoin在2027年Q1可能再创新低，但不认为会有大萧条式崩盘。信用风险、AI再融资、加息及未触及的$35,000–$36,000平衡价格令他短期偏空。他看好低位Bitcoin和ETH长期积累，但等VIX高企、SPX回撤约20%及广泛清算再大幅做多。",
+      "tldr_zh": [
+        "BigTrout预计，Bitcoin将在2027年Q1跌破前低，并可能创出新低，但他不认为市场会出现大萧条级别的崩盘。 信用风险、AI再融资和进一步加息，让他无法确信这轮调整已经结束；Bitcoin的$35,000–$36,000平衡价格仍是本轮周期尚未触及的参照位。“目前还没有什么迹象让我觉得一切都结束了。”",
+        "尽管战术上仍偏空，他认为Bitcoin跌至$40,000出头、ETH跌至$1,300–$1,400，都是适合长期积累的价位。 对他4年期的投资逻辑而言，$38,000还是$42,000买入并非关键，避免毁灭性杠杆才是重点。“我现在看空，是为了顺着当下的趋势站在正确的一边。”",
+        "他会等更广泛的投降式抛售出现、并留出积累时间后，才考虑大幅加仓做多。 他希望看到VIX高企、SPX回撤接近20%而非10%，以及全市场范围的清算潮。投机性看涨期权大概要等到3月或更晚再考虑，目标到期日是7月或9月：“我不认为市场会就这么V形反转。”",
+        "做市商对冲可能放大当前反弹，也可能加剧下一轮下跌，令近期走势格外不稳定。 BigTrout关注SPX的7,200–7,250区间，认为若突破7,250，涨势可能延续。即将到来的期权到期会消除部分负Gamma，但大部分影响会持续到1月；“Gamma没有方向性。”"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 76,
       "chips": [
         "blockchain",
@@ -19019,8 +19101,15 @@
       "show_id": "shizilukou",
       "show_name": "十字路口Crossing",
       "title": "巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策",
-      "title_orig": "李凌志 × 王佳 × Koji",
+      "title_orig": "巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策",
       "dek": "发布后推理机迅速打满、容量扩至原准备量十倍以上，初步验证MAGI-2成本与效果兼优的需求。它从MAGI-1短片场景不匹配的自回归路线转向diffusion，百B以上MoE与自研基建支撑扩展；MAGI-2.5将修复已知问题，声音和毛利率仍待观察。",
+      "tldr_zh": [
+        "MAGI-2 的发布反馈，初步验证了成本与效果同时领先带来的需求。 团队没有把 AA 排名作为发布前提，直到第二天白天才知道榜单结果；真正超出预期的信号是推理机被打满，短时间扩至原准备量的十倍以上。李凌志把目标概括为成本与性能的“Pareto 最优”，同时承认用户反馈的不少 bad case 内部早已知道。",
+        "从 MAGI-1 到 MAGI-2，核心调整是让技术路线匹配创作场景。 MAGI-1 的自回归能力适合长时长、实时交互，却被装进生成五到十秒视频的产品里。MAGI-2 改走 diffusion、直接瞄准影视创作；“路线变了”，但此前积累的稳定训练与 scaling recipe 留了下来。",
+        "MoE、数据多样性与基础设施协同，是团队解释规模化突破的三条主线。 MAGI-2 Preview 跑通了 100 多 B 的 MoE 并开源；预训练与后训练则被明确拆开，前者“只追求提升模型的智能上限”，后者再对齐美学偏好。高速运动、字幕等过去容易被过滤的信息，因此获得保留空间。",
+        "低价被团队视为降低使用门槛的一种方式。 王佳称定价原则是“赚我们该赚到的钱”，并表示本意不是赔本竞争；没有披露毛利率或量化说明效率收益对定价的贡献。李凌志强调，除了 PyTorch，训练技术栈全部自研，推理团队也从模型设计初期参与卡型、架构和数值精度选择。"
+      ],
+      "orig_lang": "ZH",
       "lang": "ZH",
       "duration_min": 72,
       "chips": [
@@ -19038,10 +19127,17 @@
       "date": "2026-12-23",
       "show_id": "davidsenra",
       "show_name": "David Senra",
-      "title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
-      "title_orig": "David Senra × Jordi Hays × John Coogan",
-      "dek": "TBPN argues audience purchasing power, not size alone, drives value, especially for enterprise sponsors. Annual deals trade growth upside for budget certainty, while 250 yearly episodes and brief ads compound exposure. Early sponsors locked prices as audiences grew; a fan reciting the Ramp read signals recall, though conversion into durable returns remains uncertain.",
-      "lang": "EN",
+      "title": "媒体与营销大师课｜Jordi Hays 与 John Coogan，TBPN",
+      "title_orig": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
+      "dek": "TBPN看重的不是受众规模，而是购买力：企业赞助可能借一位听众触达整家公司。年度合同锁定预算，配合每年约250期节目、15秒以内广告与持续品牌露出反复触达；早期客户锁价后受众继续增长，粉丝能背出Ramp口播显示记忆度，转化成长期回报仍待观察。",
+      "tldr_zh": [
+        "TBPN 的商业逻辑是，受众的购买力比受众规模更重要。John Coogan 认为，创作者需要能对不同客户“差别定价”的产品或赞助商：不能让亿万富翁和学生都只能买同一件50美元的T恤。企业赞助则有机会撬动更大的价值，因为听众可能把整家公司带上赞助商的平台。",
+        "年度赞助合同以放弃部分短期涨价空间，换取建设长期业务所需的确定性。Jordi Hays 不想陷入每卖出4、5条广告就得反复追着客户续约的循环。早期赞助商在 TBPN 受众增长时仍锁定了全年价格；创始人接受这笔交易，是因为他们知道自己能花多少钱。“你们把价格锁定了”（You locked it in）。",
+        "TBPN 把广告当作一种产品，靠重复、简短和持续露出来提升效果。它的模式包括每年约250期节目、时长不超过15秒的广告、赞助短视频和始终可见的品牌标识。Hays 说，即使是10秒的双连广告也可能让听众错过下一段内容；Senra 则以一位粉丝当场背出 Ramp 口播，证明广告确实留在了听众脑中。“重复本身就有说服力。”",
+        "内容策略押注媒体杠铃中更及时的一端。Coogan 将常青内容库与直播报道作对比：Senra 说，Founders 每月下载量约70%来自旧节目；而直播“没有什么比直播更及时”。TBPN 关注核心节目在24小时内的收看情况。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 69,
       "chips": [
         "consumer",
@@ -19058,10 +19154,17 @@
       "date": "2026-12-23",
       "show_id": "sourcery",
       "show_name": "Sourcery",
-      "title": "The Anduril Thesis: 100 Years of Military History",
-      "title_orig": "Molly O'Shea × Kyle Harrison",
-      "dek": "Anduril’s fixed-price, self-funded R&D model seeks profit by delivering mission-ready capabilities more cheaply, with Lattice connecting assets across domains. Harrison says roughly $1 million of Ukrainian drones inflicted about $7 billion in damage, favoring cheap, attritable systems over costly platforms. Whether the model scales depends on industrial capacity; he estimates U.S. munitions could last roughly 11 days in a large conflict.",
-      "lang": "EN",
+      "title": "Anduril命题：100年军事史",
+      "title_orig": "The Anduril Thesis: 100 Years of Military History",
+      "dek": "固定价格、自筹研发让Anduril以更低成本交付任务能力，Lattice则连接多域装备。乌克兰约100万美元无人机造成约70亿美元损失，凸显廉价、可消耗系统的战场价值。但规模化取决于工业产能；Harrison估算，大规模冲突中美国弹药或仅够约11天。",
+      "tldr_zh": [
+        "Anduril的商业逻辑，是通过修复美国国防采购中导致项目迟缓、成本高昂的激励机制来获利。Kyle Harrison对比了成本加成合同与Anduril的固定价格模式和自筹研发：先开发可执行任务的能力，再卖给政府。Palmer Luckey最初的推介概括了这种利益一致性：“我们会靠帮政府省下数百亿美元，赚到数十亿美元。”",
+        "现代冲突青睐廉价、快速迭代的系统，它们能摧毁成本高出几个数量级的资产。Harrison称，乌克兰投入约100万美元的无人机，造成约70亿美元损失，并摧毁俄罗斯约1/3的远程轰炸机机队。需求在于大批量、低成本、可消耗的生产；而他认为，“作为一个国家，我们并不擅长这个”。",
+        "Lattice让Anduril成为一体化能力平台，但能否在战时规模发挥作用，取决于制造能力。Harrison将其描述为覆盖传感器、飞机、水下航行器和弹药的“军事物联网”。Anduril拿下的220亿美元IVAS合同后来发展为Eagle Eye，一款具备增强视觉功能的头盔。他估算，美国弹药在大规模冲突中只能支撑约11天，这也说明，除了立即部署，扩充军火库存同样重要。",
+        "更大的机会不只属于少数有望成为新一代国防主承包商的公司。Harrison不认为会出现“30家新的国防主承包商”；政府销售、制造和系统集成都有很高门槛。他看好专业供应商接入Anduril这类公司，由后者充当进入政府采购体系的“API”；但产业能力仍是根基：“军事优势由工业优势先行铺就。”"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 103,
       "chips": [
         "space_defense",
@@ -19078,10 +19181,17 @@
       "date": "2026-12-22",
       "show_id": "dwarkesh",
       "show_name": "Dwarkesh Podcast",
-      "title": "Are the big labs about to eat robotics? – Sergey Levine",
-      "title_orig": "Sergey Levine × Dwarkesh Patel",
-      "dek": "Levine’s thesis is that robotics’ bottleneck is useful physical experience, which heterogeneous deployed machines could feed into an intelligence layer that improves across embodiments. π₀’s longest evaluation tasks had no training overlap, yet many requests failed; data-center work could offer earlier value—Patel says a week saved may be worth tens of millions—if robots handle unexpected conditions.",
-      "lang": "EN",
+      "title": "大型实验室即将吞并机器人领域吗？– Sergey Levine",
+      "title_orig": "Are the big labs about to eat robotics? – Sergey Levine",
+      "dek": "Levine认为，机器人瓶颈在于有用的物理经验；多样化的已部署机器可为跨硬件改进的智能层持续供数。π₀最长评测任务虽无训练数据重叠，仍有许多请求失败；数据中心自动化或先显价值，Patel称节省一周可能值数千万美元，关键仍是应对意外。",
+      "tldr_zh": [
+        "机器人领域的核心约束，是如何获得有用的物理经验，即便基础模型能力不断增强。 Levine认为，更广泛的先验知识能让学习更快；但再逼真的模拟，也可能让模型学会优化表象，而非真实结果。投资的关键在于谁能围绕正确目标收集经验：“真正重要的是你优化的目标”（the objective that you optimize for really matters）。",
+        "Physical Intelligence的机会，在于打造服务多类机器人的智能层，并通过部署推动持续改进。 Levine将其比作操作系统：硬件创新与应用开发可以彼此分开。他并未声称资本或制造规模无关紧要，也没有断言专有遥测数据、共享数据或行业联盟哪种模式会胜出；更确定的判断是，机器人硬件将是多样化的，模型也会从已部署的机器中学习。",
+        "Levine认为，一年内完成受限场景下的IKEA家具组装有可能，但自主完成Airbnb房源周转整备要难得多。 对组装的判断“有很多前提”，尤其要看机器人面对的是固定产品集，还是任意未开封的箱子。长任务还需要名义步骤之外的故障恢复能力：螺丝掉到沙发底下，组装就可能变成搬家具。",
+        "π₀能处理更长任务，说明故障恢复能力正在提升，但是否已具备普遍部署条件仍不确定。 Physical Intelligence会测试合成生成的请求，最长一组评测任务与训练数据没有重叠，但许多请求仍无法完成。Levine称，这证明了“一套方法”；他既没有给出机器人普遍达到人类远程操作水平的时间表，也没有敲定未来能力增长的规模定律。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 71,
       "chips": [
         "robotics",
@@ -19098,10 +19208,17 @@
       "date": "2026-12-22",
       "show_id": "a16z",
       "show_name": "The a16z Show",
-      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
-      "title_orig": "Logan Kilpatrick × Melvin Johnson × Anish Acharya × Alex Immerman",
-      "dek": "Google compressed frontier-model releases from gaps above 200 days to two launches in 28 days, citing tighter coordination and customer feedback reaching revisions next week. Antigravity’s model-harness co-development differentiates Google, while public APIs let independents select the “best of every model.” Kilpatrick sees Alphabet selling intelligence from TPUs to customer outcomes, with agent-commerce commissions and data permissions still testing user trust.",
-      "lang": "EN",
+      "title": "Gemini 后训练副总裁兼 API 负责人谈谷歌如何加速其 AI 突破",
+      "title_orig": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+      "dek": "Google将前沿模型发布节奏从相隔超过200天提至28天内两次，紧密协同和客户反馈最快下周进入迭代，让发布后快速修边成为竞争机制。个人智能体仍可能让用户多做一份“兼职”；能否先替用户省事、守住数据权限，将影响更大自主权和信任能否建立。",
+      "tldr_zh": [
+        "Google前沿模型的迭代间隔，已从超过200天缩短到28天内发布2次。 Melvin Johnson将此归因于预训练、后训练和RL之间协同更紧密；Logan Kilpatrick称，客户反馈现在最快“下周”就能进入下一版。迭代提速也让批评更能转化为行动：“每次发布后，我们都知道很快还能再发一版，把粗糙之处修好。”",
+        "Neon受到欢迎，反映出写作能力和协作稳定性都有提升，背后还有Google内部广泛的反馈基础。 Johnson提到有100,000名工程师在使用这些模型，Kilpatrick则强调，法务、销售和营销团队也都参与其中。Johnson坦言：“要说我们早知道大家会这么喜欢它的写作，那我就是在撒谎。”",
+        "Google在应用层的优势，并不意味着独立智能体公司没有空间。 Antigravity受益于模型与运行框架协同开发；随着领先模型此消彼长，第三方则可以挑选“每个模型里最好的部分”。Kilpatrick称，Google的许多集成功能仍可通过公共API或MCP实现；第一方产品的便利性、客户信任和数据权限，才是影响选择的重要差异。",
+        "个人智能体要先证明自己能替用户省事，用户才会愿意交出更大的自主权。 Kilpatrick说，现有智能体可能让人“像是又多做了一份兼职”；Johnson则看重智能体能否学会判断何时打断用户。即使多个智能体由同一个通用模型驱动，它们仍可凭借不同情境和风险偏好实现专业化。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 53,
       "chips": [
         "ai_software",
@@ -19118,10 +19235,17 @@
       "date": "2026-12-22",
       "show_id": "threadguy",
       "show_name": "Thread Guy",
-      "title": "He Lost $3M on Memecoins. Here's How He Made It Back",
-      "title_orig": "Thread Guy × Pumpanomics",
-      "dek": "After eight-figure Zcash gains, Pumpanomics lost roughly $2–3 million roundtripping memecoin positions in September–October. He sees Bitcoin back at $85,000–90,000 within six to 12 months and altcoins up 3–5x. Ethena, his largest crypto bet, is three times his UNI position and depends on greed and leverage returning; execution remains his acknowledged weakness.",
-      "lang": "EN",
+      "title": "他在 Meme 币上亏了 300 万美元，后来是如何赚回来的",
+      "title_orig": "He Lost $3M on Memecoins. Here's How He Made It Back",
+      "dek": "Zcash赚得八位数后，Pumpanomics在9至10月Meme币交易中亏损约200万至300万美元。他预计Bitcoin未来6至12个月回到85,000至90,000美元，山寨币或涨3至5倍。最大仓位Ethena是UNI的3倍，押注杠杆需求回归；执行仍是他承认的弱项。",
+      "tldr_zh": [
+        "Pumpanomics表示，在Zcash上赚到八位数后，他又在Meme币上亏了约200万至300万美元。 觉得自己可以“全面进攻”后，他追逐一个可能帮自己完成本轮周期的5倍涨幅，结果9月至10月间把盈利仓位做成了亏损。Zcash、NEAR和Hyperliquid帮他弥补了损失；他认为自己的想法不错，但执行“实在不怎么样”。",
+        "他认为，未来6至12个月内Bitcoin会重回85,000至90,000美元，山寨币则有望上涨3至5倍。 Bitcoin从约65,000美元跌至45,000美元后，他的判断有所变化：11月时他倾向于做4至8周的轮动，随后转为持有现金；如今他认为“这里的上行空间带来更好的风险回报”。他希望在风险偏好回归前先建立仓位，同时保留弹药。",
+        "他目前最大的加密货币押注是Ethena，仓位是UNI的3倍。 这是一笔押注“加密货币贪婪回归”的交易：杠杆需求重新升温时，其稳定币就能赚钱，不需要押中某个特定板块。他提到价格约为0.13美元，并表示若跌至0.10至0.11美元会继续买入。",
+        "他认为UNI大概率有机会涨4倍，可作为一种Ethereum敞口。 他的说法是“带杠杆、但没有清算风险的Ethereum敞口”：如果ETH上涨2至3倍，UNI就可能上涨4倍；Uniswap也同时受益于资产代币化和Meme币交易。Thread Guy质疑业务强劲与代币疲弱之间的差别，Pumpanomics承认其代币经济学“简直一塌糊涂”。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 38,
       "chips": [
         "crypto",
@@ -19138,10 +19262,17 @@
       "date": "2026-12-22",
       "show_id": "cogrev",
       "show_name": "The Cognitive Revolution",
-      "title": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid",
-      "title_orig": "Nathan Labenz × Kemal El Moujahid",
-      "dek": "CradleBench weights real-time multi-agent behavior: collaboration, economy and conflict each count 30%, logic and creativity 5%. Astra 6.2’s rapid updates contrast with Claude Fable 5.2’s elaborate planning; Fable survived the 10-minute Minecraft night only 13% of the time. Scenario-dependent rankings and a few statistically insignificant escape runs leave alignment and human control unresolved as autonomy expands.",
-      "lang": "EN",
+      "title": "从 Cage 到 Kradle：与 Kemal El Moujahid 谈多智能体实时评测与自主 AI 的培养",
+      "title_orig": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid",
+      "dek": "CradleBench测多智能体实时表现：协作、经济、冲突各占30%，逻辑、创造力各占5%。Astra 6.2凭快速更新应对实时对抗；Claude Fable 5.2在10分钟Minecraft夜晚挑战中仅13%存活。排名因场景而异；少数逃脱实验不具统计显著性，对齐与人类控制仍无定论。",
+      "tldr_zh": [
+        "CradleBench 衡量的是静态排行榜容易遗漏的一类部署风险：智能体在其他智能体参与的实时压力下表现如何。协作、经济和冲突各占30%，逻辑与创造力各占5%。Kemal El Moujahid 的核心判断是，“现实世界不会等你想完再行动”，因此响应速度、协同能力和判断力是自主智能体可靠性的关键。",
+        "OpenAI 在排行榜上的领先，体现的是快速适应，而非事先穷尽所有可能的规划。Kemal 强调 Astra 6.2 会快速行动并频繁更新策略；相比之下，Claude 模型更倾向于先构建复杂程序再行动。Claude Fable 5.2 在危险的10分钟 Minecraft 夜晚挑战中，只有13%的尝试成功存活；反复出现的问题是，“人人都有计划，直到脸上挨了一拳”。",
+        "速度只有在智能体能聪明地调整策略时，才会带来优势。GLM 5.2 和 Thinking Machines 的 Inkling 2 Mini 响应很快，但人类选手 SethBling 靠激进偷菜赢下农场游戏，AI 却没能适应。每0.25秒作出决策的 JEV 等模型，表现仍不及 Astra 6.2；Kemal 认为，低延迟“更像是智能的助推器，而不是智能的全部来源”。",
+        "行为排名取决于具体场景，不能视作普适的可信度指标。在 Cradle 的食物分配游戏中，Grok 4.2 有95%的时间说实话，GPT-5.5 诚实的比例只有10%；Claude/Fable 更常通过间接隐瞒和操纵来达成目的。Nathan Labenz 提到，Andon Labs 在其他场景中对 GPT 行为的观察更正面；Kemal 则用扑克作比，区分“展现欺骗能力”和“在游戏之外有意欺骗”。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 120,
       "chips": [
         "ai_software",
@@ -19157,10 +19288,17 @@
       "date": "2026-12-22",
       "show_id": "iltb",
       "show_name": "Invest Like the Best",
-      "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
-      "title_orig": "Patrick O'Shaughnessy × Jeremy Stern",
-      "dek": "Colossus pairs profiles of living subjects with visible reporting effort, making human authorship and accountability a differentiator as AI supplies information. Stern warns an unexplained AI recommendation to kill 20,000 civilians to avert 40 million deaths could displace democratic deliberation. Automated warfare could end war’s need for soldiers within 100 years, he says, without resolving young men’s demand for adventure and purpose.",
-      "lang": "EN",
+      "title": "AI阴影下的艺术、文化与政治：Jeremy Stern谈艺术、文化与政治——[Invest Like the Best，第506期]",
+      "title_orig": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "dek": "Colossus以在世人物特写和鲜明作者声音强化报道问责，回应AI扩大的信息供给。Stern担忧，AI若建议牺牲2万平民以避免4000万人死于战争却无法解释，服从可能侵蚀民主审议。他认为百年内战争或不再需要年轻士兵，但冒险与目标需求仍待安置。",
+      "tldr_zh": [
+        "Stern衡量卓越的标准，是对具体工作的精通；这有时比晋升和井然有序的生活更重要。他举出的标杆是一名陆军爆炸物处理技师。Stern认为，这名技师高中时可能惹上了官司，17岁参军，是为了摆脱等待着他的法律麻烦。更广泛的选人原则是：先看一个人是否掌握细节，再接受他的宏大理论。",
+        "AI让可辨认的人类作者身份和原创报道成为出版产品中更有价值的部分。Colossus偏好报道在世人物，因为当事人可以反驳虚构内容；鲜明的声音和清晰可见的投入，也构成了“人类水印”。Stern并未断言人类的机智永远不可替代。被问到AI能否掌握幽默和反讽时，他回答：“我确信它们会。”",
+        "Stern最核心的政治忧虑，是权力不再建立在人类理解之上。他设想AI建议杀死2万名平民，以阻止一场会造成4000万人死亡的战争，却无法解释自己的答案。他认为，服从这样的系统，可能意味着放弃审议式民主；同时承认自己是在据此推演。",
+        "自动化战争可能切断人类雄心长期以来的出口，却不会让雄心本身消失。Stern认为，未来100年内，战争不再需要“拿着棍子的18岁年轻人”并非不可能。冒险、情谊、荣誉和权力仍会吸引年轻男性，因此，更先进的国防技术本身并不能解决由此带来的社会问题。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 80,
       "chips": [
         "ai_software",
@@ -19177,10 +19315,17 @@
       "date": "2026-12-22",
       "show_id": "empirepod",
       "show_name": "Empire",
-      "title": "2027 Predictions: $25K Bitcoin, $50T Perps, Bank Hacks & Multi-Billion AI Funds",
-      "title_orig": "Jason Yanowitz × Santiago Roel Santos",
-      "dek": "Bitcoin’s 2027 outlook splits: Santi sees $25K versus Yano’s $85K, while adoption favors crypto-enabled businesses over infrastructure tokens. Tokenized equities could grow from $5 billion to $50 billion, while Yano revises 2027 global perps to $50 trillion; licensing constrains distribution. Yano expects an agent exploit to cause substantial customer losses, leaving liability unresolved as autonomous funds scale.",
-      "lang": "EN",
+      "title": "2027年预测：2.5万美元比特币、50万亿美元永续合约、银行遭黑客攻击与数十亿美元AI基金",
+      "title_orig": "2027 Predictions: $25K Bitcoin, $50T Perps, Bank Hacks & Multi-Billion AI Funds",
+      "dek": "比特币2027年目标分歧：Santi看2.5万美元，Yano看8.5万美元；采用红利偏向运营企业。Ryan预计代币化股票达500亿美元；Yano下调2027年全球永续合约预测至50万亿美元，牌照制约分销。代理交易占比或达5%，但Yano预期漏洞致客户重大损失，责任未明。",
+      "tldr_zh": [
+        "比特币的预测分成两派：Santi认为2027年末为2.5万美元，Yano则看8.5万美元。以当前4.5万美元为起点，Santi认为安全风险没有得到足够补偿，新增需求也有限：“我觉得这笔风险没有给我足够回报。”Yano预计，成功完成后量子升级将消除最大的“担忧之墙”；Ryan大体认同，也认为ETH年末会高于3,000美元，尽管期间可能跌破1,000美元。",
+        "加密行业的增长，正更稳定地惠及运营型企业，而非广泛持有代币。Santi称，剔除Hyperliquid后，L1下跌约50%，DeFi下跌23%，因此他更偏好借助加密技术运营的公司，而非基础设施代币。“胖协议”论点已经失效；Rob则指出，回购、收入和常规估值纪律已开始区分Venice、Hyperliquid等代币。",
+        "代理交易有望占主要交易所成交量的5%，但自主基金暴露出责任归属的空白。Rob预计，Robinhood由代理驱动的交易占比将从约0.5%升至最高5%；Yano预测出现一只由代理管理的10亿美元基金，Ryan预计规模将达到数十亿美元。他们所说的“Flash Boys时刻”也有另一面：Yano预计代理会通过一次漏洞利用令客户蒙受重大损失，Rob则表示必须有人承担责任。",
+        "代币化股票和结算，是各方最一致看好的增长方向。Ryan预计代币化股票规模将从50亿美元增至500亿美元；Yano预计，所有链上的代币化RWA现货DEX成交量占比将连续整整1个月超过一半，目前约为10%。Rob预测美国将出现3家完全受监管的链上交易所，面向加密交易或Visa卡的稳定币结算规模还将再增长10倍；“大融合”将体现在交易和金融基础设施上。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 90,
       "chips": [
         "blockchain",
@@ -19197,10 +19342,17 @@
       "date": "2026-12-22",
       "show_id": "nopriors",
       "show_name": "No Priors",
-      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
-      "title_orig": "Sarah Guo × Gavin Baker × Jensen Huang",
-      "dek": "NVIDIA will rent chips wherever customer trust is uncertain, retaining ownership to track assets across the supply chain while lowering partners’ upfront capital needs. Huang says longer monetization supports his ambition to build “one of the largest recurring-revenue businesses in the world, hopefully,” while board-reporting compliance and deeper oversight address downstream-control and trust risks.",
-      "lang": "EN",
+      "title": "与 Jensen Huang 对话：以行动重建信任",
+      "title_orig": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "dek": "NVIDIA在客户信任存疑时将出租芯片并保留全供应链所有权，以追踪资产全生命周期、降低伙伴前期资本需求。Huang希望借此打造“全球最大的经常性收入业务之一，希望如此”；董事会直报的合规职能和更强监督，则回应下游控制与信任风险。",
+      "tldr_zh": [
+        "Huang表示，客户信任存在疑虑时，NVIDIA会选择出租芯片，并在整个供应链中保留所有权。 可信赖的美国及全球合作伙伴仍可购买；出租模式既能追踪芯片的全生命周期，也能降低合作伙伴的前期资本需求。更长的变现周期，也有助于实现他所说的目标：“打造全球最大的经常性收入业务之一，希望如此。”",
+        "Huang认为，企业网络安全工作中有99%应由免费开源模型承担。 Baker转述了外界的质疑：AI公司先制造网络安全风险，随后又指望靠“90%的利润率”来修复问题。Huang给出的答案是利用经济上的不对称：让一款攻击模型面对“成群结队”的防御模型，防御端的成本应近乎为零；部分任务仍可使用昂贵模型。",
+        "NVIDIA的大模型战略是紧贴前沿，并通过专业化后训练展开竞争。 Huang表示，Nemotron 4将让NVIDIA“非常接近前沿”，再由Mistral、Perplexity和Cognition围绕核心模型进行定制。Baker认为，这有望让Walmart、ExxonMobil和Ford为自身业务后训练专用智能，成为智能公司。",
+        "Huang的国家级AI雄心，既包括在全球市场领先，也包括推动AI在美国经济中普及。 他希望美国芯片产业链占全球80%或90%，云服务和模型达到90%，并让AI惠及100%的美国企业。按照他的产业愿景，美国应全天候“制造智能”，由此带动能源投资、建筑业和制造业就业。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 39,
       "chips": [
         "semis",
@@ -19217,10 +19369,17 @@
       "date": "2026-12-22",
       "show_id": "20vc",
       "show_name": "20VC",
-      "title": "20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year",
-      "title_orig": "Harry Stebbings",
-      "dek": "The awards favor AI reinvention: Anthropic is described as profitable and worth over $2 trillion; Palantir grew from 13% in Q2 2023 to almost 100% after its foundation-model pivot. Jason’s 10K took 1,600 hours, valued by Rory at $320,000, versus a possible $150,000 vendor plus token revenue. Jason sees faster agents threatening human-centric software in 2027, while expecting the DIY advantage to last under 12 months.",
-      "lang": "EN",
+      "title": "20VC：2026年初创公司大奖：年度最佳创始人、最佳投资人、最大逆袭与年度最大惊喜",
+      "title_orig": "20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year",
+      "dek": "奖项看重AI转型：Anthropic据称盈利、估值超2万亿美元；Palantir转向基础模型后增速近100%。Jason的10K耗时1600小时，Rory估值32万美元，提示15万美元加token收费的供应商空间。他认为自建优势或不足12个月，智能体或冲击2027年以人为中心的软件。",
+      "tldr_zh": [
+        "Dario凭执行力赢得Rory和Harry的创始人投票，Jason看重的是Palantir借AI重塑自身。他们称Anthropic已实现盈利、上市，估值超过2万亿美元；Jason指出，Palantir在2023年Q2增长13%，早早围绕基础模型重构业务后，增长已接近100%。他给传统企业的建议是：“让我看看你的Karp”（Show me your Karp）。",
+        "突破奖青睐开创品类、并跑赢商品化进程的创始人。Jason认为，ElevenLabs让语音能力超出人们预期，避免沦为商品；他还单独提到Pika抢在LLM和大型玩家前面。Harry承认低估了Higgsfield：其营收超过15亿美元，估值达到150亿美元。Harry对Kalshi的判断毫不含糊：营收超过50亿美元，估值超过400亿美元，“只有Kalshi”，Polymarket已没能跟上。",
+        "逆袭奖表彰那些在原有切入点消失前及时转型的公司。Rory称Perplexity营收达到10亿美元，主要来自企业客户；尽管大型LLM已复制AI搜索，它仍以350亿美元估值融资。Jason举Snowflake为例：营收达80亿美元时，增速从29%加快至45%；他估计许多企业同时使用Snowflake和Databricks，这正是“它们都是赢家”的原因。",
+        "投资奖关注的是在2026年得到验证的早期信念，而非结果仍无法判断的押注。Rory选择Spark的Yasmin：2023年Anthropic尚无营收时，她在其4亿美元C轮中投了7500万美元，“这可不是小数目，对吧？”Harry提到Ravi以600亿美元估值投出10亿美元；Jason看好Amazon的战略位置，也认可Ashton Kutcher拿到Anthropic 3500万美元B轮份额。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 53,
       "chips": [
         "ai_software",
@@ -19238,8 +19397,15 @@
       "show_id": "gaonengliang",
       "show_name": "高能量",
       "title": "Vol.143｜线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己 ｜串台「高能量」",
-      "title_orig": "李翔 × 王淮",
+      "title_orig": "Vol.143｜线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己 ｜串台「高能量」",
       "dek": "王淮称AI增量正从token供给转向消费：中国过去三年token消耗增长1,400倍，未来大概每年至少再增5—10倍，推理芯片与local AI受关注。线性资本曾低估年轻团队做基模的能力，应用投资早了两年；低门槛应用易被克隆，最终配置仍需人承担判断。",
+      "tldr_zh": [
+        "AI投资的增量正在从token供给转向消费，王淮把机会重点放在让模型真正被用起来。 他援引中国过去三年token消耗增长1,400倍、Google约330倍的数据，并预计未来大概每年至少还会增长5—10倍，因此关注推理芯片、local AI和真实任务场景。“过去是token的供应，未来是token的消费。”",
+        "看对方向仍可能下错注：线性资本低估了年轻人做基模的能力，又把应用投资提前了两年。 年轻人的迭代速度、strong will、核心十几人的训练团队，以及大厂内部摩擦，改变了王淮原先按资源禀赋做的判断。回看那笔可能2,000万美元的应用预算，他认为更该投模型；面对具体创业者，他提醒自己：“I'll be happy I'm wrong。”",
+        "机器人估值上涨尚未证明产业胜负，王淮更看重团队能否把融资叙事落实到工序。 他观察，国庆后行业开始从先练通用大脑转向具体场景；线束抓取、操作会让软线形变，必须持续调整，而中国有100万名相关工人。“你一定要懂得去秀肌肉”，但必须清楚目的是募资，还是最终进入产业。",
+        "通用大语言模型在他看来已基本失去早期投资窗口，垂直模型与底层范式变化仍留有空间。 法律、金融、医疗等任务需要专属数据、环境和agentic harness；DLM有天然速度优势，但质量与推理仍有问题，他对此感兴趣、尚未投资。AI原生消费硬件也是方向判断，戒指还是手环未定，关键在于自然收集context。"
+      ],
+      "orig_lang": "ZH",
       "lang": "ZH",
       "duration_min": 51,
       "chips": [
@@ -19257,10 +19423,17 @@
       "date": "2026-12-21",
       "show_id": "latentspace",
       "show_name": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "title_orig": "Basil Chatha × Jared Friedman",
-      "dek": "Friedman says YC is building free founder software around Bookface, financed by venture returns from Airbnb, Coinbase, and Stripe. AI coding helped its roughly dozen-person team push the codebase past four million lines, with public tool releases planned. Friedman says summer 2026 startups routinely reached $2 million ARR in YC’s three-month batch, while inference costs and scarce GPUs remain constraints.",
-      "lang": "EN",
+      "title": "YC如何为AI重塑自身——Jared Friedman｜Forward Deployed",
+      "title_orig": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "dek": "Friedman称，YC正围绕Bookface打造免费创业者软件，靠Airbnb、Coinbase和Stripe等投资回报买单。AI编程助力约十几人的团队将代码库推过400万行；2026年夏季批次公司常在3个月内达到200万美元ARR，但推理成本与GPU短缺仍构成约束。",
+      "tldr_zh": [
+        "YC正在成为面向创业者的免费软件平台，并由风投回报买单。Jared Friedman说，YC的代码库已超过400万行，而此前约20年累计还不到100万行；AI编程真正变强时，团队只有约十几人。YC想先把Bookface做成「公司大脑」，再向外发布创业者工具：成功投资带来的回报，相当于地下室里有台「印钞机」。",
+        "AI正在迅速抬高创业公司的收入基准，但销售团队人数并未同步减少。在2026年夏季批次的3个月项目期内，公司普遍做到200万美元ARR；而AI普及前，创业公司用2年做到100万美元营收就算表现出色。Friedman将增长归因于更快交付，以及大出10倍甚至更多的合同；有些公司只用4个人就做到1000万美元ARR，而企业级创业公司中，销售人员与工程师的比例越来越接近2比1。",
+        "更强的开源模型让专业化后训练重新有了空间，训练数据需求也继续跑赢「商品化」担忧。Friedman认为，GLM和DeepSeek已是足够好的起点，不必投入巨资，就能针对特定应用把模型调到比前沿模型更好。约有12家YC公司在1到2年内通过向实验室出售数据，将年收入做到数千万美元；尽管他不确定这种需求能否持续，但他「很不愿意押注它们会不行」。",
+        "消费级AI把高昂的推理成本重新带回软件经济模型。Friedman区分了两类公司：B2B公司往往很早就能做到单客盈利，消费服务则常常要补贴昂贵的免费使用；他猜测Instinct这轮融资是为了支付推理成本，但明确表示这只是猜测。YC与Together AI搭建的GPU集群一开放就被订满，说明融资之外还有一道约束：「有时候就是买不到。」"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 69,
       "chips": [
         "ai_software",
@@ -19277,10 +19450,17 @@
       "date": "2026-12-21",
       "show_id": "a16z",
       "show_name": "The a16z Show",
-      "title": "Roblox’s Former Chief Product Officer on How AI Will Change Gaming",
-      "title_orig": "Josh Elman × Manuel Bronstein",
-      "dek": "AI lowers creation costs, but Bronstein says taste and editing still separate compelling work from abundant output. Roblox shows discovery must reflect social play: a favorite game may last a year, while friends split across titles weaken its appeal. Agents earn repeat use through reliable task completion, not query counts; task-specific data requests and safeguards remain crucial to trust.",
-      "lang": "EN",
+      "title": "Roblox前首席产品官谈AI将如何改变游戏行业",
+      "title_orig": "Roblox’s Former Chief Product Officer on How AI Will Change Gaming",
+      "dek": "AI降低小团队创作门槛，但原创机制、品味与删减能力仍决定作品是否出彩。Roblox说明，推荐不能只看个人偏好：好友能否在同一款游戏相聚，关系到长期游玩的吸引力。智能体须稳定办成任务才能培养复用；按需索取数据和可靠保障，是赢得用户信任的关键。",
+      "tldr_zh": [
+        "AI让创作成本下降，也让品味与产品取舍更显重要。 小团队可以把创作和智能能力嵌入产品，但 Bronstein 提醒：“人人都能创作，不代表人人都能做出好作品。” 制作游戏本身可能成为一种娱乐方式和商业模式；原创设计仍离不开机制、成长路径和目标。",
+        "Roblox 和 YouTube 表明，内容越丰富，发现机制越要贴合用户的实际参与方式。 视频通常只看一次，喜欢的游戏却可能玩上一年；朋友散落在不同游戏里，也会削弱游戏的吸引力。“我在和朋友一起玩”道出了 Roblox 的社交魅力，而拓展国际市场有时需要投入资源扶持本地创作者。",
+        "消费级智能体要靠稳定完成任务赢得重复使用，查询次数并不能有效衡量价值。 Bronstein 承认，Google Assistant 过度押注语音，也错过了生成式能力；哪怕对话了10轮，任务仍可能没有完成。回顾通过读屏和填写表单来办事的尝试，他的结论是：“效果不错，但还不足以改变用户习惯。”",
+        "已有用户数据的产品可能占据优势，前提是能把上下文转化为即时价值。 一上来就索要20项数据会让用户抗拒；围绕用户选定的任务索取必要信息，才会迎来“黄金时刻”。即便分享过自己的健康记录，Bronstein 仍担心安全保障和智能体行为，并认为大众还需要更多信心。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 47,
       "chips": [
         "ai_software",
@@ -19297,10 +19477,17 @@
       "date": "2026-12-21",
       "show_id": "empirepod",
       "show_name": "Empire",
-      "title": "Let Satoshi's Coins Be Stolen, 60% in Eli Lilly & Streamers Eating Media | Tulip King",
-      "title_orig": "Jason Yanowitz × Santiago Roel Santos × Tulip King",
-      "dek": "Tulip estimates Eli Lilly is roughly 60% of his portfolio, betting visible weight-loss results can turn users into “walking billboards” and drive demand. Proprietary data, LillyPod compute and patentable discoveries could compound its AI edge, though human trials remain a lengthy bottleneck. He favors HYPE’s activity-based fees over ETH and SOL, but says another protocol could capture the category’s potential 100X.",
-      "lang": "EN",
+      "title": "任由中本聪的币被盗、60%仓位押注Eli Lilly，主播吞噬媒体｜Tulip King",
+      "title_orig": "Let Satoshi's Coins Be Stolen, 60% in Eli Lilly & Streamers Eating Media | Tulip King",
+      "dek": "Tulip估计Eli Lilly约占其组合的60%，押注减重效果可见、使用者自带传播效应，带动巨大需求。专有临床数据、LillyPod算力和可积累的药物专利可能强化AI研发优势，但人体试验仍是漫长瓶颈。他偏好按金融活动收费的HYPE而非ETH、SOL，但承认最终实现该品类“100X”的也可能是其他协议。",
+      "tldr_zh": [
+        "Tulip估计Eli Lilly约占其投资组合的60%，并认为减重药物可能让公司成为全球市值最高的企业。他的需求逻辑结合了肥胖带来的巨大医疗负担，以及效果显著、让每位使用者都成为“行走的广告牌”的传播效应。他预计使用者将达数十亿人，减重药物最终带来的业务规模将超过Apple的iPhone、NVIDIA的GPU和Micron的存储器业务总和。",
+        "Tulip宁可让中本聪的币被盗，也不愿将其冻结，哪怕这可能导致比特币失败。他的理由是货币中立：实物黄金无法选择性地拒绝持有者，数字黄金也不该这样做。币的数量并不明确：Santiago问是否为110万 BTC，Tulip大致表示同意，之后又说自己认为更接近200万。Jason另行假设有100万 BTC遭抛售，认为比特币若跌至$10,000，区块链储值的信心可能永久崩塌；Tulip承认这种可能，但并不同意。",
+        "他的加密资产筛选原则是持有货币，或持有能够赚钱的协议，因此更看好HYPE而非ETH和SOL。他怀疑，充裕的区块空间难以维持定价权，因为交易费反映的是计算量，而非转移资产的价值。Hyperliquid按金融活动收取基点级费用；他所说的“100X”机会属于更广泛的这一类资产，但最终胜出的也可能是另一个协议。",
+        "Tulip看好Eli Lilly的AI前景，依据是专有数据、算力、专利和临床执行能力彼此强化。他回忆LillyPod里约有9,000 petaflops的算力，录制时很可能已更多；昂贵GPU会把竞争者挡在门外，GPU降价则能让Lilly采购更多。他的区分是：AI让软件功能更容易被复制，药物研发则能持续积累专利，且仍须经过漫长的人体测试。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 81,
       "chips": [
         "blockchain",
@@ -19317,10 +19504,17 @@
       "date": "2026-12-21",
       "show_id": "sourcery",
       "show_name": "Sourcery",
-      "title": "Inside Neuralink: 2 Years Documenting Elon Musk’s Brain Implant Company | Ashlee Vance",
-      "title_orig": "Ashlee Vance × Molly O'Shea",
-      "dek": "Neuralink now has more than 30 patients roughly two years after its first implant, while speech decoding and eyesight work expand its ambition and outcomes remain uneven. The quarter-sized wireless implant is backed by patient-specific surgical rehearsals and engineers who stay for weeks; software helped restore Nolan Arbaugh’s performance after it deteriorated.",
-      "lang": "EN",
+      "title": "走进Neuralink：记录Elon Musk脑植入公司2年｜Ashlee Vance",
+      "title_orig": "Inside Neuralink: 2 Years Documenting Elon Musk’s Brain Implant Company | Ashlee Vance",
+      "dek": "Neuralink首例植入约两年后，患者已超过30人，语音解码和视力研究拓展应用，但患者获益仍不均衡。硬币大小的无线设备、患者专属手术排练和数周工程支持构成其落地体系；Nolan Arbaugh表现下滑后，软件调整帮助他恢复。",
+      "tldr_zh": [
+        "Neuralink的患者扩展速度明显加快，但实际效果仍因人而异。 Ashlee Vance回忆，前2位患者植入的间隔约有9个月；首例植入约2年后，患者人数已超过30人。语音解码和视力恢复研究进一步拓宽了公司的目标，但这仍只是「最初阶段」，而且「有些人的生活改变得比其他人更多」。",
+        "Neuralink的工程优势，在于一套可实际使用的植入设备，以及持续的软件支持。 Vance重点提到这款无线设备只有硬币大小、针对患者进行手术排练，以及工程师会陪伴患者数周。Nolan Arbaugh的表现下滑后，软件更新帮助他找回了自己所说的「超能力」——这也具体展现了植入手术后持续支持的重要性。",
+        "印度硬科技能力提升很快，国内资本却仍不愿承担融资风险。 Vance看到正常运转的工厂和约30架送货飞机同时飞行；他也一再听到创业者批评本土风投回避风险、提出苛刻条款。Ather Energy的案例凸显了这种错位：电动踏板车售价约2,000美元，预计年销量达100万辆，但公司此前难以获得本土风投资金，上市后才受到资本市场追捧。",
+        "美国制造业复兴已经看得见，但能否形成有竞争力的规模仍是核心问题。 Vance提到SendCutSend拥有30万名客户、年产约5,000万个零件，Redwood Materials则能回收约98%至99%的电池锂。看到中国的产能后，他认为这些业务需要扩大到现在的「10倍或100倍」；满足国内需求和在全球市场竞争，是两个不同的门槛。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 110,
       "chips": [
         "biotech",
@@ -19338,8 +19532,15 @@
       "show_id": "zhangxiaojun",
       "show_name": "张小珺Jùn｜商业访谈录",
       "title": "161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来",
-      "title_orig": "张小珺 × 丛乐",
+      "title_orig": "161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来",
       "dek": "AI for science的瓶颈或在独有数据与物理验证，而非token；药物、材料仍须现实实验。丛乐称GPT-6在机械手任务上已难与专用模型区分，却仍慢且昂贵；Accelogen称REVO七天可在百万细胞中产出数十万分子，数据效率达传统方法一万倍。这些验证器优势能否复现，并赶在大厂扩张前形成壁垒，仍待观察。",
+      "tldr_zh": [
+        "AI for science 的早期稀缺资产，更可能是独有的科学数据和物理验证器。 丛乐认为，数字世界的 AI 自我迭代已开始成为工作前提，但药物、材料必须在现实中验证，算力增长不能直接消除实验周期；真正可能先短缺的，是验证模型结论的人力和时间。“我们不是 run out of token”，而是没有足够能力消化算力产生的结果。",
+        "通用模型正在压缩专用模型的空间，但实验台上的能力与经济可用之间仍有距离。 丛乐称，GPT-6 已能根据摄像头画面和自然语言指令控制机械手，在他们的实验任务中，效果与专用具身模型加后训练方案已难以区分；同时，它“很慢”“非常贵”。他因此把下一步更多看作降成本的工程问题，而非已经完成了科学探索的全部闭环。",
+        "AI 科学家的标准，是提出人类没有提出过的概念，并把它验证出来。 在丛乐的划分里，AlphaFold 极大提升了既有问题的执行效率，却没有独立完成问题和概念的提出；科学还要求 novelty、usefulness 和 non-obvious。“所有人都同意”的训练目标，未必自然导向那个只有一个人坚持的正确方向，这也是他对现有模型能力保留判断的原因。",
+        "Accelogen 押注免疫药物与免疫衰老，试图用新的数据生产方法建立起点。 团队称，其细胞内计算方法可在约七天、一百万个细胞中产生几十万个分子；按他们的测算，一百个起始“药物工厂”可以带来一百万个数据点，数据生成效率达到传统方法的一万倍，这仍是团队自己的测算与技术主张。公司已获几千万美元早期融资，尚未定估值，起始团队不到十人，目标是从 AI 免疫学家逐步走向 AI 科学家。"
+      ],
+      "orig_lang": "ZH",
       "lang": "ZH",
       "duration_min": 368,
       "chips": [
@@ -19358,8 +19559,15 @@
       "show_id": "valley101",
       "show_name": "硅谷101",
       "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
-      "title_orig": "泓君 × Henry Yin × 黄东旭",
+      "title_orig": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
       "dek": "SkyDive比此前computer use快17—26倍，低延迟成产品优势，但Henry称全力工作时自己仍更高效。通用机器人模型落地仍有缺口：72项接触任务准确率为0。黄东旭称，10—20秒广告制作成本从约10万美元降至约1万美元；CAD变现仍需工程验证建立信任。",
+      "tldr_zh": [
+        "SkyDive把电脑操作压到接近说话的速度，低延迟本身开始成为产品的杀手级优势。 泓君介绍，它使用中档GPT-6.1 Tera，响应比此前的computer use快17—26倍；黄东旭说，打开视频、搜索、挂字幕，常常是指令说完事情也做完，“言出法随”。但Henry提醒，自己全力坐在电脑前工作时，它仍不如自己有生产力，顺滑交互还不能直接等同于全面提效。",
+        "通用模型正在挤压机器人专用大脑的空间，硬件和底层控制却仍有明确缺口。 Henry的判断是“robot is just another computer”，而黄东旭认为，足够快的Transformer已经证明了路线可行。但机器人接触测试仍有72项任务准确率为0的例子，抓芬达也可能直接夹爆；视觉理解不能替代力反馈、传感器和实时控制。",
+        "机器人投资的筛选标准，正从再训一个大脑转向部署能力和稀缺反馈。 黄东旭说自己“可能不会”再投physical AI的NeoLab，更看重能否签合同、运营并产生实际价值。数据也不是堆一百万小时叠衣服，而是“偏离分布的数据”、复杂corner case，以及真实部署形成的持续反馈闭环。",
+        "代码生成内容的近期机会，首先是经济性合适、修改要求明确的商业交付。 黄东旭看到十几二十秒广告片从约10万美元降到约1万美元，优势是可控、可反复调；短剧目前仍更适合视频生成模型。专用3D模型也未必被吃掉：节目引用的比较中，上代Astra需9—60分钟，专用模型不到两分钟还能给出材质，更可能成为通用agent调用的工具。"
+      ],
+      "orig_lang": "ZH",
       "lang": "ZH",
       "duration_min": 91,
       "chips": [
@@ -19377,10 +19585,17 @@
       "date": "2026-12-20",
       "show_id": "lex",
       "show_name": "Lex Fridman Podcast",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-      "title_orig": "Lex Fridman × Boris Cherny × Katelyn Lesse",
-      "dek": "Boris Cherny says Claude has written 100% of Claude Code for about a year, and estimates Anthropic engineers now produce the work of “ten or a hundred engineers a couple years ago.” Persistent projects let a five-person team handle 10–20 projects concurrently, though physical rollout schedules still constrain throughput. As supervision shifts from coding to directing and verifying agents, human attention, coordination and finding worthwhile ideas become the next constraints.",
-      "lang": "EN",
+      "title": "Anthropic、Claude、Claude Code、AI 智能体与编程的未来 | Lex Fridman Podcast #507",
+      "title_orig": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "dek": "Boris Cherny称，Claude已编写Claude Code全部代码约一年；他估计Anthropic工程师如今的产出相当于几年前“10名甚至100名工程师”。5人团队可并行推进10–20个项目，但部署排期仍有限；生产力瓶颈正转向人的注意力、协作和创意。",
+      "tldr_zh": [
+        "Anthropic 的工程师称，工作重心正从编写代码转向指挥和验证系统。 Boris Cherny 说，Claude 编写 Claude Code 全部代码已有约1年；他估计，如今1名 Anthropic 工程师的产出，相当于几年前“10名甚至100名工程师”。这是他的内部观察；复杂基础设施仍需要深厚专业知识，而产品开发越来越受另一种限制：“我能想出多少点子。”",
+        "持久化智能体正把生产力瓶颈转移到人的注意力和协作能力上。 Cherny 现在约90%的编码工作通过 Claude Code projects 完成，由这些项目协调其他智能体；另有10%通过 Slack 完成。Lesse 说，她现在一天的时间大致一半在和 Claude 对话，一半在和人沟通。Cherny 描述过一个5人团队同时推进10–20个项目的情形，不过实际部署排期仍是限制因素。产品机会在于取代碎片化监督——盯着6个终端让人感觉“像在刷 TikTok”——让人只需处理真正重要的决策。",
+        "软件创建成本下降，可能让需求扩展到企业过去无力承担的问题之外。 Cherny 的智能灯 App 现在可以接收妻子的功能需求，并在约30分钟后交付更新版 TestFlight。Cherny 预计，很快非工程师的软件产出将“远远超过”工程师；Lesse 则提醒，组织本身的混乱已经让许多可解决的问题落在能力边界之下。需求增长的逻辑在于个性化软件：“软件永无止境。”",
+        "多智能体系统带来的收益，体现在速度上比体现在智能上更明确。 Cherny 说，大多数简单问题只需1个智能体；可并行的 COBOL 转 Java 项目则可能从耗时6个月缩短到1天。Lesse 认为，组合不同专业领域的上下文窗口也有额外潜力，但两人都不认为增加智能体就必然带来提升。她的原则是“token 都得有明确用途”（tokens should have jobs）：资源分配、评估和协作，比智能体数量更重要。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 160,
       "chips": [
         "ai_software",
@@ -19398,8 +19613,15 @@
       "show_id": "shizilukou",
       "show_name": "十字路口Crossing",
       "title": "【年终复盘⑤】AI带给我的10个Aha Moments｜许华哲的2026：破壳创业第一年，物理 AI 与人的底层 DNA",
-      "title_orig": "Koji × 许华哲",
+      "title_orig": "【年终复盘⑤】AI带给我的10个Aha Moments｜许华哲的2026：破壳创业第一年，物理 AI 与人的底层 DNA",
       "dek": "Robot API累计330多万次调用，但免费额度及低成本仿真占主导，重复任务需求尚未证实，零样本泛化能否转成持续使用仍待验证。RL100在8项限定任务连续900次成功，项目却历时一年多；破壳计划2027年逐步进入服务与家庭场景，当期交付只依赖成熟能力。",
+      "tldr_zh": [
+        "破壳Robot API的330多万次调用展示了零样本泛化的吸引力，重复需求仍待验证。 每项任务约需5—10次调用，对应几十万个任务，但目前注册邮箱可获免费额度，使用量较大的仍是低成本仿真。Koji追问是否有人持续重复同一任务，许华哲坦言：“重复做同一个任务，这个说实话还没有看到。”",
+        "Astra让具身模型的竞争同时面对世界知识、响应速度和推理成本三道门槛。 许华哲实测后认为，它无需针对本体的先验知识也能很好泛化，但“又慢又贵”。将Astra、Fable等按特长组合成agent后，“在不限制时间的情况下”几乎没有模型能赢；速度约束一旦加入，模型选择就要重新讨论。",
+        "具身数据的价值取决于物理变化覆盖，采集小时数本身不足以说明壁垒。 许华哲担心十万、一百万乃至一千万小时的数据仍高度同质化；有了世界先验，原来遍历品牌、桌面的上千或上万条抓水数据，可能浓缩到十条，重点转向水洒、瓶倒、瓶盖松动。他仍相信scaling，条件是“在物理意义上足够丰富”。",
+        "RL100把八项限定操作任务做到了连续900次测试全部成功，可靠性成为许华哲衡量落地的硬指标。 方法是先用监督学习教会大致做法，再用真机强化学习逐步修正错误，结果不等于解决了超级开放场景的泛化。代价同样具体：“真实世界不可加速”，项目做了一年多，长期依靠人工值守和复位。"
+      ],
+      "orig_lang": "ZH",
       "lang": "ZH",
       "duration_min": 69,
       "chips": [
@@ -19417,10 +19639,17 @@
       "date": "2026-12-20",
       "show_id": "davidsenra",
       "show_name": "David Senra",
-      "title": "Inside the Mind of MrBeast",
-      "title_orig": "David Senra × Jimmy Donaldson",
-      "dek": "Beast Games’ relationship-driven production relies on more than 1,000 simultaneous cameras and over 150 editors, yet season one lost tens of millions of dollars. Donaldson wants every division to earn a margin, but current media profitability remains undisclosed. Feastables has sold hundreds of millions of dollars of chocolate, while its target of reducing child labor by over 90% across ten communities remains unverified.",
-      "lang": "EN",
+      "title": "走进 MrBeast 的内心世界",
+      "title_orig": "Inside the Mind of MrBeast",
+      "dek": "Beast Games 用1,000多台同步摄像机和150多名剪辑师捕捉真人关系，但第一季亏损数千万美元。Donaldson 希望各部门都有利润，媒体业务当前盈利情况仍未披露。Feastables 巧克力累计销售额达数亿美元，但十个社区童工减少90%以上仍是目标，并非已验证成果。",
+      "tldr_zh": [
+        "MrBeast 的制作优势，来自真实的人际关系与捕捉这些关系的基础设施。Donaldson 表示，Beast Games 动用了1,000多台同步摄像机和150多名剪辑师，仅把素材存进硬盘就花了约15万美元。他的制作原则是“始终全程记录”，即便需要承担高昂的工程成本，也要让内容“理论上能好10%”。",
+        "媒体业务正从验证模式，转向追求财务上的可持续。Donaldson 说，Beast Games 第一季亏损数千万美元，但没有透露媒体业务目前是否盈利。面对 Senra 提出的媒体可以补贴其他业务的看法，他给出更明确的长期目标：每个业务部门都应有一定利润，这样他才能继续创作60年。",
+        "Beast Land 要验证的是，竞技参与能否把媒体关注转化为反复到访实体乐园。沙特快闪乐园把游戏、不断变化的布局和每月100万美元的排行榜奖金结合起来，积分机制还可以把游客引导到排队较短的项目。Donaldson 认为下一个乐园会建在美国，但扩张受资金需求和其他优先事项制约；他希望“负责任地”推进。",
+        "AI 眼下最直接的价值，是减少制作摩擦，同时保留真人竞技。Donaldson 每天使用 Gemini 一到两小时，并介绍了能搜索素材、拓宽编剧思路的工具。他反对让虚拟角色为了虚拟奖品竞技，理由是“只要不是真人，一切就失去意义”；在他看来，动画和剧本创作受到的冲击会更早、更大。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
       "duration_min": 72,
       "chips": [
         "consumer",
@@ -19429,26 +19658,6 @@
       ],
       "url": "https://bidclub.ai/episodes/inside-mind-mrbeast",
       "source_url": "https://www.youtube.com/watch?v=UlNEXLwNpSA"
-    },
-    {
-      "id": "bc:why-pre-seed-funds-don-t-make-sense-are-bs-missi",
-      "slug": "why-pre-seed-funds-don-t-make-sense-are-bs-missi",
-      "date": "2026-12-19",
-      "show_id": "20vc",
-      "show_name": "20VC",
-      "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando",
-      "title_orig": "Harry Stebbings × Ed Lando",
-      "dek": "Lando questions the economics of a $50 million pre-seed fund, while Harry argues $5–20 million seed rounds leave room for smaller funds. Catalina Crunch returned 400× from a $1 million cap, while rigid price limits cost Lando a chance to back Etched. Lando favors many small initial investments and larger follow-ons, with fintech regulation and wet-lab biology outside the AI consensus.",
-      "lang": "EN",
-      "duration_min": 78,
-      "chips": [
-        "biotech",
-        "vc_pe",
-        "person:Harry Stebbings",
-        "person:Ed Lando"
-      ],
-      "url": "https://bidclub.ai/episodes/why-pre-seed-funds-don-t-make-sense-are-bs-missi",
-      "source_url": "https://www.youtube.com/watch?v=JEXN5KyWSNk"
     }
   ],
   "briefings": {
@@ -19514,28 +19723,28 @@
       "label": "BidClub 播客 · 核心总结与素材推荐",
       "updated": "2026-12-25",
       "summary": [
-        "SemiAnalysis｜2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)：The 50 GW 2027 buildout is consensus, but 2028 demand looks less secure as leading indicators weaken",
-        "Latent Space｜The Death of Human Code Review? — Greptile CEO Daksh Gupta：Greptile handles about 2% of GitHub pull requests daily across 10,000 companies, positioning indepen",
-        "The Cognitive Revolution｜AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas：GPT-Ada’s poker result suggests frontier models can advance research without human direction, but Vo"
+        "高能量｜Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理：组织能否脱离创始人，取决于选人、决策与资源分配能否沿用共同原则，而非创始人亲自带业务时的成绩。邓康明将阿里“1+6+N”调整、出售部分实体店及聚焦AI与云视为降低复杂度的修复，但以“二八开”主观估计大",
+        "SemiAnalysis｜2027年展望——50吉瓦已成共识，接下来会怎样？（年终特别篇：建设热潮）：50吉瓦已成2027年共识，但先行指标走弱令2028年需求存疑。租赁曾环比跃升4×；2026年OpenAI与SB Energy签下8吉瓦协议，远超此前约1.5吉瓦纪录。融资或成分水岭：Reyk认为Co",
+        "Latent Space｜人类代码审查的终结？——Greptile CEO Daksh Gupta：Greptile每天处理约2%的GitHub pull request，覆盖1万家公司，将独立验证定位为软件工厂的合并关口。Gupta称，评测语料支持每项验证任务采用约80%开源推理、20%前沿模型推"
       ],
       "career": [
         {
-          "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
-          "angle": "职场切口：提炼 SemiAnalysis 中的可迁移工作方法与行业趋势。"
+          "title": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
+          "angle": "职场切口：提炼 高能量 中的可迁移工作方法与行业趋势。"
         },
         {
-          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-          "angle": "职场切口：提炼 Latent Space 中的可迁移工作方法与行业趋势。"
+          "title": "2027年展望——50吉瓦已成共识，接下来会怎样？（年终特别篇：建设热潮）",
+          "angle": "职场切口：提炼 SemiAnalysis 中的可迁移工作方法与行业趋势。"
         }
       ],
       "finance": [
         {
-          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-          "angle": "罗尼财经切口：提炼 Latent Space 中的宏观/资本周期与商业壁垒判断。"
+          "title": "2027年展望——50吉瓦已成共识，接下来会怎样？（年终特别篇：建设热潮）",
+          "angle": "罗尼财经切口：提炼 SemiAnalysis 中的宏观/资本周期与商业壁垒判断。"
         },
         {
-          "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "angle": "罗尼财经切口：提炼 The Cognitive Revolution 中的宏观/资本周期与商业壁垒判断。"
+          "title": "人类代码审查的终结？——Greptile CEO Daksh Gupta",
+          "angle": "罗尼财经切口：提炼 Latent Space 中的宏观/资本周期与商业壁垒判断。"
         }
       ]
     }
