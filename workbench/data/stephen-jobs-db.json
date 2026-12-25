@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 22:07",
-  "run_date": "2026-12-25",
+  "updated_at": "2026-12-26 07:22",
+  "run_date": "2026-12-26",
   "stats": {
     "total": 135,
-    "new_today": 135,
+    "new_today": 0,
     "by_track": {
       "买方与资管": 17,
       "咨询与专家网络": 36,
@@ -72,8 +72,8 @@
       "updated_at": "2026-12-24",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8875470002",
@@ -90,8 +90,8 @@
       "updated_at": "2026-12-20",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8932943002",
@@ -108,8 +108,8 @@
       "updated_at": "2026-12-18",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8931689002",
@@ -126,8 +126,8 @@
       "updated_at": "2026-12-18",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8899753002",
@@ -144,8 +144,8 @@
       "updated_at": "2026-12-18",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8780025002",
@@ -162,8 +162,8 @@
       "updated_at": "2026-12-18",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:7297657002",
@@ -180,8 +180,8 @@
       "updated_at": "2026-12-18",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5071819101",
@@ -198,8 +198,8 @@
       "updated_at": "2026-12-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5071818101",
@@ -216,8 +216,8 @@
       "updated_at": "2026-12-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4948266101",
@@ -234,8 +234,8 @@
       "updated_at": "2026-12-16",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4850062101",
@@ -252,8 +252,8 @@
       "updated_at": "2026-12-16",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8152244",
@@ -270,8 +270,8 @@
       "updated_at": "2026-12-14",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027975",
@@ -288,8 +288,8 @@
       "updated_at": "2026-12-07",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027950",
@@ -306,8 +306,8 @@
       "updated_at": "2026-11-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027921",
@@ -324,8 +324,8 @@
       "updated_at": "2026-11-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027908",
@@ -342,8 +342,8 @@
       "updated_at": "2026-11-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027801",
@@ -360,8 +360,8 @@
       "updated_at": "2026-11-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027798",
@@ -378,8 +378,8 @@
       "updated_at": "2026-11-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:6977125",
@@ -396,8 +396,8 @@
       "updated_at": "2026-11-17",
       "score": 99,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8899750002",
@@ -414,8 +414,8 @@
       "updated_at": "2026-12-18",
       "score": 97,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8878966002",
@@ -432,8 +432,8 @@
       "updated_at": "2026-12-18",
       "score": 97,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8644364002",
@@ -450,8 +450,8 @@
       "updated_at": "2026-12-10",
       "score": 97,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8633966002",
@@ -468,8 +468,8 @@
       "updated_at": "2026-12-10",
       "score": 97,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8623927002",
@@ -486,8 +486,8 @@
       "updated_at": "2026-12-10",
       "score": 97,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8901997002",
@@ -504,8 +504,8 @@
       "updated_at": "2026-12-10",
       "score": 94,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8901902002",
@@ -522,26 +522,8 @@
       "updated_at": "2026-12-10",
       "score": 94,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4845173101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Connect with us at ICLR 2026!",
-      "location": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; Mumbai, India; New York, United States; Sydney,  Australia",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4845173101",
-      "region": "香港",
-      "stage": "2026暑期/秋招",
-      "updated_at": "2026-12-15",
-      "score": 93,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alixpartners:8215091003",
@@ -558,8 +540,8 @@
       "updated_at": "2026-11-26",
       "score": 92,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4905492101",
@@ -576,8 +558,8 @@
       "updated_at": "2026-11-11",
       "score": 92,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:flowtraders:8102618",
@@ -594,8 +576,8 @@
       "updated_at": "2026-09-30",
       "score": 92,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:towerresearchcapital:8168750",
@@ -612,8 +594,8 @@
       "updated_at": "2026-09-14",
       "score": 92,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:towerresearchcapital:8168634",
@@ -630,8 +612,8 @@
       "updated_at": "2026-09-14",
       "score": 92,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:flowtraders:8213037",
@@ -648,8 +630,26 @@
       "updated_at": "2026-09-21",
       "score": 91,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:4845173101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "Connect with us at ICLR 2026!",
+      "location": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; Mumbai, India; New York, United States; Sydney,  Australia",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4845173101",
+      "region": "香港",
+      "stage": "2026暑期/秋招",
+      "updated_at": "2026-12-15",
+      "score": 90,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alixpartners:6574165003",
@@ -666,8 +666,8 @@
       "updated_at": "2026-10-22",
       "score": 90,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:worldquant:4084570006",
@@ -684,8 +684,8 @@
       "updated_at": "2026-08-06",
       "score": 90,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8033188002",
@@ -702,8 +702,8 @@
       "updated_at": "2026-12-24",
       "score": 89,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:8027860",
@@ -720,8 +720,8 @@
       "updated_at": "2026-10-06",
       "score": 89,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:8027938",
@@ -738,8 +738,8 @@
       "updated_at": "2026-08-28",
       "score": 89,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:towerresearchcapital:8245433",
@@ -756,8 +756,8 @@
       "updated_at": "2026-10-30",
       "score": 88,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alixpartners:6254480003",
@@ -774,26 +774,8 @@
       "updated_at": "2026-10-22",
       "score": 88,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:guidepoint:8984932002",
-      "ats": "greenhouse",
-      "company": "Guidepoint",
-      "company_cn": "Guidepoint 格理",
-      "track": "咨询与专家网络",
-      "title": "Client Service Associate, Institutional (项目助理，金融机构类客户)",
-      "location": "Shanghai Shi, China",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8984932002",
-      "region": "内地",
-      "stage": "初级社招",
-      "updated_at": "2026-12-22",
-      "score": 87,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5018701101",
@@ -810,8 +792,8 @@
       "updated_at": "2026-10-28",
       "score": 87,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:worldquant:4069460006",
@@ -828,8 +810,8 @@
       "updated_at": "2026-05-04",
       "score": 87,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8946758002",
@@ -846,8 +828,8 @@
       "updated_at": "2026-12-18",
       "score": 86,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8905015002",
@@ -864,8 +846,8 @@
       "updated_at": "2026-12-18",
       "score": 86,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8023550002",
@@ -882,8 +864,8 @@
       "updated_at": "2026-12-18",
       "score": 86,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:7666631002",
@@ -900,8 +882,8 @@
       "updated_at": "2026-12-18",
       "score": 86,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:7318012002",
@@ -918,8 +900,8 @@
       "updated_at": "2026-12-18",
       "score": 86,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:7045936002",
@@ -936,8 +918,8 @@
       "updated_at": "2026-12-18",
       "score": 86,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8984920002",
@@ -954,8 +936,8 @@
       "updated_at": "2026-12-23",
       "score": 85,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:8236517",
@@ -972,98 +954,8 @@
       "updated_at": "2026-12-20",
       "score": 85,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4948205101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Commodities Analyst – China",
-      "location": "Hong Kong, Hong Kong; Sydney,  Australia",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4948205101",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-15",
-      "score": 85,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4787640101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Quantitative Trader – Equities (Live Trading)",
-      "location": "Hong Kong, Hong Kong",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4787640101",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-15",
-      "score": 85,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4785808101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Quantitative Researcher - HFT Commodity Futures",
-      "location": "Hong Kong, Hong Kong; Sydney,  Australia",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4785808101",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-15",
-      "score": 85,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4785803101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Quantitative Researcher - Equities",
-      "location": "Hong Kong, Hong Kong; Sydney,  Australia",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4785803101",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-15",
-      "score": 85,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4754254101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Quantitative Researcher - Equities/ Futures",
-      "location": "Hong Kong, Hong Kong",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4754254101",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-15",
-      "score": 85,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4966158101",
@@ -1080,8 +972,26 @@
       "updated_at": "2026-09-01",
       "score": 85,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:guidepoint:8984932002",
+      "ats": "greenhouse",
+      "company": "Guidepoint",
+      "company_cn": "Guidepoint 格理",
+      "track": "咨询与专家网络",
+      "title": "Client Service Associate, Institutional (项目助理，金融机构类客户)",
+      "location": "Shanghai Shi, China",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8984932002",
+      "region": "内地",
+      "stage": "初级社招",
+      "updated_at": "2026-12-22",
+      "score": 84,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5006569101",
@@ -1098,26 +1008,8 @@
       "updated_at": "2026-12-21",
       "score": 84,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:okx:8215100003",
-      "ats": "greenhouse",
-      "company": "OKX",
-      "company_cn": "OKX",
-      "track": "AI与FinTech",
-      "title": "Global Tax Business Partner",
-      "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
-      "department": "",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8215100003",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-22",
-      "score": 83,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:point72:8962015002",
@@ -1134,8 +1026,8 @@
       "updated_at": "2026-12-21",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8239937003",
@@ -1152,8 +1044,8 @@
       "updated_at": "2026-12-21",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8239904003",
@@ -1170,8 +1062,8 @@
       "updated_at": "2026-12-21",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8042491003",
@@ -1188,8 +1080,8 @@
       "updated_at": "2026-12-17",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7650513003",
@@ -1206,8 +1098,8 @@
       "updated_at": "2026-12-17",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7650512003",
@@ -1224,8 +1116,8 @@
       "updated_at": "2026-12-17",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4862271101",
@@ -1242,8 +1134,8 @@
       "updated_at": "2026-12-07",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5040971101",
@@ -1260,8 +1152,8 @@
       "updated_at": "2026-11-19",
       "score": 83,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:7340244",
@@ -1278,44 +1170,98 @@
       "updated_at": "2026-12-17",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
-      "id": "gh:imc:5036172101",
+      "id": "gh:imc:4948205101",
       "ats": "greenhouse",
       "company": "IMC Trading",
       "company_cn": "IMC Trading",
       "track": "量化与交易",
-      "title": "2027 IMC PhD Fellowship",
-      "location": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; London, United Kingdom; New York, United States; Sydney,  Australia",
-      "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101",
-      "region": "香港",
-      "stage": "初级社招",
-      "updated_at": "2026-12-15",
-      "score": 82,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
-    },
-    {
-      "id": "gh:imc:4785804101",
-      "ats": "greenhouse",
-      "company": "IMC Trading",
-      "company_cn": "IMC Trading",
-      "track": "量化与交易",
-      "title": "Deep Learning Researcher",
+      "title": "Commodities Analyst – China",
       "location": "Hong Kong, Hong Kong; Sydney,  Australia",
       "department": "",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4785804101",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4948205101",
       "region": "香港",
       "stage": "初级社招",
       "updated_at": "2026-12-15",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:4787640101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "Quantitative Trader – Equities (Live Trading)",
+      "location": "Hong Kong, Hong Kong",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4787640101",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-15",
+      "score": 82,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:4785808101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "Quantitative Researcher - HFT Commodity Futures",
+      "location": "Hong Kong, Hong Kong; Sydney,  Australia",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4785808101",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-15",
+      "score": 82,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:4785803101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "Quantitative Researcher - Equities",
+      "location": "Hong Kong, Hong Kong; Sydney,  Australia",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4785803101",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-15",
+      "score": 82,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:4754254101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "Quantitative Researcher - Equities/ Futures",
+      "location": "Hong Kong, Hong Kong",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4754254101",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-15",
+      "score": 82,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8759009002",
@@ -1332,8 +1278,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8754684002",
@@ -1350,8 +1296,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8630713002",
@@ -1368,8 +1314,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8630687002",
@@ -1386,8 +1332,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8623868002",
@@ -1404,8 +1350,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8620505002",
@@ -1422,8 +1368,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8549353002",
@@ -1440,8 +1386,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:7514485002",
@@ -1458,8 +1404,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:6313662002",
@@ -1476,8 +1422,8 @@
       "updated_at": "2026-12-08",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:7929540",
@@ -1494,8 +1440,8 @@
       "updated_at": "2026-11-20",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:7822791",
@@ -1512,8 +1458,8 @@
       "updated_at": "2026-11-20",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:6603013",
@@ -1530,8 +1476,8 @@
       "updated_at": "2026-11-20",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:6172858",
@@ -1548,8 +1494,8 @@
       "updated_at": "2026-11-20",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:6098760",
@@ -1566,8 +1512,8 @@
       "updated_at": "2026-11-20",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:towerresearchcapital:8242550",
@@ -1584,8 +1530,8 @@
       "updated_at": "2026-11-13",
       "score": 82,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5035592101",
@@ -1602,8 +1548,8 @@
       "updated_at": "2026-12-09",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8905578002",
@@ -1620,8 +1566,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8752499002",
@@ -1638,8 +1584,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8636396002",
@@ -1656,8 +1602,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8597419002",
@@ -1674,8 +1620,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8006691002",
@@ -1692,8 +1638,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8003313002",
@@ -1710,8 +1656,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:7863406002",
@@ -1728,8 +1674,8 @@
       "updated_at": "2026-12-01",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5024614101",
@@ -1746,8 +1692,8 @@
       "updated_at": "2026-11-16",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4906141101",
@@ -1764,8 +1710,8 @@
       "updated_at": "2026-11-11",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4906132101",
@@ -1782,8 +1728,26 @@
       "updated_at": "2026-11-11",
       "score": 81,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:okx:8215100003",
+      "ats": "greenhouse",
+      "company": "OKX",
+      "company_cn": "OKX",
+      "track": "AI与FinTech",
+      "title": "Global Tax Business Partner",
+      "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
+      "department": "",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8215100003",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-22",
+      "score": 80,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8233831003",
@@ -1800,8 +1764,8 @@
       "updated_at": "2026-12-14",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8025867003",
@@ -1818,8 +1782,8 @@
       "updated_at": "2026-12-14",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8524426002",
@@ -1836,8 +1800,8 @@
       "updated_at": "2026-12-10",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8091957002",
@@ -1854,8 +1818,8 @@
       "updated_at": "2026-12-10",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:6297860002",
@@ -1872,8 +1836,8 @@
       "updated_at": "2026-12-10",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8226394003",
@@ -1890,8 +1854,8 @@
       "updated_at": "2026-12-06",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8218195003",
@@ -1908,8 +1872,8 @@
       "updated_at": "2026-11-27",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:akunacapital:8175994",
@@ -1926,8 +1890,44 @@
       "updated_at": "2026-11-19",
       "score": 80,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:5036172101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "2027 IMC PhD Fellowship",
+      "location": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; London, United Kingdom; New York, United States; Sydney,  Australia",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-15",
+      "score": 79,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "gh:imc:4785804101",
+      "ats": "greenhouse",
+      "company": "IMC Trading",
+      "company_cn": "IMC Trading",
+      "track": "量化与交易",
+      "title": "Deep Learning Researcher",
+      "location": "Hong Kong, Hong Kong; Sydney,  Australia",
+      "department": "",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4785804101",
+      "region": "香港",
+      "stage": "初级社招",
+      "updated_at": "2026-12-15",
+      "score": 79,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8641377002",
@@ -1944,8 +1944,8 @@
       "updated_at": "2026-12-08",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8596771002",
@@ -1962,8 +1962,8 @@
       "updated_at": "2026-12-08",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8576934002",
@@ -1980,8 +1980,8 @@
       "updated_at": "2026-12-08",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:8025274002",
@@ -1998,8 +1998,8 @@
       "updated_at": "2026-12-08",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:7246309002",
@@ -2016,8 +2016,8 @@
       "updated_at": "2026-12-08",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:janestreet:6802323002",
@@ -2034,8 +2034,8 @@
       "updated_at": "2026-12-08",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:drweng:8370731",
@@ -2052,8 +2052,8 @@
       "updated_at": "2026-11-23",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:8329789",
@@ -2070,8 +2070,8 @@
       "updated_at": "2026-11-20",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:jumptrading:8045867",
@@ -2088,8 +2088,8 @@
       "updated_at": "2026-11-20",
       "score": 79,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:guidepoint:8473677002",
@@ -2106,8 +2106,8 @@
       "updated_at": "2026-12-01",
       "score": 78,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:flowtraders:7064123",
@@ -2124,8 +2124,8 @@
       "updated_at": "2026-10-07",
       "score": 78,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:flowtraders:8222298",
@@ -2142,8 +2142,8 @@
       "updated_at": "2026-09-21",
       "score": 78,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:flowtraders:4003450",
@@ -2160,8 +2160,8 @@
       "updated_at": "2026-09-18",
       "score": 78,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:towerresearchcapital:6679938",
@@ -2178,8 +2178,8 @@
       "updated_at": "2025-10-13",
       "score": 78,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:towerresearchcapital:4958633",
@@ -2196,8 +2196,8 @@
       "updated_at": "2025-10-13",
       "score": 78,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8857517002",
@@ -2214,8 +2214,8 @@
       "updated_at": "2026-12-10",
       "score": 77,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8151869002",
@@ -2232,8 +2232,8 @@
       "updated_at": "2026-12-10",
       "score": 77,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4906573101",
@@ -2250,8 +2250,8 @@
       "updated_at": "2026-10-14",
       "score": 77,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7800112003",
@@ -2268,8 +2268,8 @@
       "updated_at": "2026-10-28",
       "score": 76,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8184208",
@@ -2286,8 +2286,8 @@
       "updated_at": "2026-09-16",
       "score": 76,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7739163003",
@@ -2304,8 +2304,8 @@
       "updated_at": "2026-08-07",
       "score": 76,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7718886003",
@@ -2322,8 +2322,8 @@
       "updated_at": "2026-08-07",
       "score": 76,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:worldquant:4069466006",
@@ -2340,8 +2340,8 @@
       "updated_at": "2026-08-06",
       "score": 76,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:flowtraders:7431246",
@@ -2358,8 +2358,8 @@
       "updated_at": "2026-11-08",
       "score": 75,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8005031003",
@@ -2376,8 +2376,8 @@
       "updated_at": "2026-10-25",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:8014201003",
@@ -2394,8 +2394,8 @@
       "updated_at": "2026-10-06",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:worldquant:4248904006",
@@ -2412,8 +2412,8 @@
       "updated_at": "2026-09-20",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7984213003",
@@ -2430,8 +2430,8 @@
       "updated_at": "2026-09-04",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7762034003",
@@ -2448,8 +2448,8 @@
       "updated_at": "2026-08-07",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7746610003",
@@ -2466,8 +2466,8 @@
       "updated_at": "2026-08-07",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     },
     {
       "id": "gh:okx:7684590003",
@@ -2484,8 +2484,8 @@
       "updated_at": "2026-08-07",
       "score": 73,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_new": true
+      "last_seen": "2026-12-26",
+      "is_new": false
     }
   ]
 }
