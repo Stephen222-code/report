@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:35",
+  "updated_at": "2026-12-25 22:07",
   "run_date": "2026-12-25",
   "stats": {
     "total": 135,
@@ -22,6 +22,7 @@
       "内地": 35
     },
     "boards_ok": [
+      "ashby:perplexity",
       "gh:a16z",
       "gh:airbnb",
       "gh:akunacapital",
@@ -52,8 +53,7 @@
       "gh:worldquant"
     ],
     "boards_failed": [
-      "ashby:openai",
-      "ashby:perplexity"
+      "ashby:openai"
     ]
   },
   "items": [
