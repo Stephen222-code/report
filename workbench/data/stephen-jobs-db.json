@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:30",
+  "updated_at": "2026-12-26 18:34",
   "run_date": "2026-12-26",
   "stats": {
     "total": 103,
@@ -22,7 +22,8 @@
       "内地": 50,
       "香港": 53
     },
-    "boards_ok": [
+    "boards_ok": [],
+    "boards_failed": [
       "cn:meituan",
       "cn:tencent",
       "gh:a16z",
@@ -68,8 +69,7 @@
       "wd:paypal",
       "wd:statestreet",
       "wd:sunlife"
-    ],
-    "boards_failed": []
+    ]
   },
   "items": [
     {
