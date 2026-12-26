@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 22:46",
-  "run_date": "2026-12-26",
+  "updated_at": "2026-12-27 07:30",
+  "run_date": "2026-12-27",
   "stats": {
     "total": 111,
-    "new_today": 80,
+    "new_today": 5,
     "with_jd": 67,
     "by_track": {
       "AI与FinTech": 47,
@@ -13,8 +13,8 @@
       "投行与银行": 6
     },
     "by_stage": {
-      "实习/PTA": 55,
-      "校招/应届": 9,
+      "实习/PTA": 50,
+      "校招/应届": 14,
       "2027暑期": 45,
       "2026暑期/秋招": 2
     },
@@ -55,6 +55,8 @@
       "gh:thirdbridge",
       "gh:towerresearchcapital",
       "gh:worldquant",
+      "wd:aia",
+      "wd:barclays",
       "wd:blackrock",
       "wd:blackstone",
       "wd:citi",
@@ -67,10 +69,7 @@
       "wd:statestreet",
       "wd:sunlife"
     ],
-    "boards_failed": [
-      "wd:aia",
-      "wd:barclays"
-    ]
+    "boards_failed": []
   },
   "items": [
     {
@@ -85,13 +84,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5006914665",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 推动销售团队的流程和动作产品化和线上化，通过系统帮助销售团队提效。",
       "jd_text": "岗位职责：\n1. 推动销售团队的流程和动作产品化和线上化，通过系统帮助销售团队提效。\n2. 处理前线BD的反馈和问题咨询\n3. 市场调研，以及其他日常取数和数据分析工作\n任职要求：\n1. 思维缜密，逻辑严谨；学习能力强，能在较短时间内了解系统和业务；\n2. 有客户同理心，有产品敏感度，对于不理解的场景能追问，对于不合理的场景能提出；\n3. 有一定的产品思考或者经验，能在中高阶同学指导下完成复杂度适中的工作；\n4. 具备SQL技能，有数据分析的潜质；\n5. 英语能力较佳（能够熟练阅读、检索一手英文信息，能展开英文对话）。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4981464079",
@@ -105,13 +104,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4981464079",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 协助整理和准备深圳科创课题验收所需材料。",
       "jd_text": "岗位职责：\n1. 协助整理和准备深圳科创课题验收所需材料。\n2. 支持验收会议协调工作，包括日程安排、会议记录及后续跟进事项。\n3. 协助审核课题交付成果，确保符合资助要求和技术目标。\n4. 配合项目组跟踪验收进度，协助解决验收过程中的基础性问题。\n任职要求：\n1. 本科及以上学历在读。\n2. 具备较强的细节把控能力，能高效处理多任务并行工作。\n3. 沟通表达清晰，具备主动解决问题的意识和责任心。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4885726947",
@@ -125,33 +124,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4885726947",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1、参与大模型评测体系的设计与优化，协助制定评测指标和测试方案。",
       "jd_text": "岗位职责：\n1、参与大模型评测体系的设计与优化，协助制定评测指标和测试方案。\n2、执行大模型在多个任务场景下的评测，并收集并分析评测数据，输出结构化报告并归因，为模型优化提供数据支持。\n3、协助搭建和维护评测工具链，提升评测效率与自动化水平。\n任职要求：\n1、大学本科及以上学历，应用统计、数据科学、计算机、人工智能等相关专业优先。\n2、对Agent/LLM应用原理有基本认知，乐于探索用AI方式解决工作问题；有LLM标注、评测实操经验者优先。\n3、具备良好的逻辑分析能力和数据敏感度，熟练使用Python进行数据处理。\n4、工作认真负责，具备良好的沟通能力和团队协作精神。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "cn:meituan:4848005869",
-      "ats": "meituan",
-      "company": "Meituan",
-      "company_cn": "美团",
-      "track": "AI与FinTech",
-      "title": "商业实习生",
-      "location": "深圳市, 北京市",
-      "department": "",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4848005869",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
-      "score": 95,
-      "summary": "1.参与美团无人机或机器人研究院的全球化与商业化进程，涉及商务拓展、营销传播、商业运营等职能；",
-      "jd_text": "岗位职责：\n1.参与美团无人机或机器人研究院的全球化与商业化进程，涉及商务拓展、营销传播、商业运营等职能；\n2.涉及业务流程、大客户管理、运营及营销等多样化能力培育；\n3. 协助商业组织达成商业目标\n任职要求：\n1. 大学本科及以上学历，理工科、商科、外语类优先。\n2. 熟练使用AI工具。；\n3. 英语卓越，CET-6或雅思7分以上；\n4. 对科技行业有浓厚兴趣。\n5. 每周至少实习5天，实习期3-6个月，择优录为正式员工。",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4743756908",
@@ -165,33 +144,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4743756908",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 参与线索/标签产品功能从需求收集、方案设计到上线落地的全流程，协同研发、运营等团队推进项目。",
       "jd_text": "岗位职责：\n1. 参与线索/标签产品功能从需求收集、方案设计到上线落地的全流程，协同研发、运营等团队推进项目。\n2. 协助完善标签系统能力，支持业务多样化应用场景，并推动业务自主打标功能的系统升级与体验优化。\n3. 深入一线业务场景，分析标签使用、线索作业流程中的差异与痛点，提出标准化解决方案。\n4. 负责系统日常运营支持，处理长尾问题，并结合AI技术探索供应链标准服务门户的建设与落地。\n任职要求：\n1. 具备较强的逻辑分析能力与问题解决能力，能独立跟进产品需求并推动落地。\n2. 对B端产品或供应链系统有基本了解，有相关产品实习或项目经验者优先。\n3. 实习周期不少于3个月，每周出勤平均不少于3-4天更佳，能快速融入团队协作。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "cn:meituan:4723670007",
-      "ats": "meituan",
-      "company": "Meituan",
-      "company_cn": "美团",
-      "track": "AI与FinTech",
-      "title": "具身智能大模型算法实习生",
-      "location": "北京市, 上海市, 深圳市",
-      "department": "",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4723670007",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
-      "score": 95,
-      "summary": "我们正在寻找对具身智能与通用机器人技术充满热情的算法实习生。你将参与具身智能前沿算法研究及真机验证，与团队共同探索从模型架构、规模化训练到机器人实际部署的完整技术链路。",
-      "jd_text": "岗位职责：\n我们正在寻找对具身智能与通用机器人技术充满热情的算法实习生。你将参与具身智能前沿算法研究及真机验证，与团队共同探索从模型架构、规模化训练到机器人实际部署的完整技术链路。\n1. 探索 VLA、World Model 等具身基础模型架构，研究视觉、语言、动作的统一表征与建模方法；\n2. 参与具身大模型的预训练与后训练，包括多源异构数据处理、指令动作对齐、真机模仿学习；\n3. 研究真机强化学习与自主进化方法，提升机器人在真实环境中的泛化和纠错能力；\n4. 开展移动操作、灵巧操作、全身运动控制等方向的算法研究与真机部署；\n5. 探索融合语音、视觉、动作的人机交互技术，提升机器人的意图理解与自然交互能力；\n6. 搭建具身 Agent 系统，研究任务规划、记忆、工具调用、环境反馈及长程任务执行；\n7. 参与具身智能评测体系建设，设计覆盖感知、推理、规划、控制及泛化能力的评测任务与指标。\n任职要求：\n1. 计算机、人工智能、自动化、机器人等相关专业在读硕士生或博士生；\n2. 熟悉深度学习基础，具备良好的 Python 和 PyTorch 编程能力；\n3. 在多模态大模型、生成模型、强化学习、机器人学习、运动控制等至少一个方向有相关研究或项目经验；\n4. 具备较强的学习能力、工程实践能力和问题分析能力，能够主动推进研究工作；",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4603932411",
@@ -205,13 +164,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4603932411",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1.行业摸底与横评（前期核心）：配合研发团队对国内外具身智能产品（不同企业、不同产品线）进行系统性摸底调研和横向对比评测，输出产品能力矩阵、性能基线与差距分析报告，为产品定义和研发方向提供数据支撑；",
       "jd_text": "岗位职责：\n1.行业摸底与横评（前期核心）：配合研发团队对国内外具身智能产品（不同企业、不同产品线）进行系统性摸底调研和横向对比评测，输出产品能力矩阵、性能基线与差距分析报告，为产品定义和研发方向提供数据支撑；\n2.测试评价体系建设：建立具身智能产品的分层测试评价指标体系（覆盖头部感知、灵巧操作、臂部运动、腿部步态、整机协同等维度），定义量化测评方法与评分标准，形成可复用的评测规范；\n3.整机及子系统测试策略制定：面向头部（视觉/语音模组）、灵巧手（多自由度抓取/触觉）、机械臂（力控/位控）、腿部（步态/平衡）、整机（全身协调运动）各子系统，制定分层测试策略与测试用例；\n4.硬件 EE 测试执行与分析：负责 PCB/PCBA 板级测试、电机驱动（BLDC/谐波减速器）、传感器信号（力传感器/IMU/编码器/深度相机）、通信总线（CAN/EtherCAT/RS485）等测试执行与问题定位；\n5.产品软件功能验证：针对机器人操作系统、运动控制栈、任务调度、人机交互、远程运维与遥操作、OTA 升级等核心软件功能进行端到端系统级验证。\n任职要求：\n1.本科及以上学历，电子工程、自动化、机电一体化、测控技术、计算机科学、机器人工程等相关专业；\n2.必须具备机器人或具身智能产品的测试实战经验（人形机器人、灵巧手、机械臂、四足/双足机器人等）；",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4526687319",
@@ -225,13 +184,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4526687319",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "我们的职责是为公司招到合适的人才，为业内的优秀候选人在公司内匹配合适的位置。在这个岗位上，你可以：",
       "jd_text": "岗位职责：\n我们的职责是为公司招到合适的人才，为业内的优秀候选人在公司内匹配合适的位置。在这个岗位上，你可以：\n1.深入了解业务现状和需求，借助各类AI辅助工具快速学习理解业务背景、提炼人才画像关键词，辅助输出更精准的招聘寻访策略；\n2.通过主动寻访等方式与各领域优秀候选人建立联系；在寻访过程中，尝试使用AI工具辅助精准推动与人选的深入交互，提升人才甄选效率；\n3.参与人才与组织调研等多类型延展HR项目，不断扩展相关HR及业务领域的专业视野；\n4.学习运用多种智能工具，支持对各种招聘关键环节的过程监测、问题识别及运营迭代，用工具和数据高效支撑招聘体系的高质量运转。\n任职要求：\n1.本科及以上学历，不限专业，热烈欢迎对于HR或者招聘智能化建设有热情的同学。\n2.具备良好的学习、反思、沟通协作和逻辑思维能力，有强烈的责任心、韧劲和耐心；能主动学习并使用AI工具高效推动日常工作",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4501197131",
@@ -245,13 +204,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4501197131",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 探索端到端隐式世界模型的架构设计与训练范式，推动自动驾驶感知-决策一体化研究",
       "jd_text": "岗位职责：\n【工作内容】\n1. 探索端到端隐式世界模型的架构设计与训练范式，推动自动驾驶感知-决策一体化研究\n2. 开展模型结构创新与对比实验，挖掘隐式表征在闭环系统中的潜力\n3. 参与大规模数据管道建设与实验平台搭建，提升研究效率\n【岗位吸引点】\n1. 前沿方向 + 真实数据：隐式世界模型研究结合美团大规模真实物流驾驶数据，让前沿探索有充足的数据支撑\n2. 端到端全栈自研优势：智能驾驶与硬件全线自研，实习生可深入了解从传感器数据到端到端模型输出的完整链路，视角系统而稀缺\n3. 成果快速落地：研究成果有机会直接集成进量产系统并在真实运营车队中验证效果\n任职要求：\n1. 硕士期间发表至少1篇、博士期间发表至少3篇 CCF-A 类端到端或世界模型方向论文\n2. 具有头部自动驾驶公司强化学习或世界模型相关方向实习经历\n3. 工程能力突出，具备从零搭建并训练端到端大模型的实际经验",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4501193441",
@@ -265,13 +224,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4501193441",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 探索前馈式3D重建模型在大规模真实驾驶数据上的训练策略与泛化能力提升方法",
       "jd_text": "岗位职责：\n【工作内容】\n1. 探索前馈式3D重建模型在大规模真实驾驶数据上的训练策略与泛化能力提升方法\n2. 参与数据预处理管道建设，优化大规模训练的工程效率与资源利用率\n3. 对重建质量进行系统性评估，输出模型迭代方案并推动应用落地\n【岗位吸引点】\n1. 大规模真实驾驶数据：美团 RoboVan 在多城市持续采集物流场景数据，为前馈式重建模型的训练与泛化提供充足且多样的真实数据\n2. 应用驱动的研究闭环：重建能力直接服务于高精地图生成与仿真场景构建，研究成果有明确的业务价值出口\n3. 基础设施完善：团队具备成熟的大规模分布式训练平台与数据工程体系，实习生可专注于算法本身而非工程搭建\n任职要求：\n1. 具有前馈式3D重建模型的实际训练经验（实习或科研均可），熟悉主流重建框架\n2. 理解三维场景重建的核心技术原理，有处理大规模真实数据集的经验\n3. 有相关领域 CCF-A 类论文发表者优先考虑",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4499867840",
@@ -285,13 +244,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4499867840",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 深度参与强化学习算法的前沿探索，推动其在自动驾驶决策与规划场景中的落地应用",
       "jd_text": "岗位职责：\n【工作内容】\n1. 深度参与强化学习算法的前沿探索，推动其在自动驾驶决策与规划场景中的落地应用\n2. 设计并实现强化学习相关实验方案，完成算法验证、性能评估与迭代优化\n3. 与团队紧密协作，将研究成果转化为可工程化落地的系统方案\n【岗位吸引点】\n1. 实量产场景验证：算法直接应用于美团 RoboVan 车队的决策规划模块，在复杂城市物流场景中完成真实闭环验证，研究成果不止于论文\n2. 顶级技术环境：与强化学习方向资深研究员深度协作，接触国内少有的、将 RL 应用于规模化商业落地的完整技术栈\n3. 全链路视角：在感知-决策-执行全链路自研的环境中工作，能从系统层面理解 RL 在自动驾驶中的真实挑战与价值\n任职要求：\n1. 硕士期间发表至少1篇、博士期间发表至少3篇 CCF-A 类强化学习方向论文\n2. 具有头部自动驾驶公司强化学习相关方向实习经历，熟悉主流 RL 框架与训练流程\n3. 工程能力突出，能够独立完成大规模模型训练、调试与部署",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4414331833",
@@ -305,33 +264,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4414331833",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1. 协助招聘经理完成岗位发布、简历筛选及候选人初步沟通。",
       "jd_text": "岗位职责：\n1. 协助招聘经理完成岗位发布、简历筛选及候选人初步沟通。\n2. 参与面试安排、协调及面试记录整理工作。\n3. 支持招聘流程中的数据整理与分析，优化招聘效率。\n4. 协助开展人才市场摸排、人才池分类和维护等工作。\n任职要求：\n1. 大学本科、研究生在读，人力资源管理、心理学、管理学等相关专业优先。\n2. 具备良好的沟通能力、责任心和团队协作精神。\n3. 熟练使用办公软件，具备一定的数据处理能力。\n4. 实习周期不少于3个月，每周出勤5天。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "cn:meituan:4164588581",
-      "ats": "meituan",
-      "company": "Meituan",
-      "company_cn": "美团",
-      "track": "AI与FinTech",
-      "title": "产品实习生",
-      "location": "北京市",
-      "department": "",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4164588581",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
-      "score": 95,
-      "summary": "1.平台系统建设：与外部业务团队紧密协作，深入理解美团住宿定价的多元业务场景与复杂策略，积极参与定价系统的需求讨论与方案设计。能够推动平台功能的优化迭代，提升系统稳定性与业务价值。",
-      "jd_text": "岗位职责：\n1.平台系统建设：与外部业务团队紧密协作，深入理解美团住宿定价的多元业务场景与复杂策略，积极参与定价系统的需求讨论与方案设计。能够推动平台功能的优化迭代，提升系统稳定性与业务价值。\n2.AI创新应用探索：结合大模型等前沿AI技术，探索其在美团住宿业务中的创新应用场景，参与AI方案设计、实验验证及落地实施，助力业务智能化升级。\n任职要求：\n1. 足够的好奇心，足够的主动性，足够的热情；\n2. 关注用户体验，对体验有自己的要求；",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:3840031805",
@@ -345,13 +284,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3840031805",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "我们正在寻找一位对内容有敏锐直觉、真正关注 AI、愿意尝试新玩法的内容营销实习生。你将参与 AI 产品的内容策划、创作与传播，并探索更自然、更灵活的 KOC 合作方式。",
       "jd_text": "岗位职责：\n我们正在寻找一位对内容有敏锐直觉、真正关注 AI、愿意尝试新玩法的内容营销实习生。你将参与 AI 产品的内容策划、创作与传播，并探索更自然、更灵活的 KOC 合作方式。\n你会负责\n1.策划并产出适合小红书、抖音、公众号等平台的产品内容；\n2.挖掘 AI 产品的真实使用场景，把功能卖点转化成用户愿意看、愿意分享的内容；\n3.关注平台热点、内容趋势和用户讨论，快速提出选题并落地；\n4.寻找和筛选合适的 KOC，设计更灵活、真实的合作玩法；\n5.跟踪内容及 KOC 投放数据，复盘效果并持续优化；\n6.参与产品研究、用户洞察和内容营销创意讨论。\n任职要求：\n我们希望你\n1.内容 sense 很好：熟悉主流内容平台，能判断什么内容“有网感但不油腻”，对选题、标题、表达和视觉有自己的审美；\n2.对 AI 好奇且懂：长期关注 AI 产品和行业动态，实际使用过多款 AI 工具，能理解产品，也能用普通用户听得懂的方式讲清楚；\n3.对 KOC 有自己的灵活想法：不局限于批量铺量和固定报价，能从人群、场景、内容共创、素人种草等角度设计合作方式；\n4.有较强的文案、信息搜集和快速学习能力，能够独立推进任务；\n5.对结果和数据敏感，愿意不断测试、复盘和调整",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:3379269866",
@@ -365,13 +304,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3379269866",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "2. 参与新技术的探索、应用和落地，参与智能化测试的探索。",
       "jd_text": "岗位职责：\n1. 参与研发基础设施建设工作。\n2. 参与新技术的探索、应用和落地，参与智能化测试的探索。\n3. 参与对业务开发和测试团队的技术支持。\n任职要求：\n1. 对工程质量和工程效率领域具有长期的热情，具备充分的韧性与主动性。\n2. 本科及以上学历，计算机或其他相关专业，计算机技术基础扎实，至少掌握Java、Python、VUE等编程语言中的一种。\n3. 落地并持续改进多种测试框架和工具，并有针对性地做出迭代改进以及创新，能结合AI技术对已有工具系统进行智能化改造。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:3258846670",
@@ -385,33 +324,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3258846670",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1.负责境外酒店直连相关的产品需求分析与方案设计，推进产品功能落地。",
       "jd_text": "岗位职责：\n1.负责境外酒店直连相关的产品需求分析与方案设计，推进产品功能落地。\n2.协助团队进行市场调研和分析，为产品优化提供参考意见。\n3.跟进产品运营数据，及时发现问题并提出功能工具优化方案，提升业务运营效率。\n4.负责产品的测试和问题排查，及时修复和优化产品的性能和用户体验。\n任职要求：\n1.大学本科及以上学历，计算机相关专业优先考虑。\n2.对互联网行业和产品开发流程有一定的了解和热情。\n3.具备良好的逻辑思维能力和问题解决能力，能够快速理解和分析复杂的业务需求。\n4.具备良好的数据分析能力。\n5.实习不少于三个月，保证出勤4-5天/周。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "cn:meituan:3197882635",
-      "ats": "meituan",
-      "company": "Meituan",
-      "company_cn": "美团",
-      "track": "AI与FinTech",
-      "title": "产品实习生",
-      "location": "北京市",
-      "department": "",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3197882635",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
-      "score": 95,
-      "summary": "1.负责供应商履约、治理模块，识别业务需求及痛点，推动流程线上化",
-      "jd_text": "岗位职责：\n1.负责供应商履约、治理模块，识别业务需求及痛点，推动流程线上化\n2.对供应商的核心指标归因分析及下探改善，实现指标达成及业务业绩的优化\n3.关注行业动态及市场同类产品，形成产品改良方案并推动落地\n4.通过与业务及横向团队深入协作，提炼共性需求，建设通用能力为业务发展赋能，帮助业务持续达成目标\n任职要求：\n1.能够到岗实习，每周至少实习4天，能长期实习优先\n2.有后台、电商相关产品经验优先\n3.具备跨部门多线程协调沟通能力，能够推动项目上线",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:3072326071",
@@ -425,33 +344,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3072326071",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1.参与前端技术组日常实习工作，包括Web前端开发、页面优化等相关工作。",
       "jd_text": "岗位职责：\n1.参与前端技术组日常实习工作，包括Web前端开发、页面优化等相关工作。\n2.负责前端技术组的项目开发和维护，保证项目的高质量和高效率完成。\n3.与团队成员协作，共同完成团队目标，提升团队整体实力。\n任职要求：\n1.大学本科及以上学历，计算机相关专业优先。\n2.对前端技术有浓厚兴趣，具备一定的前端开发经验。\n3.具备团队合作精神，良好的沟通能力和学习能力。\n4.熟悉HTML、CSS、JavaScript等前端技术，有React、Vue等框架经验者优先。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "cn:meituan:2932311124",
-      "ats": "meituan",
-      "company": "Meituan",
-      "company_cn": "美团",
-      "track": "AI与FinTech",
-      "title": "招聘实习生",
-      "location": "北京市, 上海市",
-      "department": "",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2932311124",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
-      "score": 95,
-      "summary": "-通过各种招聘渠道搜索、筛选候选人简历，能够及时、高效地完成mentor给予的招聘相关工作",
-      "jd_text": "岗位职责：\n岗位职责：\n-通过各种招聘渠道搜索、筛选候选人简历，能够及时、高效地完成mentor给予的招聘相关工作\n-协助组织实施招聘工作：支持AI、增长等多个核心业务，负责包括搜寻简历、电话沟通、面试安排、入职跟进等工作\n-及时收集招聘相关信息和数据，提交总结报告\n任职要求：\n岗位基本要求：\n-学历：本科及以上在读学生，人力资源、工商管理相关专业优先\n-可以持续实习3个月及以上\n-良好的沟通协调能力和自驱力\n-有良好的主观能动性，善于主动学习",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:2506432840",
@@ -465,13 +364,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2506432840",
       "region": "内地",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 95,
       "summary": "1.负责数据仓库的设计、开发和维护工作，保证数据仓库的高效运行。",
       "jd_text": "岗位职责：\n1.负责数据仓库的设计、开发和维护工作，保证数据仓库的高效运行。\n2.参与数据仓库ETL流程的设计和开发，确保数据的准确性和完整性。\n3.负责编写和维护相应的技术文档，包括设计文档、开发文档等。\n任职要求：\n1.大学本科及以上学历，计算机相关专业优先。\n2.对数据仓库开发有一定的了解，了解数仓开发相关的技术和工具，如Hadoop、Hive、Spark等，有实习经验者优先考虑，有Python和Java开发经验者优先。\n3.熟悉SQL语言，有数据库相关经验者优先。\n4.熟练使用AI工具，了解LLM和Agent的基本原理\n5.具备良好的沟通能力和团队合作精神，能够有效与不同部门协作。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4694966493",
@@ -485,13 +384,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4694966493",
       "region": "内地",
       "stage": "校招/应届",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 94,
       "summary": "食杂零售管培生计划是美团基于“零售+科技”战略推出的零售高潜力人才发展项目。我们面向全国顶尖高校，寻找热爱零售、敢想敢做的青年人才。我们将通过集中优质资源，以系统化、实战化、沉浸式的培养模式，让你快速洞悉行业本质与业务逻辑。在这里，你将与优秀的团队并肩，深入一线业务运营场景…",
       "jd_text": "岗位职责：\n【项目介绍】\n食杂零售管培生计划是美团基于“零售+科技”战略推出的零售高潜力人才发展项目。我们面向全国顶尖高校，寻找热爱零售、敢想敢做的青年人才。我们将通过集中优质资源，以系统化、实战化、沉浸式的培养模式，让你快速洞悉行业本质与业务逻辑。在这里，你将与优秀的团队并肩，深入一线业务运营场景，亲手操盘门店经营，在业务实战过程中淬炼运营和管理能力，用三年时间极速成长为能够独立执掌区域业务的管理精英。\n岗位职责 :\n1. 从一线业务场景切入，学习并熟练掌握门店前场与后场的业务运作全流程、关键标准与服务规范；\n2. 深度参与重点业务模块实践，通过现场管理、人员管理、指标及数据管理等方式，推动门店运营结果、门店服务体验和运营效率提升；\n3. 在有计划的轮岗中快速学习成长，实现从业务执行者到团队管理者的角色转变，逐步培养负责多业务板块及跨区域运营的综合管理能力。\n任职要求：\n工作要求 :\n1. 专业不限，有零售和快消等行业实习经验者优先；\n2. 对零售事业充满热情。具备韧性和较强的适应能力，追求快速学习和挑战自我的高速发展；\n3. 能胜任快节奏工作，能够认同零售行业服务性质，未来接受全国调配。\n*2027届秋招的食杂零售管培生计划同学将全部入职快乐猴社区超市业务",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4673652343",
@@ -505,13 +404,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4673652343",
       "region": "内地",
       "stage": "校招/应届",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 94,
       "summary": "1.通过一段时间系统化的培养学习，达到独立承担所负责岗位的职责，具备基础的管理能力；",
       "jd_text": "岗位职责：\n1.通过一段时间系统化的培养学习，达到独立承担所负责岗位的职责，具备基础的管理能力；\n2.支持优化客户服务系统，提高客户整体满意度；\n3.协助制定业务标准及流程，负责客服团队一线员工的业务辅导和绩效考核；\n4.将理论应用于实践，及时发现业务的痛点，利用数据分析和智能化手段积极主动优化业务流程。\n任职要求：\n1.27届本科及以上学历；\n2.热爱电子商务行业，有较高的耐心和责任心，工作积极主动；\n3.具有较好的组织协调能力和发展潜力，学习能力强；\n4.具有良好的服务意识和自我调整能力；\n5.具有创新意识、问题解决能力和逻辑思维能力。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4656654080",
@@ -525,13 +424,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4656654080",
       "region": "内地",
       "stage": "校招/应届",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 94,
       "summary": "1.通过一段时间系统化的培养学习，达到承担所负责岗位的职责，具备基础的管理能力；",
       "jd_text": "岗位职责：\n1.通过一段时间系统化的培养学习，达到承担所负责岗位的职责，具备基础的管理能力；\n2.支持优化客户服务系统，提高客户整体满意度；\n3.协助制定业务标准及流程，负责客服团队一线员工的业务辅导和绩效考核；\n4.将理论应用于实践，及时发现业务的痛点，并积极主动优化业务流程。\n任职要求：\n1.本科及以上学历；\n2.热爱电子商务行业，有较高的耐心和责任心，工作积极主动；\n3.具有较好的组织协调能力和发展潜力，学习能力强；\n4.具有良好的服务意识和自我调整能力；\n5.具有创新意识、问题解决能力和逻辑思维能力。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4531838140",
@@ -545,13 +444,13 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531838140",
       "region": "内地",
       "stage": "校招/应届",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 94,
       "summary": "参与探索具身智能基础模型的架构和范式，从系统架构、数据策略、模型结构、训练策略等角度切入，参与算法研究、系统工程和数据工程，打造具有更强能力和更高潜力的基座模型。",
       "jd_text": "岗位职责：\n参与探索具身智能基础模型的架构和范式，从系统架构、数据策略、模型结构、训练策略等角度切入，参与算法研究、系统工程和数据工程，打造具有更强能力和更高潜力的基座模型。\n1.多源数据的合成和处理，包括：egocentric video 数据、仿真数据、UMI 采集数据、真机遥操作数据等\n2.具身智能系统的架构设计，Agent 系统、大小脑和 Monitor 等多层次结构\n3.模型泛化性探索：无需额外训练实现跨本体多任务；基于少量演示数据作为上下文，增强模型能力；基于自动探索，在线学习新技能。\n4.模型全流程，预训练、mid train、SFT、强化学习、部署和评测等\n同时参与具身智能方向的前沿研究，可根据个人背景和研究兴趣选择以下方向之一深入推进：\n1.具身智能相关的仿真环境、资产、场景、任务自动化生成与重建（3D生成/场景理解）\n2.仿真环境内的轨迹自动化生成方法（数据引擎/合成数据）\n3.egocentric video 数据的有效使用\n4.基于多模态大模型的泛化具身智能 Agent 系统研究\n5.模型泛化性研究和主动探索研究\n6.其他你坚信路线正确的具身智能前沿方向\n【为什么是我们】\n1.加入美团 LongCat 基座大模型核心团队，直接参与具身智能方向的原创研究，成果可直接产出论文或落地产品；\n2.充足的 GPU 算力资源支持，研究不卡资源；\n3.多位在 AI、机器人、计算机图形学领域有丰富发表经验的前辈一对一指导，快速成长；\n4.追求卓越和鼓励创新的团队氛围。\n任职要求：\n基本要求：\n1.计算机科学、自动化、机器人、机械或相关领域应届（2026/2027）硕士/博士研究生；\n2.具备扎实编程能力，熟练掌握 Python 及 PyTorch；熟悉 C++ 者优先；\n3.对具身智能、机器人、强化学习、计算机图形学或多模态大模型中至少一个方向有深入的理论基础与研究积累；\n4.有较强的自驱力和独立解决问题的能力，能在模糊环境中推进研究；\n5.不满足于复现，有自己的研究判断和技术直觉。能够把握\"什么是真正重要的问题\"，在正确方向上深挖；\n6.乐于在跨学科团队（算法、工程、硬件）中协作推进，研究成果能转化为可落地的系统；\n具备以下者优先：\n1.在 AI、机器人、计算机图形学等领域 CCF-A 类或同级顶会/顶刊（如 CVPR/ICCV/CoRL/RSS/NeurIPS 等）发表论文（第一作者/共同一作优先）；\n2.主导过有实质影响力的开源项目或技术突破（如在机器人操作、具身导航、世界模型等领域）；\n3.有大型科研项目或有影响力开源项目的核心贡献经历；\n4.参与国际/国内顶级算法竞赛并获得名次。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "cn:meituan:4531829293",
@@ -565,12 +464,112 @@
       "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531829293",
       "region": "内地",
       "stage": "校招/应届",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "score": 94,
       "summary": "随着Agent技术的规模化落地，大模型推理的Token消耗呈现指数级增长，推理系统的性能与成本已成为制约业务发展的核心瓶颈。LongCat推理团队致力于打造世界级的高效、稳定、可扩展的大模型推理引擎，支撑超大规模集群的复杂线上流量场景，为业务提供极致的推理性能与成本优势。岗…",
       "jd_text": "岗位职责：\n随着Agent技术的规模化落地，大模型推理的Token消耗呈现指数级增长，推理系统的性能与成本已成为制约业务发展的核心瓶颈。LongCat推理团队致力于打造世界级的高效、稳定、可扩展的大模型推理引擎，支撑超大规模集群的复杂线上流量场景，为业务提供极致的推理性能与成本优势。岗位职责我们诚邀在以下一个或多个方向具备深厚积累的工程师加入：\n1.模型-系统协同设计深度参与模型架构设计，将推理效率优化的思想前置到模型设计环节，与算法及训练工程团队紧密协作，从硬件亲和性角度出发，设计低延迟、高吞吐的模型结构，实现算法与系统的端到端优化。\n2.高性能算子开发 面向异构计算硬件，研发极致优化的融合算子 ，探索Tiling策略、内存访问模式、流水线并行等底层性能优化手段。\n3.推理框架优化 深入优化自研推理框架，降低调度开销，实现计算与通信的高效重叠，提升硬件利用率。\n4.分布式系统架构 设计高可用的分布式推理系统，通过智能请求调度、动态负载均衡、反压控制等机制，保障系统在突发流量下的稳定性与SLA。\n5.长上下文场景极致优化 针对T级别参数模型在M级别序列长度下的推理场景，系统性优化显存占用、IO带宽、算力分配及跨节点通信效率，充分释放硬件潜力。\n【为什么是我们】\n1.直面大模型时代最核心的工程挑战——用极致的系统优化，打破推理成本与性能的边界。\n2.从大规模集群的分布式调度，到底层算子的硬件性能榨取；从长上下文场景的显存革命，到模型-系统协同设计的未来架构。每一行代码，都将直接影响千亿级Token的推理效率，改善数亿用户的线上服务体验。\n任职要求：\n1.理论基础，深入理解Transformer架构核心机制（Attention/MoE/Memory等），熟悉大模型训练流程及推理流程。\n2.工程能力，熟悉主流推理框架（SGLang/vLLM）源码，对PD分离、模型量化 、投机推理、调度重叠、前缀缓存 等关键技术有实战落地经验。精通C++/CUDA/AscendC，具备复杂算子（如FlashAttention、量化GEMM等）的开发与调优经验者优化。掌握RDMA网络编程及分布式系统理论，有MoonCake/LMCache/Dynamo等分布式KV缓存系统实践经验者优先。\n3.系统经验，具备大模型推理系统的一线工程经验，熟悉大规模PD分离集群的运维、监控及性能调优者优先。\n4.工程素养，代码能力强，具备优秀的性能 profiling、瓶颈分析及跨层优化能力，对系统级问题有敏锐洞察力者优先。",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "is_new": false
+    },
+    {
+      "id": "cn:meituan:4531818289",
+      "ats": "meituan",
+      "company": "Meituan",
+      "company_cn": "美团",
+      "track": "AI与FinTech",
+      "title": "【LongCat大模型人才校招】语音大模型算法研究员",
+      "location": "北京市, 上海市",
+      "department": "",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531818289",
+      "region": "内地",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-27",
+      "score": 94,
+      "summary": "LongCat 是美团基础研发自主研发的大模型，覆盖语言、视觉、语音、具身全栈。LongCat 相继推出 LongCat-Flash、LongCat-Flash-Thinking、LongCat-Flash-Omni 等系列模型，正在构建支撑 LongCat全场景的语音大模…",
+      "jd_text": "岗位职责：\nLongCat 是美团基础研发自主研发的大模型，覆盖语言、视觉、语音、具身全栈。LongCat 相继推出 LongCat-Flash、LongCat-Flash-Thinking、LongCat-Flash-Omni 等系列模型，正在构建支撑 LongCat全场景的语音大模型。加入团队你将参与如下工作：\n1. LLM-ASR 模型演进，研究端到端语音识别大模型的架构与训练范式，攻克复杂声学、多说话人、专业术语热词等核心场景。\n2. 下一代 TTS 模型探索，研发上下文感知的语音合成大模型，攻克音色 / 情绪 / 语速 / 方言多属性可控、首包延时与自然度的平衡，逼近真人级表达力。\n3. 声纹与说话人建模，研究大规模声纹基座模型与多说话人分离算法，构建早期注入、多场景泛化的声纹能力底座。\n4. 语音与多模态融合探索，研究语音表征与 LLM、视觉模态的统一建模范式，作为 Omni 模型的语音底座，支撑下一代多模态实时交互。\n【为什么是我们】\n1.全栈顶配算力支持，依托美团大规模算力集群，提供千卡至万卡级算力支持，具备成熟的分布式训练与低延迟推理优化栈，保障 世界动作模型与 VLA 大规模训练。\n2.与优秀人才同行，你将与行业顶尖的大模型研究员及机器人领域专家并肩作战，共同攻克具身智能的技术难点。\n任职要求：\n1.计算机、电子工程、声学、人工智能等相关专业硕士/博士学位，具备扎实的语音信号处理或语音机器学习理论功底；\n2.在 ICASSP / Interspeech / NeurIPS / ICLR / ACL 等顶级会议发表过高水平论文者优先；\n3.深入理解 ASR / TTS / Speaker Verification / Speech LM / Audio Tokenization 等至少一项前沿技术；\n4.精通 PyTorch，具备大规模分布式训练（千卡及以上集群）或大规模语音数据管线构建经验；",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
+      "id": "cn:meituan:4531804534",
+      "ats": "meituan",
+      "company": "Meituan",
+      "company_cn": "美团",
+      "track": "AI与FinTech",
+      "title": "【LongCat大模型人才校招】多模态交互算法研究员",
+      "location": "北京市, 上海市",
+      "department": "",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531804534",
+      "region": "内地",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-27",
+      "score": 94,
+      "summary": "LongCat 是美团基础研发自主研发的大模型，覆盖语言、视觉、语音、具身全栈。LongCat 相继推出 LongCat-Flash、LongCat-Flash-Thinking、LongCat-Flash-Omni 等系列模型，正在构建多模态实时交互大模型。加入团队你将参…",
+      "jd_text": "岗位职责：\nLongCat 是美团基础研发自主研发的大模型，覆盖语言、视觉、语音、具身全栈。LongCat 相继推出 LongCat-Flash、LongCat-Flash-Thinking、LongCat-Flash-Omni 等系列模型，正在构建多模态实时交互大模型。加入团队你将参与如下工作\n1. 多模态实时表征探索，研究视频与语音的视觉表征、Audio 表征以及底层模型结构，构建支撑双工交互的感知底座，攻克实时性与表达力的平衡。\n2. 全模态模型结构与训练策略，探索统一的模型架构与训练范式，使模型能够充分融合视觉、语音、文本的理解与生成能力，逼近全模态统一智能。\n3. 实时交互核心算法，研发面向人机自然对话的打断、判停与时机决策机制，让模型在复杂声学与多说话人场景下做到自然不抢话、不漏话、在恰当时机主动发起交互。\n4. 下一代交互范式探索，研究交互式思考 模型、流式工具调用等前沿能力，定义下一代多模态实时交互大模型的形态边界。\n【为什么是我们】\n1.全栈顶配算力支持，依托美团大规模算力集群，提供千卡至万卡级算力支持，具备成熟的分布式训练与低延迟推理优化栈，保障 世界动作模型与 VLA 大规模训练。\n2.与优秀人才同行，你将与行业顶尖的大模型研究员及机器人领域专家并肩作战，共同攻克具身智能的技术难点。\n任职要求：\n1.计算机、人工智能等相关专业硕士/博士学位，具备扎实的视觉、语音和深度学习学习理论功底；\n2.在 NeurIPS / ICLR / ACL / CVPR / ICCV / ICASSP / Interspeech 等顶级会议发表过高水平论文者优先；\n3.深入理解VLM，Audio LLM等至少一项前沿技术；\n4.精通 PyTorch，具备大规模分布式训练经验；",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
+      "id": "cn:meituan:4531804398",
+      "ats": "meituan",
+      "company": "Meituan",
+      "company_cn": "美团",
+      "track": "AI与FinTech",
+      "title": "【LongCat大模型人才校招】具身智能算法研究员",
+      "location": "北京市, 上海市",
+      "department": "",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531804398",
+      "region": "内地",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-27",
+      "score": 94,
+      "summary": "LongCat 是美团基础研发自主研发的大模型，覆盖语言、视觉、语音、具身全栈。LongCat 相继推出 LongCat-Flash、LongCat-Flash-Thinking、LongCat-Flash-Omni 等系列模型，正在构建具备世界模型能力的通用智能系统加入团…",
+      "jd_text": "岗位职责：\nLongCat 是美团基础研发自主研发的大模型，覆盖语言、视觉、语音、具身全栈。LongCat 相继推出 LongCat-Flash、LongCat-Flash-Thinking、LongCat-Flash-Omni 等系列模型，正在构建具备世界模型能力的通用智能系统加入团队你将参与如下工作\n1. VLA 基座模型演进，探索下一代视觉-语言-动作（VLA）底座，攻克跨本体与跨任务泛化的瓶颈。\n2. 世界动作模型（World Action Model, WAM）构建，探索全新的 WAM 核心架构设计，利用视频生成，扩散底座进行时空推演与物理规律自学习，转化为低阶动作序列的最优闭环决策。\n3. 具身强化学习， 研发面向复杂长程任务的大规模强化学习框架，提升模型在物理世界中的动态容错与自主策略修正能力。\n【为什么是我们】\n1.全栈顶配算力支持，依托美团大规模算力集群，提供千卡至万卡级算力支持，具备成熟的分布式训练与低延迟推理优化栈，保障 世界动作模型与 VLA 大规模训练。\n2.与优秀人才同行，你将与行业顶尖的大模型研究员及机器人领域专家并肩作战，共同攻克具身智能的技术难点。\n任职要求：\n1.计算机、机器人、人工智能等相关专业硕士/博士学位，具备扎实的 CV、Robotics 或 RL 理论功底；\n2.在 CVPR / NeurIPS / ICLR 等顶级会议发表过高水平论文者优先；\n3.深入理解 World Model / VLA / Diffusion Policy / 强化学习等至少一项前沿技术；\n4.精通 PyTorch，具备大规模分布式训练或复杂多模态数据管线构建经验；",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
+      "id": "cn:meituan:4531768589",
+      "ats": "meituan",
+      "company": "Meituan",
+      "company_cn": "美团",
+      "track": "AI与FinTech",
+      "title": "【LongCat大模型人才校招】大模型算法研究员-Search Agent方向",
+      "location": "北京市, 上海市",
+      "department": "",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531768589",
+      "region": "内地",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-27",
+      "score": 94,
+      "summary": "你将加入 LongCat Agent 算法团队，与一线研究员共同推进下一代智能体的范式探索。具体方向包括但不限于：",
+      "jd_text": "岗位职责：\n你将加入 LongCat Agent 算法团队，与一线研究员共同推进下一代智能体的范式探索。具体方向包括但不限于：\n1.Agentic RL 基础算法研究：探索面向长程多步任务的强化学习训练范式，包括稀疏奖励下的信用分配、过程奖励建模、自我博弈与多智能体协同、可扩展的 reward modeling，以及训练稳定性与样本效率优化。目标是实现Agent 能力增长的主引擎；\n2.Search Agent 能力构建：研发面向开放域复杂查询的搜索智能体，覆盖多轮检索规划、查询改写、证据聚合、多源信息冲突消解与可信溯源。重点突破\"深度研究\"类长程任务（Deep Research）的端到端 RL 训练，让模型在数十步检索-推理交织中保持目标产出高质量分析内容。\n3.生活服务助理 Agent：解决美团真实业务环境中（餐饮、出行、到店、履约等多业务横跨）实现智能助理的基础问题，研究多工具长链调用、澄清和主动服务、个性化记忆与偏好建模、跨会话状态管理，以及面向真实用户反馈的RL 闭环。这里的复杂度来自亿级用户、千万级 SKU 与多步骤决策构成的真实环境。\n【为什么是我们】\n1.稀缺场景：直接接触亿级真实用户、跨业务多步决策的复杂环境，是当前业界最稀缺的 Agent 训练土壤；\n2.充足资源：充足算力、丰富多模态数据、专属带教导师、顶级 infra 团队支持；\n3.研究自由：明确鼓励技术探索，有机会参与顶会论文产出，研究成果可服务亿级真实用户实现学术与产业双闭环；\n4.成长路径：北京 / 上海双地 base，扁平协作、与算法/Infra/产品高密度共事，快速成长为下一代 Agent 技术骨干。\n任职要求：\n1.全球 Top 高校计算机科学、人工智能、数学或相关领域博士或硕士；\n2.在 NeurIPS、ICML、ICLR、ACL、EMNLP等大模型领域顶级会议以第一作者发表过论文，研究方向与大语言模型、强化学习、Agent、多模态模型等强相关；\n3.在大语言模型、强化学习、Agent、多模态等方向中至少一个领域有扎实的理论基础与实践经验，能独立完成从问题定义、方法设计、系统开发、实验验证的完整工作闭环，并深度使用AI工具辅助完成；\n4.扎实的代码功底，能高效准确实现复杂模型结构并完成大规模训练实验；\n5.具备良好的科研品味、独立思考能力与跨团队协作沟通能力，对前沿问题有持续热情，敢于挑战现有范式。\n加分项\n1.参与过千卡级大模型训练或 RL 大规模训练 infra 建设；\n2.在 GitHub 有高 star 开源项目，或在大模型 / Agent 领域知名开源社区有持续贡献；\n3.ACM/ICPC、NOI/IOI、Kaggle 等竞赛获奖者优先。",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
+      "id": "cn:meituan:4531538373",
+      "ats": "meituan",
+      "company": "Meituan",
+      "company_cn": "美团",
+      "track": "AI与FinTech",
+      "title": "【LongCat大模型人才校招】基础模型通用 agent 算法研究员",
+      "location": "北京市, 上海市, 深圳市",
+      "department": "",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531538373",
+      "region": "内地",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-27",
+      "score": 94,
+      "summary": "我们期望探索构建这样的 AI 系统：具备真实物理世界级别的全模态信息交互与处理能力、有高学习和成长属性、可以无人监管地高效执行并完成真实复杂长程任务；从而让 AI 真正成为人类的强大帮手，对工作、生活、科研等人类社会的各个方面都进一步带来更大、更深远的有益影响。",
+      "jd_text": "岗位职责：\n我们期望探索构建这样的 AI 系统：具备真实物理世界级别的全模态信息交互与处理能力、有高学习和成长属性、可以无人监管地高效执行并完成真实复杂长程任务；从而让 AI 真正成为人类的强大帮手，对工作、生活、科研等人类社会的各个方面都进一步带来更大、更深远的有益影响。\n1.探索小时或者天级别复杂长程任务下的 RL Scaling 等可靠后训练范式，实现有效的探索引导和 credit assignment，并保障训练的 robustness、efficiency & effectiveness；\n2.探索模型的自进化系统构建方案，在易于模型理解使用的前提下，训练模型以更高信息密度的形态构建、维护和利用 memory / skills，使模型能主动在重复性任务或封闭任务域中总结、提炼认知与经验，并进行有效复用，达到不断自进化的效果；\n3.探索多模态推理和多模态环境交互的范式，尤其关注真实物理世界级别的动态环境，并基于此训练模型在复杂全模态环境下的复杂长程任务完成能力；\n4.探索模型群体智能的演化可能性，可以自主进行合理的任务拆解、分工、协同探索与智能集成；\n【为什么是我们】\n1.获得在业内最前沿的大模型认知和技术积累，团队人才密度高且具备良好的研究、讨论氛围，鼓励大家研究最重要、最难、最开放的问题；\n2.研究成果丰硕，在 agent / multi-modal agent、posttrain、reinforcement learning、memory & evolving system 等方向进行了系统探索，仅过去半年就产出 ICLR 2篇，ACL 1篇，ICML 5篇，另有10篇以上 NeurIPS/EMNLP 工作在投，投稿工作顶会中稿率达 80%，代表工作包括 VitaBench / ScaleEnv / CoBA-RL / MemOCR / Skill0 / Skill1 / SDAR 等；\n3.有充足的数据和GPU资源用于实验探索，同时有良好的高校科研合作链接和丰富的学术资源，助力大家探索最重要、最难、最开放的问题；\n4.工作环境优越，团队扁平，结果导向，提供有竞争力的薪资福利和良好的个人成长、发展空间；\n任职要求：\n【必要项】\n1.2027届获得本科及以上学历，计算机、人工智能、自动化、数学、物理等相关专业；\n2.好奇心驱动，对追求纯粹的技术有强烈热情，擅于迭代自我认知，不被惯性束缚，工作积极主动；\n3.数理基础扎实，具备第一性思考的素养和出色的分析、解决问题的能力，能够自主探索可靠的解决方案；\n4.具有良好的沟通协作能力，能够与团队融洽合作，一起探索新技术并快速试验想法，推进技术进步；\n【加分项】\n1.在强化学习、大模型训练、Agent 等一个或多个领域有较深入的研究和实践经验，主导过大影响力的项目；\n2.或在 ICLR/ICML/NIPS/CVPR/ACL 等顶级会议上以一作身份发表过有影响力的学术论文；\n3.在 CMO/NOI/CPhO/ACM 等竞赛中取得过优异成绩；",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
       "is_new": true
     },
     {
@@ -591,7 +590,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:point72:8999284002",
@@ -610,7 +609,7 @@
       "summary": "Cubist Systematic Strategies is one of the world’s premier investment firms. The firm deploys systematic, computer-driven trading strateg…",
       "jd_text": "About Cubist\nCubist Systematic Strategies is one of the world’s premier investment firms. The firm deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures, and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources.\nJob Description\nThis is an opportunity for students of advanced data modeling and statistical learning methods to apply these techniques to market prediction and systematic trading. Opportunities are available for spring and summer 2027.\nJob Responsibilities\n• Pre-process (validate, clean, normalize, reduce dimension) very large data sets for model estimation and event studies\n• Identify features and relationships useful for the predictive modeling of market dynamics\nDesirable Candidates\n• Undergraduate, MS, or PhD candidates in finance, economics, computer science, mathematics, physics, or other quantitative discipline\n• Strong analytical and quantitative skills\n• Strong knowledge of probability and statistics\n• Demonstrated interest in financial markets and systematic trading\n• Clear, concise, and proactive communicator\n• Detail-oriented\n• Willing to take ownership of his/her work, working both independently and within a small team\n• Commitment to the highest ethical standards",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -630,7 +629,7 @@
       "summary": "Point72 Academy Investment Analyst Program for Experienced Professionals — Greater China",
       "jd_text": "Point72 Academy Investment Analyst Program for Experienced Professionals — Greater China\nPoint72 Academy is a full-time program for experienced investors looking to sharpen their research process, broaden their market perspective, and take the next step in their careers.\nBuild the Next Stage of Your Investing Career\nWe are looking for experienced analysts from finance firms in China to join the program in our Hong Kong office.\nDesigned for investors who already have a strong foundation in fundamental research and deep knowledge of China equities, the program focuses on the transition to a rigorous long/short investment process. Participants will strengthen their ability to conduct deep fundamental research and translate research into actionable investment recommendations.\nYou will combine your existing China market expertise with structured training, applied company work, practical coaching, and the resources of a global alternative investment firm with more than 20 years of experience investing in Asia.\nUpon successful completion of the program, you may be considered for a potential investment analyst role on a Point72 Fundamental Equities team, subject to business needs.\nProgram Overview\nThe program is expected to run approximately 4+ months, with timing tailored to the progression and needs of each cohort. The experience may combine structured classroom learning, applied company work, individual coaching, and rotations with investment teams and PMs to help participants translate training into real investment judgment.\nParticipants will build on their China market experience through:\n• Advanced training in financial analysis, modeling, valuation, expectations, and short investing\n• Comprehensive compliance training\n• Applied research on China equities and investment t…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -650,7 +649,7 @@
       "summary": "A Career with Point72’s Trading Team",
       "jd_text": "A Career with Point72’s Trading Team\nPoint72’s Asia Trading Desk is comprised of long/short equity and derivatives execution traders who support the firm’s multi-manager platform of investment professionals. Trading is important to a wide variety of the firm’s stakeholders including but not limited to investment professional teams, external investors, investment services teams, Risk, and Compliance. If you are interested in pursuing a career in trading at a premier asset management firm, this role will provide you with unparalleled training and experience.\nABOUT THE ASIA TRADING INTERNSHIP\nThis 12-week summer internship will provide you with valuable experience at a complex global firm. During your time with us, you will gain exposure to:\n• Assisting with booking trades\n• Conducting industry and company specific research\n• Providing market updates, news, and fund flow summaries\n• Monitoring market shifts to inform the rest of the team\n• Identifying potential risk areas and working to prevent trade or operational errors\n• Monitoring price movement, volume, and trading flows\nSUMMER INTERNSHIP PROGRAM AT POINT72\nIn addition to the learning and development you’ll receive in your day-to-day role with your team, as a part of our summer internship program you will:\n• Work alongside your fellow interns and be mentored by experienced professionals\n• Meet your peers through designated intern programming, volunteer opportunities, and social events\n• Attend sessions with senior leaders discussing their expertise and career paths\n• Get hands-on access to the wealth of tools and resources that Point72 employees use everyday\n• Interact with groups and functions with unique responsibilities and perspectives on our industry\n• Develop technical, writing, and presentation skills\n• Partici…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -670,7 +669,7 @@
       "summary": "A Career with Point72’s Investment Services Team",
       "jd_text": "A Career with Point72’s Investment Services Team\nOur Investment Services colleagues are subject-matter experts who excel in their fields, comprise more than half our firm, and are critical to our success. As strategic partners, they support our investment professionals across areas including strategy, operations, finance, technology, compliance, tax, HR and legal. Everyone on every team has the opportunity to make an impact on our business.\nAbout the Investment Services Internship\nIf you are interested in pursuing a career in the corporate functions of a leading global alternative investment firm, this 10-week summer internship will provide you with valuable, hands-on experience at a complex global firm. You will gain exposure to the fast-paced, competitive hedge fund industry alongside senior professionals dedicated to your success.\nIn addition to the learning and development you'll receive in your day-to-day role with your team, as part of our summer internship program you will:\n• Work alongside your fellow interns and be mentored by experienced professionals\n• Meet your peers through designated intern programming, volunteer opportunities, and social events\n• Attend sessions with senior leaders discussing their expertise and career paths\n• Have hands-on access to best-in-class tools and resources\n• Gain exposure to groups and functions with unique responsibilities and perspectives on our industry\n• Develop your technical, writing, and presentation skills\nIf selected for our internship program, you will be matched with one of the following Investment Services teams\nWhat's Required\n• Currently pursuing a bachelor's degree\n• Interest in the asset management industry\n• Ability to manage multiple tasks and deadlines in a fast-paced environment\n• Strong attention to detail…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -690,7 +689,7 @@
       "summary": "A Career with Point72’s proprietary research team",
       "jd_text": "A Career with Point72’s proprietary research team\nOn our proprietary research team—Market Intelligence—you’ll partner with our investment professionals and Compliance team to work with alternative data to uncover insights about companies, industries, and the broader economy through deep fundamental research and applying data science and engineering techniques. You’ll work alongside a talented team with diverse skills, backgrounds, and perspectives. Our sector data analysts, data scientists, data managers, and engineers work together to build compliant research products that are incorporated into the research process of our investment professionals. We look for other bright, motivated, and collaborative people to join our team and grow with us—a majority of the leaders in our group were promoted from within.\nWhat You’ll Do\nAs a Market Intelligence and AI Product Intern, you will support the development of compliance approved AI-enabled tools, workflows, and research insights that help investment professionals generate differentiated ideas. You will sit at the intersection of fundamental research, data analysis, and AI product development.\nDuring the 10-week program based in our Singapore office, you will gain exposure to:\n• Combining sector expertise, alternative data, and AI methods to support discretionary investing.\n• Working with researchers, product managers, data scientists, engineers, Compliance professionals, and investment teams to help identify AI use cases, evaluate research workflows, analyze data, and synthesize findings into clear, actionable outputs\n• Working on research and workflow projects and synthesizing your findings into clear, actionable deliverables, gaining experience of what it is like to work as an International MI Analyst.\n• Learning about the…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -710,7 +709,7 @@
       "summary": "A Career with Point72's Operations Team",
       "jd_text": "A Career with Point72's Operations Team\nPoint72’s Operations team supports all operational aspects of trade processing, reconciliation, financing, and reporting firmwide for all products, including equities, derivatives, bonds, foreign exchange and futures, and digital assets across global markets.\nWHAT YOU'LL DO\n• Lead end-to-end trade lifecycle management across global markets for a wide range of products including equities, options, FX, CFDs, swaps, fixed income, repos, and futures, ensuring timely and accurate trade capture, confirmation, and settlement.\n• Reconcile daily positions and cash across multiple counterparties, prime brokers, and custodians; investigate and resolve trade breaks and settlement exceptions to minimize settlement and operational risk.\n• Partner with traders, portfolio managers, clearing brokers, and internal teams to resolve trade lifecycle issues, acting as a trusted operational liaison\n• Manage the end-to-end processing of mandatory and voluntary corporate actions, determining position impact and executing necessary elections or adjustments.\n• Build and implement automation and workflow improvements by identifying process inefficiencies, designing solutions, and partnering with technology to implement and scale changes globally.\n• Execute and monitor FX transactions to manage foreign currency exposure that affects PnL and settlement flows.\n• Maintain and update security master and reference data during Asian and European trading hours to support seamless post-trade processing across global trading activities.\n• Produce and distribute daily exception reports, reconciliations, and operational metrics to senior internal stakeholders and external counterparties, highlighting trends and resolution status.\n• Drive cross-functional projects to enh…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -730,7 +729,7 @@
       "summary": "This is an opportunity for students and researchers of advanced data modeling and statistical learning methods to apply these techniques…",
       "jd_text": "Job Description\nThis is an opportunity for students and researchers of advanced data modeling and statistical learning methods to apply these techniques to market prediction and systematic trading.\nJob Responsibilities\n• Pre-process (validate, clean, normalize, reduce dimension) very large data sets for model estimation and event studies\n• Identify features and relationships useful for the predictive modeling of market dynamics\nDesirable Candidates\n• Undergraduate, MS, or PhD candidates in finance, computer science, mathematics, physics, or other quantitative discipline\n• Programming in any of the following: C++, Java, C#, MATLAB, R, Python, or Perl\n• Strong analytical and quantitative skills\n• Demonstrated interest in financial markets and systematic trading\n• Clear, concise, and proactive communicator\n• Detail-oriented\n• Willing to take ownership of his/her work, working both independently and within a small team\nThe annual base salary is $120,000-$180,000 (USD) which will be prorated based on internship start and end date. Actual compensation offered to the successful candidate may vary from posted hiring range based upon geographic location, work experience, education, and/or skill level, among other things.",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -751,7 +750,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72565",
@@ -771,7 +770,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:point72:8899750002",
@@ -790,7 +789,7 @@
       "summary": "A Career with Point72’s fundamental equities team",
       "jd_text": "A Career with Point72’s fundamental equities team\nFundamental Equities is Point72’s core strategy and its success is dependent upon our sector-based investing teams. Using fundamental research, our research analysts inform the investment strategies of our portfolio managers. Through our Point72 University, you have access to an unparalleled training and coaching curriculum to help foster your success. We offer you a clear path based on your abilities, willingness to work hard, and performance. Join us if you're looking for a career at the forefront of investing.\nAbout the Fundamental Equities Support Internship\nThis 12-week summer internship will provide you with valuable experience at a complex global firm. During your time with us, you will gain exposure to:\n• Conducting research on compliance approved AI applications regionally, assessing their viability as well as identifying key advantages and potential drawbacks\n• Automating processes using internal tools, and integrating research outputs generated by various teams on a regular basis\n• Identifying opportunities for streamlining processes and enhancing team workflows\n• Projects related to business strategy, exploring regional and sector-level market opportunities, and supporting strategic decision-making\nSummer Internship Program at Point72\nIn addition to the learning and development you’ll receive in your day-to-day role with your team, as a part of our summer internship program you will:\n• Work alongside your fellow interns and be mentored by experienced professionals\n• Meet your peers through designated intern programming, volunteer opportunities, and social events\n• Attend sessions with senior leaders discussing their expertise and career paths\n• Get hands-on access to the wealth of tools and resources that Poi…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -810,7 +809,7 @@
       "summary": "A Career with Point72’s Corporate Access Team",
       "jd_text": "A Career with Point72’s Corporate Access Team\nPoint72’s Corporate Access team is responsible for ensuring investment teams have the highest quality corporate access offering and services in support of their efforts to generate superior, risk-adjusted returns. We collaborate closely with the firm’s investment and Compliance professionals, leverage innovative data and technology, and collaborate and foster effective partnerships with external providers.\nAbout the Corporate Access Internship\nIf you are interested in pursuing a career in corporate access, this 10-week summer internship will provide you a valuable experience at a complex global firm. During your time with us, you will gain exposure to:\n• Interacting with discretionary investment professionals and other internal stakeholders to support and advance the firm’s corporate access program, staying informed of evolving corporate access needs\n• Building the relationships with our Compliance-approved broker community\n• Managing requests from investment teams to attend Compliance-approved industry conferences and non-deal roadshows\n• Observing corporate access data and technology related projects, including the implementation of analytics and reporting to identify trends and opportunities\nSummer Internship Program at Point72\nIn addition to the learning and development you’ll receive in your day-to-day role with your team, as a part of our summer internship program you will:\n• Work alongside your fellow interns and be mentored by experienced professionals\n• Meet your peers through designated intern programming, volunteer opportunities, and social events\n• Attend sessions with senior leaders discussing their expertise and career paths\n• Get hands-on access to the wealth of tools and resources that Point72 employees use e…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -830,7 +829,7 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nWhy Join Us?\nWe’re offering more than a role — we’re offering a career launchpad . As a Client Services Associate intern, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership, research, and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n•\nLove a fast-paced, target-driven environment\n•\nHave the confidence to pick up the phone and start conversations with anyone\n•\nAre naturally curious, quick to learn, and love to solve complex problems\n•\nBuild rapport fast and think on your feet\n•\nAre resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business — finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you’ll:\n•\nExpert Sourcing : Use our internal database and external directories to identify specialists who match the client’s project requirements.\n•\nCold Calling & Outreach : Proactively reach out to potential e…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -850,7 +849,7 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nJob Description\nWhy Join Us?\nWe’re offering more than a role — we’re offering a career launchpad . As a Client Services Associate, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership, research, and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n•\nLove a fast-paced, target-driven environment\n•\nHave the confidence to pick up the phone and start conversations with anyone\n•\nAre naturally curious, quick to learn, and love to solve complex problems\n•\nBuild rapport fast and think on your feet\n•\nAre resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business — finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you’ll:\n•\nOwn projects end-to-end , truly understanding the specific client needs and scheduling high-calibre expert calls.\n•\nCold call and engage experts across industries, overcoming objections and win…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -871,7 +870,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:manulife:JR26101052",
@@ -891,7 +890,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:4948266101",
@@ -910,7 +909,7 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nWant to accelerate your career in a high-energy, commercial role? If you’re competitive, a confident communicator, both on the phone and in person, and hungry to grow fast , our Associate role at Third Bridge could be your next big move.\nWhy Join Us?\nWe’re offering more than a role - we’re offering a career launchpad . As a Client Services Associate, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership , research and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n• Love a fast-paced, target-driven environment\n• Have the confidence to pick up the phone and start conversations with anyone\n• Are naturally curious, quick to learn and love to solve complex problems\n• Build rapport fast and think on your feet\n• Are resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business - finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client c…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -930,7 +929,7 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nWhy Join Us?\nWe’re offering more than a role - we’re offering a career launchpad . As a Client Services Associate, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership , research and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n• Love a fast-paced, target-driven environment\n• Have the confidence to pick up the phone and start conversations with anyone\n• Are naturally curious, quick to learn and love to solve complex problems\n• Build rapport fast and think on your feet\n• Are resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business - finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you’ll:\n• Own projects end-to-end , truly understanding the specific client needs and scheduling high-calibre expert calls.\n• Cold call and engage experts across industries, overcoming objections and winning buy-in\n• Wor…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -951,7 +950,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72500",
@@ -971,7 +970,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72499",
@@ -991,7 +990,7 @@
       "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe Actuarial Department and Capital Management, Investment Department of AIA Hong Kong consists of various functions. As an actuarial intern, you will have a unique 6-month experience to expose into different functions/sections during the internship period\nRoles and Responsibilities:\nActuarial Department - Product Development\nMain function of the product team would be to develop new products, review existing product performance and actual operational experience\n• Performing data analysis and generate product financials through the use of spreadsheet and/or Prophet models\n• Checking on IT systems related to product administration\n• Preparing data and calculation for experience/claim monitoring\nActuarial Department -Reporting\nThis function is further divided into different sections for reporting under different valuation basis. This function prepares financial reports and projections for both external and internal use\n• Performing the calculation, data extraction and checking for financial report through the use of spreadsheet and/or Prophet models\n• Verification of valuation basis applied in the financial models\n• Supporting coding of new products and enhancements of the spreadsheet and/or Prophet models\n• Performing analysis and explanation of results\nCapital Management, Investmen…",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:fti:JR261372",
@@ -1010,8 +1009,8 @@
       "summary": "FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world’s top…",
       "jd_text": "Who We Are\nFTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world’s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes a difference. From resolving disputes, navigating crises, managing risk and optimizing performance, our teams respond rapidly to dynamic and complex situations.\nAt FTI Consulting, you’ll work side-by side with leaders who have shaped history, helping solve the biggest challenges making headlines today. From day one, you’ll be an integral part of a focused team where you can make a real impact. You’ll be surrounded by an open, collaborative culture that embraces diversity, recognition, professional development and, most importantly, you.\nAre you ready to make your impact?\nAbout The Role\nThe Legal & Compliance Technology team supports corporate and law firm clients by combining legal and regulatory expertise with technology, data analysis, and process optimization. Our work helps organizations manage compliance obligations, investigations, regulatory reviews, technology-enabled legal operations, and data-driven workflows. As an intern, you will gain hands-on industry experience and mentorship while working alongside seasoned professionals within our framework.\nThis internship is designed for current students eager to build a career at the intersection of law, regulatory compliance, data analytics, and technology. You will support, coordinate, and participate in document reviews, compliance projects, and data analysis under the guidance of senior team members. In addition to traditional workflows, you will assist in data categorization, semantic modeling, and quality assurance processes.\nThe interns…",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "gh:imc:4845173101",
@@ -1030,7 +1029,7 @@
       "summary": "Thank you for your interest in IMC Trading! We’re excited to stay connected with you. Please take a moment to fill out a short form by cl…",
       "jd_text": "Thank you for your interest in IMC Trading! We’re excited to stay connected with you. Please take a moment to fill out a short form by clicking Apply Now . This step is not a formal application but allows us to review your profile after the conference and reach out if there’s a match between your skills and our opportunities.\nWe’re excited about the potential to connect further and explore how you could become part of the IMC team!\n# LI-DNI\nAbout Us\nIMC is a research-driven trading firm where quantitative modeling, machine learning, and engineering shape how modern markets are traded. A stabilizing force in markets since 1989, we provide liquidity across trading venues, delivering the best outcome in value and risk management to investors. Using our own technology and capital, we build proprietary systems and algorithms that operate across global markets. Our researchers, traders, and engineers work as a collective, combining rapid experimentation, advanced infrastructure, and real-time feedback to turn insight into execution and execution into advantage.",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1050,7 +1049,7 @@
       "summary": "Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to ha…",
       "jd_text": "Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to have immediate personal impact? If so, our Summer Associate program is the right choice for you.\nProgram Duration : 10 weeks (June 14, 2027 – August 20, 2027)\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in nine cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nConsider the Summer Associate program if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of a Summer Associate\nAs a Summer Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. Throughout your workday, you’ll work on multiple projects from investors, strategists and dealmakers at top-tier client organizations s…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1071,7 +1070,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:optiverus:8644364002",
@@ -1090,7 +1089,7 @@
       "summary": "At Optiver, FPGAs play a critical role in executing successful trades. With no external clients, we operate in a fast feedback, quick rel…",
       "jd_text": "At Optiver, FPGAs play a critical role in executing successful trades. With no external clients, we operate in a fast feedback, quick release environment.\nAs a FPGA Developer Intern at Optiver, you’ll work alongside experienced hardware engineers to ensure we have the fastest and most reliable trading systems in the industry. You’ll constantly be innovating with new technology in the hardware space, ensuring our latency is optimised to nanoseconds.\nBy the end of the 8-week internship, you’ll have deepened your understanding of how technology is used in the quantitative trading industry. Plus, if you’ve excelled over the summer, you’ll receive an offer to return as a Graduate FPGA Developer.\nWhat you’ll do:\nLed by our in-house education team that consists of ex-traders and engineers, you’ll delve into advanced engineering concepts and lead innovative projects, during our world-class training program. In just a few weeks, you’ll develop latency-critical applications that contribute towards our trading success.\nDuring the internship, you will be paired with one of Optiver’s seasoned FPGA developers, providing you exposure to a variety of areas, including:\n•\nDesigning highly accurate and efficient systems that respond to the financial markets in real time.\n•\nImproving infrastructure and trading systems using the latest FPGA devices, tools and techniques.\n•\nDeveloping rigorous RTL codes or test benches using a combination of VHDL and System Verilog.\n•\nInvestigate and explore innovative machine learning algorithms and cutting-edge data communication/processing technologies to optimize and enhance existing trading systems.\nAside from technical skills, our dedicated education team will also work with you on your development, including:\n•\nWorkshops on a variety of tech-based top…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1110,7 +1109,7 @@
       "summary": "As a Machine Learning Engineer Intern at Optiver, you’ll work alongside experienced engineers on high-performing systems that respond to…",
       "jd_text": "As a Machine Learning Engineer Intern at Optiver, you’ll work alongside experienced engineers on high-performing systems that respond to live financial markets in real time.\nYou’ll contribute to the compute platforms and libraries that support large-scale machine learning model training and simulation workloads, gaining hands-on experience applying modern ML techniques to real quantitative trading problems. Within weeks, you could be building tools or models that run in production and directly support our trading strategies.\nBy the end of the 8-week internship, you’ll have a clear and practical understanding of how technology and ML techniques are used in the quantitative trading industry. Plus, if you’ve excelled over the summer, you’ll receive an offer to return as a Machine Learning Engineer.\nWhat you’ll do:\nLed by our in-house education team that consists of ex-traders and engineers, you’ll delve into advanced engineering concepts and lead innovative projects, during our world-class training program.\nIn just a few weeks, you'll have the opportunity to:\n•\nGain first-hand experience applying the latest ML methodologies to quantitative trading problems.\n•\nHelp build the compute platform and libraries for large scale ML model training and simulation workloads.\n•\nManage a project end-to-end, learn how to work with a complex code base and make impactful contributions to production systems.\n•\nWork on real trading and IT problems, both technically and functionally, to improve our trading success.\nThroughout the program, you'll be paired with an experienced mentor, who will show you the ins-and-outs of our trading systems, and provide you with guidance and feedback.\nAdditionally, internal resources will be available for your continuous learning and development.\nWhat you’ll g…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1130,7 +1129,7 @@
       "summary": "As a Software Developer Intern at Optiver, you’ll work alongside experienced engineers to develop innovative solutions that enable us to…",
       "jd_text": "As a Software Developer Intern at Optiver, you’ll work alongside experienced engineers to develop innovative solutions that enable us to respond to the financial markets at lightning-fast speeds. In just a few weeks, you could develop applications that contribute towards our trading success.\nBy the end of the 8-week internship, you’ll have deepened your understanding of how technology is used in the quantitative trading industry. Plus, if you’ve excelled over the summer, you’ll receive an offer to return as a Graduate Software Developer.\nWhat you’ll do:\nLed by our in-house education team that consists of ex-traders and engineers, you’ll delve into advanced engineering concepts and lead innovative projects, during our world-class training program.\nIn just a few weeks, you'll have the opportunity to manage a project from end-to-end, learn how to work with a complex code base and make impactful contributions to production systems. You’ll get to work on real trading and IT problems, both technically and functionally, to improve our trading success.\nYou will also be able to build the compute platform and libraries for large scale machine learning model training and simulation workloads. You will have first-hand experience on applying the latest AI technology to quantitative trading problems.\nThroughout the program, you will be paired with an experienced mentor, who will show you the ins-and-outs of our trading systems and provide you with guidance and feedback. Additionally, internal resources will be available for your continuous learning and development.\nWhat you’ll get:\nYou’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Driven by a passion for continuous improvement, you’ll thrive in a suppor…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1150,7 +1149,7 @@
       "summary": "As our Quantitative Research Intern, you’ll spend your summer delving into complex, data-driven problems at one of the world’s leading te…",
       "jd_text": "As our Quantitative Research Intern, you’ll spend your summer delving into complex, data-driven problems at one of the world’s leading tech-driven trading firms. Under the guidance and mentorship of industry experts, you’ll apply your critical mindset and strong technical skills to optimise the models that drive Optiver’s innovative trading strategies.\nThrough a mix of trading lectures, coursework and hands-on project experience, you’ll have deepened your understanding of the quantitative trading industry and mastered the practical skills needed to drive our trading success by the end of the 8-week internship. Plus, if you’ve excelled over the summer, you’ll receive an offer to return as a Graduate Quantitative Researcher.\nWhat you’ll do:\nLed by our in-house education team that consists of ex-traders and engineers, you will complete a curated series of lectures and coursework on trading fundamentals, covering topics such as options pricing, financial markets, trading strategies and cutting-edge technology.\nThen, you will join one of our research teams and apply your recently acquired knowledge to real-world scenarios that contribute towards our trading success. Under the mentorship of senior researchers, you’ll ensure the accuracy of our core pricing models and work closely with traders to enhance various aspects of our trading strategies. Topics may include:\n•\nUsing statistical models and machine learning to develop trading algorithms that support and improve our existing models.\n•\nDeveloping risk management and portfolio optimisation tools to improve our execution algorithm.\n•\nLeveraging big data technologies to analyse high-frequency trading strategies, market microstructure, and financial instruments to identify trading opportunities.\n•\nBuilding stochastic models to…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1170,7 +1169,7 @@
       "summary": "Ready to accelerate your growth in one of the most fascinating and dynamic industries? Our Research Summer Internship program will give y…",
       "jd_text": "Ready to accelerate your growth in one of the most fascinating and dynamic industries? Our Research Summer Internship program will give you real insights into how data and research is used to improve global financial markets. Expand your knowledge of the financial markets and solve challenging problems that could impact the way we trade. Plus, if you’ve excelled over the summer and shown us your potential, you could receive an offer to join us as a graduate quantitative researcher.\nWith Optiver’s internship program, your work improving the market starts today.\nWhat you’ll do:\nAs a Quantitative Research Intern, you’ll work with our researchers and traders on real-life research projects, that directly impact the way we trade. Our quantitative researchers are responsible for the accuracy of our core pricing models. They work closely with our traders to analyse and improve all facets of our trading strategies.\nAs part of the internship, you’ll get to:\n• Perform extensive analysis in order to implement new algorithms that support and improve our existing models.\n• Develop risk management and portfolio optimisation tools to improve our execution algorithm.\n• Work with petabytes of low latency, high-frequency market data sets.\n• Collaborate with our developers to test and drive changes to our trading system, that will improve our ability to make successful trades.\n• Keep up to date on the latest development of new models and technologies\n• No previous experience in trading or financial markets? You bring the passion and we'll have the training to support you along the way\nWho you are:\n• PhD student, who will graduate during 2029.\n• Major in a highly quantitative field.\n• Strong knowledge of probability and statistics, experience in machine learning and time-series analysis is…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1191,7 +1190,7 @@
       "jd_text": "The NVIDIA MMPLEX Design Verification team is looking for an intern to help verify digital hardware IP. You will work with design and verification engineers to develop RTL tests, debug simulation failures, and improve verification coverage.\nWhat you’ll be doing\n• Develop and run RTL verification tests based on design specifications and verification plans.\n• Debug simulation and regression failures using logs and waveforms, and work with design engineers to identify root causes.\n• Analyze functional coverage and develop targeted tests to close coverage gaps.\nWhat we need to see\n• Currently pursuing a degree in Electrical Engineering or a related field.\n• Hands-on RTL design verification experience through coursework, research, projects, or internships, including writing tests and debugging simulations.\n• Familiarity with digital logic and Verilog or SystemVerilog.\n• Hands-on experience using AI tools to accelerate verification tasks such as test development, regression triage, or coverage analysis.\nWays to stand out from the crowd\n• Familiarity with LLM-based AI agents, including tool use and multi-step workflows.\n• Experience building or customizing AI agents for engineering tasks and evaluating the quality of their outputs.",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2031080",
@@ -1211,7 +1210,7 @@
       "jd_text": "NVIDIA MMPLEX PVA team is looking for highly talented students to drive our PVA architecture efforts. PVA is NVIDIA’s programmable vision accelerator for computer vision, autonomous driving, and robotics. In this role, you will develop various software on PVA, evaluate new architectural features and guide future PVA design.\nWhat you'll be doing:\n• Work on delivering most efficient software on PVA for computer vision algorithm, autonomous driving, and robotics solutions.\n• Analyze, prototype and optimize key applications for both existing and new architectures for PVA.\n• Build model to predict performance, power and reliability on future architectures and propose and evaluate new architecture features.\n• Be involved in crafting tools to analyze, simulate, validate, and verify application performance and energy consumption.\n• Collaborate with different teams to improve the PVA architecture to extend the state of the art in performance, efficiency, reliability, and programmability.\nWhat we need to see:\n• Pursuing Master’s or PhD candidate in relevant discipline (CE, CS&E, CS, AI).\n• Strong C/C++ programming and software design skills.\n• Background in computer architecture, high-performance computing.\nWays to stand out from the crowd:\n• DSP programming, performance analysis, modelling, and optimization experience (GPU programming experience is a plus).\n• Background in computer vision algorithm, autonomous driving and robotics will be a plus.",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2031046",
@@ -1231,7 +1230,7 @@
       "jd_text": "NVIDIA MMPLEX display team delivers cutting-edge IP solutions to multiple NVIDIA product lines, for example: GeForce, WoA laptop, automotive etc. Our IPs include display, audio, DPAUX etc. We are looking to grow our teams with the smartest people in the world, join us if you want to learn about world’s leading IP technology and development process.\nWhat you’ll be doing:\n• Algorithm and architecture study of MMPLEX IP solutions\n• Modeling of MMPLEX Display IP\nWhat we need to see:\n• Master candidate in EE/CS or related field\n• Basic C/C++ knowledge is a must\nWays to stand out from the crowd:\n• Quick learner, willing to take challenges in a new field\n• DP/HDMI background is a plus\n• HDR pixel process background is a plus\n• Digital circuit knowledge is a plus",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2031037",
@@ -1251,7 +1250,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2031028",
@@ -1271,7 +1270,7 @@
       "jd_text": "We are a team responsible for building embedded RISC-V CPU for NVIDIA GPU and Tegra SOC. We are looking for creative and talented MS or PhD students with EE/CS background to join our summer internship program in research of world class embedded RISC-V core (CPU arch/modeling direction).\nAs a CPU architect you will be able to work together with world-class architects in the industry to explore solutions for our next generation of RISC-V CPU.\nWhat you'll be doing:\n• Learn the architecture of the current design\n• Work closely with senior arch to understand the requirements, challenges, research & evaluate different solutions, and finally produce a solution proposal to meet all requirements\n• Develop performance models and tests, to validate your proposal\nWhat we need to see:\n• Bachelors, masters, or PhDs of CS or EE are welcome.\n• Proficient C++ programming and debugging skills\n• Knowledge of SystemC is a plus\n• Python scripting experience is a plus\n• Enthusiastic and self-starter with good communication skills\n• Experiences in performance modeling or micro-architecture side channel attack is a strong plus",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:sunlife:JR00129434-1",
@@ -1291,7 +1290,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72388",
@@ -1310,8 +1309,8 @@
       "summary": "",
       "jd_text": "",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72387-1",
@@ -1330,8 +1329,8 @@
       "summary": "",
       "jd_text": "",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72386",
@@ -1350,8 +1349,8 @@
       "summary": "",
       "jd_text": "",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027975",
@@ -1370,7 +1369,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -1391,7 +1390,7 @@
       "jd_text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\nJob Description:\nOverview\nThis is a 6-months full-time internship for our Distribution Compensation Team in Finance.\nAs an Intern, you will gain hands-on exposure on agency compensation operations, data analysis, system processes, and business operations of a renowned insurer in Hong Kong.\nStart Date: Early Jan 2027\nEnd Date: End of Jun 2027\nPreferred Candidate\n• Strong interest in business operations, data analytics, finance, or problem-solving\n• Comfortable working with Excel and large sets of data\n• Analytical mindset with strong attention to detail and accuracy\n• Interest in using AI, automation, and digital tools to improve work processes\n• Good communication and interpersonal skills, with a willingness to learn and work collaboratively\nQualifications\n• Year 2 or Year 3 student in Bus…",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72301",
@@ -1411,7 +1410,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:paypal:R0138820",
@@ -1431,7 +1430,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72159",
@@ -1451,7 +1450,87 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "id": "wd:citi:26988478",
+      "ats": "workday",
+      "company": "Citi",
+      "company_cn": "花旗银行",
+      "track": "投行与银行",
+      "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027",
+      "location": "Hong Kong  Hong Kong",
+      "department": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Private-Bank--Summer-Analyst--Hong-Kong--2027_26988478",
+      "region": "香港",
+      "stage": "2027暑期",
+      "updated_at": "2026-11-27",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "is_new": false
+    },
+    {
+      "id": "wd:citi:26988474",
+      "ats": "workday",
+      "company": "Citi",
+      "company_cn": "花旗银行",
+      "track": "投行与银行",
+      "title": "Wealth - Citigold, Summer Analyst, Hong Kong, 2027",
+      "location": "Hong Kong  Hong Kong",
+      "department": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Citigold--Summer-Analyst--Hong-Kong--2027_26988474",
+      "region": "香港",
+      "stage": "2027暑期",
+      "updated_at": "2026-11-27",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "is_new": false
+    },
+    {
+      "id": "wd:citi:26985455",
+      "ats": "workday",
+      "company": "Citi",
+      "company_cn": "花旗银行",
+      "track": "投行与银行",
+      "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong – APAC, 2027",
+      "location": "Kowloon  Hong Kong",
+      "department": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kowloon--Hong-Kong/Banking---Commercial-Banking--Summer-Analyst--Hong-Kong---APAC--2027_26985455",
+      "region": "香港",
+      "stage": "2027暑期",
+      "updated_at": "2026-11-27",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "is_new": false
+    },
+    {
+      "id": "wd:barclays:JR-0000128133",
+      "ats": "workday",
+      "company": "Barclays",
+      "company_cn": "巴克莱银行",
+      "track": "投行与银行",
+      "title": "Sales, Trading and Structuring Graduate Programme 2027 Hong Kong",
+      "location": "Hong Kong, Cheung Kong Center",
+      "department": "",
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Sales--Trading-and-Structuring-Graduate-Programme-2027-Hong-Kong_JR-0000128133",
+      "region": "香港",
+      "stage": "2027暑期",
+      "updated_at": "2026-11-27",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "wd:sunlife:JR00120885",
@@ -1471,87 +1550,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "wd:citi:26988478",
-      "ats": "workday",
-      "company": "Citi",
-      "company_cn": "花旗银行",
-      "track": "投行与银行",
-      "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027",
-      "location": "Hong Kong  Hong Kong",
-      "department": "",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Private-Bank--Summer-Analyst--Hong-Kong--2027_26988478",
-      "region": "香港",
-      "stage": "2027暑期",
-      "updated_at": "2026-11-26",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "wd:citi:26988474",
-      "ats": "workday",
-      "company": "Citi",
-      "company_cn": "花旗银行",
-      "track": "投行与银行",
-      "title": "Wealth - Citigold, Summer Analyst, Hong Kong, 2027",
-      "location": "Hong Kong  Hong Kong",
-      "department": "",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Citigold--Summer-Analyst--Hong-Kong--2027_26988474",
-      "region": "香港",
-      "stage": "2027暑期",
-      "updated_at": "2026-11-26",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "wd:citi:26985455",
-      "ats": "workday",
-      "company": "Citi",
-      "company_cn": "花旗银行",
-      "track": "投行与银行",
-      "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong – APAC, 2027",
-      "location": "Kowloon  Hong Kong",
-      "department": "",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kowloon--Hong-Kong/Banking---Commercial-Banking--Summer-Analyst--Hong-Kong---APAC--2027_26985455",
-      "region": "香港",
-      "stage": "2027暑期",
-      "updated_at": "2026-11-26",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "wd:barclays:JR-0000128133",
-      "ats": "workday",
-      "company": "Barclays",
-      "company_cn": "巴克莱银行",
-      "track": "投行与银行",
-      "title": "Sales, Trading and Structuring Graduate Programme 2027 Hong Kong",
-      "location": "Hong Kong, Cheung Kong Center",
-      "department": "",
-      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Sales--Trading-and-Structuring-Graduate-Programme-2027-Hong-Kong_JR-0000128133",
-      "region": "香港",
-      "stage": "2027暑期",
-      "updated_at": "2026-11-26",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-60566",
@@ -1571,7 +1570,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:citi:24798390-1",
@@ -1591,7 +1590,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2028186",
@@ -1611,7 +1610,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2025834-1",
@@ -1631,7 +1630,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2024860",
@@ -1651,7 +1650,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2024486",
@@ -1671,7 +1670,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023920-1",
@@ -1691,7 +1690,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023852",
@@ -1711,7 +1710,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023690",
@@ -1731,7 +1730,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023658",
@@ -1751,7 +1750,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023656",
@@ -1771,7 +1770,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023654",
@@ -1791,7 +1790,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023649-1",
@@ -1811,7 +1810,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023645",
@@ -1831,7 +1830,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023641",
@@ -1851,7 +1850,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2023639",
@@ -1871,7 +1870,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-72134",
@@ -1891,7 +1890,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-68279-1",
@@ -1911,7 +1910,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-66439",
@@ -1931,7 +1930,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-58470",
@@ -1951,7 +1950,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-15033",
@@ -1971,7 +1970,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:sunlife:JR00127977-1",
@@ -1991,7 +1990,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:alixpartners:8215091003",
@@ -2010,7 +2009,7 @@
       "summary": "At AlixPartners, we solve the most complex and critical challenges by moving quickly from analysis to action when it really matters; crea…",
       "jd_text": "At AlixPartners, we solve the most complex and critical challenges by moving quickly from analysis to action when it really matters; creating value that has a lasting impact on companies, their people, and the communities they serve. By understanding, respecting, and honoring the needs of our employees, clients, and communities, AlixPartners actively promotes an inclusive environment. We strongly believe in the value that diversity brings to our experiences and are committed to the perpetual enhancements of initiatives, policies, and practices. We hold ourselves accountable by providing the space for authenticity, growth, and equity for everyone.\nAlixPartners has embraced a hybrid work model to provide flexibility and support our employees’ work-life integration. Our hybrid model combines a mix of in-person (at client site or AlixPartners office) and remote working. Travel is part of this position, but the frequency may vary based on client, team, and individual circumstances.\nWhat you’ll do\nAlixPartners is a leading global business advisory firm of results-oriented professionals who specialize in creating value and restoring performance at every stage of the business life cycle. We thrive on our ability to make a difference in high-impact situations and deliver sustainable, bottom-line results. Our practice works with healthy, under-performing and distressed companies across a variety of urgent, high impact situations. Our seasoned professionals are recognized experts in their respective fields, leveraging their skills and experience to create measurable, better outcomes for our clients.\nAs an eDiscovery Intern, you will work under the supervision of experienced professionals. Your job duties include:\n• Support the preservation, collection and organization of digital e…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2031,7 +2030,7 @@
       "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:citi:261012246",
@@ -2050,8 +2049,8 @@
       "summary": "The investment banking internal review position should timely identify, manage and control the transaction execution and the risks associ…",
       "jd_text": "The investment banking internal review position should timely identify, manage and control the transaction execution and the risks associated with investment banking business. The internal review position gatekeeps and controls risk for external submission of transaction documents for investment banking.\nResponsibilities:\n• Lead the overall management of investment banking internal review, including organizing deal review, internal review meetings, internal review trainings, etc.\n• Engage in defining and optimizing investment banking internal review management standard and framework, including policies and procedures, deal process and system\n• Perform reviews and conduct necessary inspection for external filings, submissions, disclosures of China NewCo investment banking deals\n• Master relevant legal and regulatory rules of A-share transaction lifecycle and manage deal risks\n• Organize committee meetings for reviewing investment banking deals\n• Gatekeep and control risk for external submission of transaction documents for investment banking deals\n• Appropriately assess risk when business decisions are made, demonstrating particular consideration for firm’s reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practice, and escalating, managing and reporting control issues with transparency\nQualifications:\n• 6-9 years of relevant experience in internal review, quality control or A-share transaction execution\n• Sound knowledge of A-share market practice and familiarity with the latest rules and regulations related to securities industry\n• Solid accounting, legal and financial knowledge, familiar w…",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "is_new": true
+      "last_seen": "2026-12-27",
+      "is_new": false
     },
     {
       "id": "wd:aia:JR-71824",
@@ -2071,7 +2070,7 @@
       "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe Global HNW COE Office, Senior Principal supports the Chief Executive Officer of Global High Net Worth in shaping and executing strategic priorities to grow and expand the HNW business. The role serves as a 1.5 Line of Defence (LOD) business advisor, partnering closely with Operations & Underwriting, Distribution, intermediaries (brokers), and Legal and Risk & Compliance functions (as the second line of defence) to support Global HNW strategy and business development, governance and execution across Global HNW markets.\nWith a strong commercial mindset, along with legal, compliance and proven implementation experience, the role holder will provide proactive guidance on how to implement cross-border HNW initiatives and approach complex multi-jurisdictional HNW customer and wealth structures to accelerate the development of our strategic growth initiatives in these areas. The role holder is expected to partner closely with Operations, Distribution, Strategy, Legal, Risk & Compliance to devise best-in-class commercial solutions that adhere to applicable laws, regulations and the Group’s framework. Such initiatives are expected to include (but not limited to) HNW products, services, distribution models, intermediaries and market expansion initiatives and new office set-ups.\nThe role…",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:alphasights:8027950",
@@ -2090,7 +2089,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2110,7 +2109,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2130,7 +2129,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2150,7 +2149,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2170,7 +2169,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2190,7 +2189,7 @@
       "summary": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of…",
       "jd_text": "Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you.\nAbout AlphaSights\nWe bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world.\nFounded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in eight cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights.\nSpringboard your career with us if:\n• You thrive in a fast-paced, results-oriented environment.\n• You possess a client-first mindset.\n• You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines.\n• You are gritty, resilient and ready to roll up your sleeves to make things happen.\n• You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output.\nA day in the life of an Associate\nAs an Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. These connections could take the form of an hour-long phone call between the client and expert advisor, a survey, or a written research product. Throughout your workday, you will work on multiple projects from investors, strategists and dealmake…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2206,11 +2205,11 @@
       "region": "内地",
       "stage": "实习/PTA",
       "updated_at": "2026-11-11",
-      "score": 93,
+      "score": 89,
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nLocation\nShanghai, China (Initial Assignment)\nThis role is part of the Japan Client Services team. Successful candidates will begin their career with an initial assignment in our Japan team in the Shanghai office, where they will receive training and gain hands-on experience in a high-performance environment. Subject to business needs and individual performance, they will have the opportunity to transfer to Japan and continue their career within the Japan team.\nWhat You'll Do\nYou'll be at the heart of our business – finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you'll:\n• Own projects end-to-end, truly understanding specific client needs and scheduling high-calibre expert calls\n• Cold call and engage experts across industries, overcoming objections and winning buy-in\n• Work at speed, managing multiple projects and clients simultaneously\n• Learn fast, gaining broad knowledge of markets, business models, and regulations\n• Cross-sell the full range of Third Bridge services including content library, su…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2230,7 +2229,7 @@
       "summary": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platfor…",
       "jd_text": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities.\nTower is home to some of the world’s best systematic trading and engineering talent. We empower portfolio managers to build their teams and strategies independently while providing the economies of scale that come from a large, global organization.\nEngineers thrive at Tower while developing electronic trading infrastructure at a world class level. Our engineers solve challenging problems in the realms of low-latency programming, FPGA technology, hardware acceleration and machine learning. Our ongoing investment in top engineering talent and technology ensures our platform remains unmatched in terms of functionality, scalability and performance.\nAt Tower, every employee plays a role in our success. Our Business Support teams are essential to building and maintaining the platform that powers everything we do — combining market access, data, compute, and research infrastructure with risk management, compliance, and a full suite of business services. Our Business Support teams enable our trading and engineering teams to perform at their best.\nAt Tower, employees will find a stimulating, results-oriented environment where highly intelligent and motivated colleagues inspire each other to reach their greatest potential.\nResponsibilities\n• Designing and implementing a high-frequency trading platform, including collecting quotes and trades from and disseminating orders to exchanges around the world\n• Optimizing our platform using network and systems programming, as well as other advanced techniques to mini…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
@@ -2251,7 +2250,7 @@
       "jd_text": "Have you ever wanted to join a groundbreaking company that is crafting the future of the tech industry? Are you a creative individual with an analytical attitude and a real passion for technology? If this sounds like you then we want to hear from you. We are looking for a dedicated team member to be part of our Performance Lab team to build and improve the work class lab.\nWhat you’ll be doing:\n• Candidate will create, tune, run and analyze graphics and systems benchmarks on PCs, workstations and laptops. Tasks may include some scripting to automate current test processes and benchmarks for improved efficiency.\n• Candidate may also need to configure computer systems with appropriate hardware and software to run benchmarks on various systems. They would run benchmarks on these systems.\n• Candidate would analyze results from benchmark runs and create reports to position NVIDIA products appropriately using their evaluation.\nWhat we need to see:\n• Pursuing BS in Computer Science or similar computer discipline\n• Working knowledge of all Windows operating systems\n• Linux and Windows knowledge.\n• Good knowledge of PC systems and components.\n• Good organizational, time management and task prioritization skills.\nWays to stand out from the crowd:\n• Knowledge of C, C++, Perl, OpenGL, Direct X and D3D.\n• Good knowledge of NVIDIA Products.\n• Familiarity with Linux is a plus.\n• Background with Android application is a plus.\n• Familiar with Physical AI is a plus.\nNVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most brilliant and talented people on the planet working for us. If you're creative and autonomous, we want to hear from you!",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "wd:nvidia:JR2027711",
@@ -2271,7 +2270,7 @@
       "jd_text": "We are now looking for a Consumer & Enterprise Performance Engineer Intern! This position offers the chance to create a significant impact in a dynamic, technology focused company. As a member of the Performance Lab team, you will reach firsthand GPUs and optimize performance from designing stage till whole product lifetime, architectures to extend the state of the art in Gaming, Professional Visualization, Local AI efficiency and performance.\nWhat you’ll be doing:\n• Design, config and execute representative benchmark methodologies and real-world use cases that showcase product capabilities across AI/LLM, gaming, workstation, content-creation, and system workloads across servers, PCs, workstations, SoC and laptops.\n• Compose competitive analysis reports for internal and external customers to position NVIDIA products appropriately using their evaluation.\n• Develop and maintain automation scripts for games/studio/WinAI performance and system monitoring data collection on Windows and Linux to speed up providing business and engineering insights.\n• Develop, implement and maintain tools to improve testing efficiency.\nWhat we need to see:\n• Pursuing BS or MS degree in Computer Science or similar computer discipline.\n• Good knowledge of Python or other scripting languages.\n• Good knowledge of PC systems and components.\n• Experienced and passionate about PC games or local AI.\n• Linux and Windows knowledge.\n• Capability to work with a lot of data.\n• Good organizational, time management and task prioritization skills.\nWays to stand out from the crowd:\n• Familiarity with NVIDIA GPUs and NVIDIA Technologies.\n• Knowledge of OpenGL, Direct X and D3D.\n• Experience developing AI agents or agentic workflows.\n• Knowledge of containerized and virtualized workflows, including Docker, Kuber…",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh:thirdbridge:5018701101",
@@ -2290,7 +2289,7 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nWhy Join Us?\nWe’re offering more than a role - we’re offering a career launchpad . As a Client Services Associate, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership , research and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n•\nLove a fast-paced, target-driven environment\n•\nHave the confidence to pick up the phone and start conversations with anyone\n•\nAre naturally curious, quick to learn and love to solve complex problems\n•\nBuild rapport fast and think on your feet\n•\nAre resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business - finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you’ll:\n•\nOwn projects end-to-end , truly understanding the specific client needs and scheduling high-calibre expert calls.\n•\nCold call and engage experts across industries, overcoming objections and winning buy-in\n•\nWor…",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "is_new": false
     }
   ]
