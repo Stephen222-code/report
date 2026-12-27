@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 18:54",
+  "updated_at": "2026-12-27 22:31",
   "run_date": "2026-12-27",
   "stats": {
     "total": 129,
@@ -45,29 +45,29 @@
       "gh:point72",
       "gh:stripe",
       "gh:thirdbridge",
-      "li:guest",
       "sr:NielsenIQ",
       "wd:aia",
       "wd:barclays",
+      "wd:blackrock",
+      "wd:blackstone",
       "wd:bofa",
       "wd:citi",
       "wd:fidelity",
       "wd:fti",
       "wd:lseg",
       "wd:manulife",
+      "wd:mastercard",
       "wd:ms",
       "wd:paypal",
       "wd:pg",
+      "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
+      "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:mastercard",
-      "wd:pwc",
-      "wd:sunlife"
+      "li:guest"
     ]
   },
   "items": [
