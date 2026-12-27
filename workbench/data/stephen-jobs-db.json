@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 07:19",
+  "updated_at": "2026-12-28 07:20",
   "run_date": "2026-12-28",
   "stats": {
     "total": 118,
     "new_today": 1,
-    "with_jd": 108,
-    "stale_dropped": 12,
+    "with_jd": 110,
+    "stale_dropped": 0,
     "by_track": {
       "咨询与四大": 13,
       "买方与资管": 26,
@@ -48,26 +48,26 @@
       "li:guest",
       "sr:NielsenIQ",
       "wd:aia",
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:bofa",
+      "wd:barclays",
       "wd:citi",
-      "wd:fidelity",
       "wd:fti",
       "wd:lseg",
-      "wd:mastercard",
+      "wd:manulife",
       "wd:ms",
-      "wd:paypal",
       "wd:pwc",
-      "wd:statestreet",
+      "wd:spglobal",
       "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:barclays",
-      "wd:manulife",
+      "wd:blackrock",
+      "wd:blackstone",
+      "wd:bofa",
+      "wd:fidelity",
+      "wd:mastercard",
+      "wd:paypal",
       "wd:pg",
-      "wd:spglobal"
+      "wd:statestreet"
     ]
   },
   "items": [
@@ -88,7 +88,7 @@
       "summary": "该职位来源于猎聘 Teneo is the global CEO advisory firm. Working exclusively with the CEOs and senior executives of the world’s renowned companies…",
       "jd_text": "该职位来源于猎聘 Teneo is the global CEO advisory firm. Working exclusively with the CEOs and senior executives of the world’s renowned companies, Teneo provides strategic counsel across their full range of key objectives and issues. Teneo’s clients include a significant number of the Fortune 100 and FTSE 100, as well as other corporations, financial institutions, and organizations. Integrating the disciplines of strategic communications, investor relations, restructuring, management consulting, physical & cyber risk, financial advisory, corporate governance advisory, ESG, DE&I, political & policy risk, and talent advisory, Teneo solves for the most complex business challenges and opportunities.\nAs we continue to grow our operations in Asia-Pacific, we are looking for a high caliber candidate to join our dynamic and professional Strategy and Communications Advisory team as a Consultant in Shanghai. This is a unique opportunity for a driven, self-motivated candidate to develop a successful career in a dynamic, growing international advisory company. Responsibilities:\n• Day-to-day coordination and management of client strategy and communications;\n• Monitoring and collating targeted industry intelligence, including media and analyst coverage;\n• Supporting client leads with research and preparation of strategy and briefing materials;\n• Supporting in the development of client deliverables including communications strategies, key messaging, Q&A documents, presentations and speeches;\n• Establishment of comprehensive understanding of Teneo’s full breadth of offerings and ongoing development as ‘subject matter expert’ in critical areas;\n• Develop market and policy analysis as well as research report development\n• Supporting the team to identify business growth opportunities;\n• Building…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -105,10 +105,10 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-27",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "FIND YOUR 'BETTER' AT Blue Cross",
+      "jd_text": "FIND YOUR 'BETTER' AT Blue Cross\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout The Role\nMain responsibilities involve creating comprehensive business process maps and process documents to support familiarization journey for new-hire. This role provides a broad exposure in various insurance functions and creates values by improving onboarding experience.\nRoles And Responsibilities\n• Use Visio or other process modelling tools to create clear and comprehensive business process maps and supporting documentation\n• Collaborate with cross-functional teams to gather relevant onboarding contents (e.g. IT, Operations, Management)\n• Design and develop engaging presentations, handbooks and informational documents for new-hires / cross-functional teams’ reference\n• Contribute to the development of checklists, quick reference guides and other tools to enable an effective new-hire onboarding\n• Provide insights and recommendations for improving the overall new hire experience\nMinimum Job Requirements\n• University students major in business, economics, human resources, information systems or related field.\n• Good analytical and problem-solving skills\n• Good communication and interpersonal skills\n• Proficiency in Microsoft Office and Visio\nOthers\n• You are required to obtain the relevant license(s) if your job involves regulated activities\nBuild a career with us as we help our…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -148,7 +148,7 @@
       "summary": "该职位来源于猎聘 工作职责： 我们正在寻找战略实习顾问加入我们团队。 您的职责是了解并调研当下市场热点趋势话题进行企业访谈，调研和数据分析，撰写市场研究报告，了解并挖掘客户的需求定制合适的企业战略方案。 欢迎您加入我们玳久人团队。 职责",
       "jd_text": "该职位来源于猎聘 工作职责： 我们正在寻找战略实习顾问加入我们团队。 您的职责是了解并调研当下市场热点趋势话题进行企业访谈，调研和数据分析，撰写市场研究报告，了解并挖掘客户的需求定制合适的企业战略方案。 欢迎您加入我们玳久人团队。 职责\n1、了解当先市场最新热点和市场趋势，制定研究话题和素材整理\n2、进行市场调研，企业邀约访谈，进行相应的市场分析了解企业所在行业的当前状态 3、了解客户的真实需求，定位企业核心竞争优势，设计问卷调研进行邀约访谈录制工作 4、对访谈内容进行整理和内容输出，设定推广计划，根据不同项目需求转化为落地客户 5、和团队通力合作完成研究报告项目 完成当月KPI\n岗位要求： 1、市场营销，数据分析相关专业优先 2、流利的中英文听说读写能力 3、在全球前10大咨询公司有过相关咨询实习经验优先 4、能够每周工作5个工作日 周一至周五 早九晚六，持续3个月\n5、热爱调研和市场洞察，数据分析工作的 优先考虑 6、注重团队合作精神, 具有创业精神，拥有强大的自我管理能力，自我驱动力\n实习期满，您将获得： 1. 接触核心业务，让您的综合能力快速提升 2. 薪资提成，完成得越多，挣的越多 3. 远程工作，足不出户完成沟通 4. 实习证明1份，增添您的履历 5. 转正机会，真正成为runningtooth大家庭的一员 6. 实习满3个月 获得额外项目奖金\n创始人亲笔推荐信",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -168,7 +168,7 @@
       "summary": "该职位来源于猎聘 西维管理咨询有限公司(Corporate Value Associates)，简称CVA或西维咨询，是一家源自欧洲的全球性战略管理咨询公司，成立于1987年，总部位于英国伦敦。 CVA目前在世界30多个国家开展业务，拥有17家分支机构。CVA早在上个世纪9…",
       "jd_text": "该职位来源于猎聘 西维管理咨询有限公司(Corporate Value Associates)，简称CVA或西维咨询，是一家源自欧洲的全球性战略管理咨询公司，成立于1987年，总部位于英国伦敦。 CVA目前在世界30多个国家开展业务，拥有17家分支机构。CVA早在上个世纪90年代初期就进入了中国市场开展业务，是较早进入国内的全球性管理咨询公司之一，拥有一批深谙本地及国际文化的优秀员工，具备从战略制定至项目实施全程作业经验。 CVA致力于通过严谨的方法论和创造性的思维为企业发掘新的价值机会，应对来自市场和竞争者的挑战，并协助企业实现业务转型；CVA与企业紧密合作为其定制解决方案，帮助企业建立并强化竞争优势，持久有效改善经营业绩。 作为长期人才储备计划之一，CVA与国内外知名学府始终保持紧密联系，为广大在校生提供稳定的实习平台。作为实习生，您将参与不同文化背景、不同行业及地区的极具挑战的咨询项目，尤其是研究金融、汽车、新能源等领域的新兴课题、市场发展、趋势研判等，为客户制定具有创新性并且切实可行的解决方案。若您在实习工作中表现突出，工作时间满足项目考核要求并且在考核中成绩优异。将获得留用机会。 任职资格 教育: 有志于从事管理咨询工作，有上进心追求卓越的学生，在校成绩优异。 分析: 拥有优秀的研究能力、逻辑思考能力和文字表达能力 沟通: 拥有良好的沟通技巧、优秀的人际管理能力和坚定的自信心 经验：有成熟商业头脑、相关工作经验或实习经历者优先 语言: 中英文书面口语表达流畅 实习要求 工作时间：至少4天/周，5天为优 工作地点：上海市（或项目所在地） 实习薪酬：面议，加班餐饮及交通费标准详见公司报销制度 投递邮箱： 请将中英文简历发送至公司招聘邮箱",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -408,7 +408,7 @@
       "summary": "该职位来源于猎聘 职责描述： 1. 协助项目负责人完成对咨询项目的调研、诊断、分析和报告工作； 2. 协助开展记录整理、数据分析、案例分析、报告撰写和汇报沟通等工作； 3. 支持项目团队产出精准并富有价值的高质量报告； 4. 在指导下完成项目相关指定任务。 任职要求： 1.…",
       "jd_text": "该职位来源于猎聘 职责描述： 1. 协助项目负责人完成对咨询项目的调研、诊断、分析和报告工作； 2. 协助开展记录整理、数据分析、案例分析、报告撰写和汇报沟通等工作； 3. 支持项目团队产出精准并富有价值的高质量报告； 4. 在指导下完成项目相关指定任务。 任职要求： 1. 大学本科大二以上，财会、经济、金融、管理等相关专业； 2. 沟通能力强，能够积极和团队成员共同开展工作； 3. 较强的学习能力、逻辑分析能力，熟练操作办公软件； 4. 一定的抗压能力，必要时能够出差； 5. 一周可实习4天即可。 特别说明：实习生可留用，抢先拿offer。",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -728,7 +728,7 @@
       "summary": "该职位来源于猎聘 工作内容： 1) 参与咨询项目的资料搜集、数据分析工作；",
       "jd_text": "该职位来源于猎聘 工作内容： 1) 参与咨询项目的资料搜集、数据分析工作；\n2）参与咨询项目的案例讨论、诊断分析、方案设计工作；\n3）参与咨询项目的培训、分享等工作；\n4） 项目类型：全面质量管理/运营管理/供应链管理/相关; 服务行业：电网、能源等国企为主 职位要求：\n1）硕士研究生在读学生；成绩优异；双碳或esg管理专业优先；\n2）具有良好的快速学习能力、人际沟通能力、公文写作能力；\n3）自带笔记本电脑，熟练运用office ，尤其是PPT /WORD；\n4）每周至少来公司四天及以上；能够实习三个月以上，热爱咨询行业，有转正意愿\n5）表现优异，可以保证转正入职；\n6）有意者，可以先看看科森咨询的官网或者微信公众号（*****\n公司优势：\n1）硕士研究生为主，团队年轻活泼，氛围好；\n2）项目类型多样，能学到很多东西，能力提升很快；\n3）薪资待遇有竞争力，实习期也有丰厚项目奖金；\n4）领导nice，绩效导向，没有办公室政治； 5）表现优异，保证入职转正。",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -772,26 +772,6 @@
       "is_new": false
     },
     {
-      "id": "li:guest:4504983710",
-      "ats": "linkedin",
-      "company": "ZA",
-      "company_cn": "ZA",
-      "track": "投行与银行",
-      "title": "Intern, Wealth Management (Risk&Control)(A205988)",
-      "location": "Hong Kong, Hong Kong SAR",
-      "department": "",
-      "url": "https://hk.linkedin.com/jobs/view/intern-wealth-management-risk-control-a205988-at-za-4504983710",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-24",
-      "score": 99,
-      "summary": "• Post-trade Control: Assist in performing post-trade monitoring to help ensure adherence to internal policies and regulatory standards.",
-      "jd_text": "Responsibilities\n• Post-trade Control: Assist in performing post-trade monitoring to help ensure adherence to internal policies and regulatory standards.\n• Trade Surveillance: Support the trade surveillance of HK/US stocks and cryptocurrencies, including day-to-day monitoring, data collection, and preparing case documentation for review by the team.\n• Governance: Help prepare materials, agendas, and minutes for meetings on compliance, risk, and operational topics.\n• Audit & Compliance Reviews: Assist in tracking follow-up action items from compliance and audit reviews to support their timely completion.\n• Regulatory Research: Conduct research and support gap analysis on new regulatory requirements relevant to the wealth management business.\n• Ad-hoc Support: Provide general administrative and analytical support to the Risk & Control team as required.\nRequirements\n• Currently pursuing a Bachelor's or Master's degree in Finance, Business Administration, Economics, Risk Management, or a related field.\n• Strong interest in risk management, compliance, or the financial services / fintech industry.\n• Good analytical, organisational, and problem-solving skills, with strong attention to detail.\n• Proficient in Microsoft Excel, Word, and PowerPoint.\n• Good written and verbal communication skills.\n• Proficiency in English and Chinese (Cantonese and/or Mandarin) is preferred.\n• A proactive, eager-to-learn attitude and the ability to work well in a fast-paced team environment.\nMandatory Reference Checking Scheme\nMandatory Reference Checking Scheme (MRC Scheme) may be applicable for certain relevant positions. It is a standardised reference-checking arrangement that is designed to support the integrity of \"authorized institutions\" regulated by the Hong Kong Monetary Authority (HKMA)…",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4504946697",
       "ats": "linkedin",
       "company": "AIA",
@@ -807,6 +787,26 @@
       "score": 99,
       "summary": "We are hiring at CHALLENGE District, AIA Hong Kong.",
       "jd_text": "We are hiring at CHALLENGE District, AIA Hong Kong.\nWe are one of the very few that can say this: four times first place in the Super Outstanding District Award (SGDOY) over the past fifteen years, on a team culture built across nearly forty years.\nOur benchmark is MDRT, the Million Dollar Round Table. It is not a title we hand out lightly. It is a standard we train towards, systematically, from day one. That standard is exactly why we select rather than mass-recruit.\nWe Are Recruiting: 2027 Management Trainee (Business Consultant)\nThis is a full-time management-trainee programme designed for 2026 to 2027 graduates who aspire to build a long-term career in the financial industry. You will be trained and mentored by experienced managers, with a clear path to leadership.\nProgramme Structure\n• 3-Month Pre-Employment Internship — Successful candidates will first join as interns for a three-month structured internship\n• Full-Time Conversion upon Graduation — Upon graduation, interns will be officially converted to full-time Management Trainees\nKey Responsibilities\n• Provide comprehensive financial solutions to clients, including risk management, investment planning, wealth management, and retirement planning\n• Conduct needs-based analysis to tailor solutions for high-net-worth individuals and families\n• Build and maintain long-term client relationships\n• Analyze portfolios, financial data, and market trends to generate insights and support advisory decisions\n• Participate in a structured fast-track programme to develop into managerial roles\n• Commit to continuous learning across financial products, planning tools, and client development\nWhat We Offer\nDuring the 3-Month Internship\n• License Support 丨 Guided preparation for two professional certifications\n• Structured Onboardi…",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "is_new": false
+    },
+    {
+      "id": "li:guest:4504983710",
+      "ats": "linkedin",
+      "company": "ZA",
+      "company_cn": "ZA",
+      "track": "投行与银行",
+      "title": "Intern, Wealth Management (Risk&Control)(A205988)",
+      "location": "Hong Kong, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/intern-wealth-management-risk-control-a205988-at-za-4504983710",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-24",
+      "score": 98,
+      "summary": "• Post-trade Control: Assist in performing post-trade monitoring to help ensure adherence to internal policies and regulatory standards.",
+      "jd_text": "Responsibilities\n• Post-trade Control: Assist in performing post-trade monitoring to help ensure adherence to internal policies and regulatory standards.\n• Trade Surveillance: Support the trade surveillance of HK/US stocks and cryptocurrencies, including day-to-day monitoring, data collection, and preparing case documentation for review by the team.\n• Governance: Help prepare materials, agendas, and minutes for meetings on compliance, risk, and operational topics.\n• Audit & Compliance Reviews: Assist in tracking follow-up action items from compliance and audit reviews to support their timely completion.\n• Regulatory Research: Conduct research and support gap analysis on new regulatory requirements relevant to the wealth management business.\n• Ad-hoc Support: Provide general administrative and analytical support to the Risk & Control team as required.\nRequirements\n• Currently pursuing a Bachelor's or Master's degree in Finance, Business Administration, Economics, Risk Management, or a related field.\n• Strong interest in risk management, compliance, or the financial services / fintech industry.\n• Good analytical, organisational, and problem-solving skills, with strong attention to detail.\n• Proficient in Microsoft Excel, Word, and PowerPoint.\n• Good written and verbal communication skills.\n• Proficiency in English and Chinese (Cantonese and/or Mandarin) is preferred.\n• A proactive, eager-to-learn attitude and the ability to work well in a fast-paced team environment.\nMandatory Reference Checking Scheme\nMandatory Reference Checking Scheme (MRC Scheme) may be applicable for certain relevant positions. It is a standardised reference-checking arrangement that is designed to support the integrity of \"authorized institutions\" regulated by the Hong Kong Monetary Authority (HKMA)…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "is_new": false
@@ -885,10 +885,10 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-23",
       "score": 95,
-      "summary": "",
-      "jd_text": "",
+      "summary": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best…",
+      "jd_text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\nJob Description:\nOverview\nThis is a 6-months full-time internship for our Distribution Compensation Team in Finance.\nAs an Intern, you will gain hands-on exposure on agency compensation operations, data analysis, system processes, and business operations of a renowned insurer in Hong Kong.\nStart Date: Early Jan 2027\nEnd Date: End of Jun 2027\nPreferred Candidate\n• Strong interest in business operations, data analytics, finance, or problem-solving\n• Comfortable working with Excel and large sets of data\n• Analytical mindset with strong attention to detail and accuracy\n• Interest in using AI, automation, and digital tools to improve work processes\n• Good communication and interpersonal skills, with a willingness to learn and work collaboratively\nQualifications\n• Year 2 or Year 3 student in Bus…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -908,7 +908,7 @@
       "summary": "As a bolttech intern you will....",
       "jd_text": "Job Description\nAs a bolttech intern you will....\nHave the opportunity to gain on-the-job experience and training, exposure to exciting opportunities including managing your own project. You will be embedded in a team working along side some of our best SMEs. You will also be supported by our intern program which offers a structured learning experience.\nYou will be working with the Group Internal Audit team located in Hong Kong, Singapore, Taiwan and Indonesia.\nYou will have the opportunity to…\n• Explore, design, build and test practical AI agents, automation tools and data driven solutions for Internal Audit, including document review, evidence extraction, control testing and audit reporting.\n• Work alongside experienced auditors, participate in audit assignments, and interact with key business process owners across different functions.\n• Gain practical exposure to internal audit methodologies, risk and control assessments, continuous auditing, and transformation initiatives.\nWhat We Are Looking For…\n• Currently pursuing a degree in Accounting, Finance, Information Systems, Computer Science, Data Analytics or a related discipline.\n• Curious, proactive and self-motivated, with a willingness to learn, experiment with new technologies and explore innovative solutions.\n• Strong interest in AI, automation and emerging technologies. Familiarity with AI agents or automation tools, such as Amazon Kiro, Amazon Quick, Microsoft Power Automate or Microsoft Copilot Studio, would be an advantage but is not required.\n• Comfortable working with data, with experience using Excel, Power BI, SQL or Python for data analysis and visualisation considered an advantage.\n• No prior audit experience is required, but an interest in internal audit, risk management and internal controls is expect…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -948,7 +948,7 @@
       "summary": "The Hong Kong Student Work Placement is a 6-month placement that allows students to apply their academic knowledge in a real-world bankin…",
       "jd_text": "The Hong Kong Student Work Placement is a 6-month placement that allows students to apply their academic knowledge in a real-world banking environment, make meaningful contributions to our teams, and develop the professional and personal skills needed for their future careers.\nProgramme details\n• Placement period: 6 July 2027 – 31 December 2027\n• Duration: 6 months\n• Applications open: 16 December 2026\n• Applications close: 30 April 2027\nWho you are\nWe’re looking for undergraduate students from local or overseas universities, studying any degree or discipline.\nYou could be a great fit if you enjoy working with others, communicate clearly and want to learn through real experience, not just theory. You ask questions, stay open to feedback and like building relationships as you go. You’re curious, proactive and ready to contribute in a professional environment.\nYou don’t need to study finance to belong here. What matters most is your mindset, your willingness to learn and how you work with people.\nWhat you’ll do\nDuring your six-month placement, you’ll work on real HSBC projects and support day-to-day team activity in a live banking environment. You’ll build workplace confidence, develop practical skills and get a clearer view of how a global bank operates.\nDepending on your team, you could support projects, help coordinate tasks, contribute ideas, work with data, prepare materials for stakeholders or help improve how work gets done. Along the way, you’ll learn from experienced colleagues and see how different teams come together to deliver for customers, clients and the wider business.\nFor year 1 and 2 students, this is a chance to explore financial services and experience HSBC early in your academic journey.\nFor penultimate year students, this placement is a valuable step…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -988,7 +988,7 @@
       "summary": "FIND YOUR 'BETTER' AT Blue Cross",
       "jd_text": "FIND YOUR 'BETTER' AT Blue Cross\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout The Role\nCustomer Centricity - This role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey—both directly and indirectly.\nSupport the delivery of digital platform initiatives by conducting research, gathering customer and market insights, and assisting in User Acceptance Testing (UAT), ensuring high-quality digital experiences and contributing to continuous platform enhancement.\nRoles And Responsibilities\n• Research & Analysis\n• Conduct market and competitor research on digital platforms, customer journeys, and emerging trends\n• Gather and synthesize user insights to support platform improvements\n• User Acceptance Testing (UAT) Support\n• Support execution of UAT activities for digital platforms (web/app)\n• Perform functional and user journey testing across platforms\n• Log, track, and follow up on defects with IT and product teams\n• Coordination & Documentation\n• Work closely with product, IT, and business teams to ensure ali…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -1168,7 +1168,7 @@
       "summary": "岗位职责: 1、调研分析国内外数字化转型、金融科技最新发展趋势和应用情况； 2、参与制定和完善公司数字化转型、金融科技战略规划，推动规划落地和复盘更新； 3、参与公司数字化品牌宣传的组织和策划等工作； 4、撰写科技条线发展和科技管理相关的各类报告； 5、参与公司重点领域项目…",
       "jd_text": "职位来源于实习僧。\n岗位职责: 1、调研分析国内外数字化转型、金融科技最新发展趋势和应用情况； 2、参与制定和完善公司数字化转型、金融科技战略规划，推动规划落地和复盘更新； 3、参与公司数字化品牌宣传的组织和策划等工作； 4、撰写科技条线发展和科技管理相关的各类报告； 5、参与公司重点领域项目金融科技规划和建设实施。 任职要求: 1、国内外知名大学硕士优先，金融、经济或计算机相关专业优先； 2、能够保证实习周期4个月以上，每周3-5天； 3、优秀的文字表达能力、沟通能力、逻辑思维和分析能力； 4、工作认真踏实，责任心强，具有良好的团队合作精神和沟通协调能力。\n职位薪资：\n100-200/天\n想要了解更多，可以访问公司官网：https://www.gjzq.com.cn/main/index.html",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -1532,26 +1532,6 @@
       "is_new": false
     },
     {
-      "id": "li:guest:4499855884",
-      "ats": "linkedin",
-      "company": "Allianz Global Investors",
-      "company_cn": "Allianz Global Investors",
-      "track": "买方与资管",
-      "title": "Intern, Anti-Financial Crime Compliance AP - Limited to 8 months",
-      "location": "Hong Kong, Hong Kong SAR",
-      "department": "",
-      "url": "https://hk.linkedin.com/jobs/view/intern-anti-financial-crime-compliance-ap-limited-to-8-months-at-allianz-global-investors-4499855884",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-17",
-      "score": 98,
-      "summary": "Join us now as an Intern in Hong Kong within the Asia Pacific Anti-Financial Crime Compliance team. The team covers 6 jurisdictions inclu…",
-      "jd_text": "Join us now as an Intern in Hong Kong within the Asia Pacific Anti-Financial Crime Compliance team. The team covers 6 jurisdictions including Hong Kong, China, Taiwan, Japan, Singapore and Indonesia. You're expected to work full-time for up to 8 months starting from early Jan 2027.\nWhat You Do\n• Prepare, provide support and coordinate regular monthly/quarterly/board reports\n• Prepare presentation/training materials and compile client statistics\n• Assist in research on Anti-Financial Crime Compliance related regulatory updates, such as AML/CTF, ABC, Sanctions, Fraud and FATCA/CRS\n• Coordinate and participate in projects, such as online Anti-Money Laundering/Know Your Customer (AML/KYC) platform and conduct UAT Testing\n• Assist in Global and Regional Projects\n• Support office administrative tasks such as filing, scheduling meetings and training sessions\n• Other tasks as assigned by the Anti-Financial Crime Compliance AP function\nWhat You Bring\n• University student preferably in Law, Finance or Business\n• Good command of written and spoken English and Mandarin Chinese and able to communicate in a clear, concise and effective manner\n• PC knowledge in Microsoft Office (Word, Excel, Powerpoint)\n• Good communication skills with strong motivation & willing to learn\n• Detail-oriented\n• AI skills: AI and Machine Learning, AI/Data Strategy, Microsoft CoPilot, ChatGPT, Data Intelligence\n• Priority will be given to students who are available to work full-time for 8 months starting from 4 Jan 2027.\nWhat We Offer\n• Balanced work environment: A dynamic office culture that supports flexibility and collaboration.\n• Support for what matters: Mental health and wellbeing programs\n• Investments in your career: Career opportunities within the entire Allianz Group\n• Investments in your skills:…",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "is_new": false
-    },
-    {
       "id": "gh:thirdbridge:5071819101",
       "ats": "greenhouse",
       "company": "Third Bridge",
@@ -1568,6 +1548,26 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nWhy Join Us?\nWe’re offering more than a role — we’re offering a career launchpad . As a Client Services Associate intern, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership, research, and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n•\nLove a fast-paced, target-driven environment\n•\nHave the confidence to pick up the phone and start conversations with anyone\n•\nAre naturally curious, quick to learn, and love to solve complex problems\n•\nBuild rapport fast and think on your feet\n•\nAre resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business — finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you’ll:\n•\nExpert Sourcing : Use our internal database and external directories to identify specialists who match the client’s project requirements.\n•\nCold Calling & Outreach : Proactively reach out to potential e…",
       "first_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "is_new": false
+    },
+    {
+      "id": "li:guest:4499855884",
+      "ats": "linkedin",
+      "company": "Allianz Global Investors",
+      "company_cn": "Allianz Global Investors",
+      "track": "买方与资管",
+      "title": "Intern, Anti-Financial Crime Compliance AP - Limited to 8 months",
+      "location": "Hong Kong, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/intern-anti-financial-crime-compliance-ap-limited-to-8-months-at-allianz-global-investors-4499855884",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-17",
+      "score": 95,
+      "summary": "Join us now as an Intern in Hong Kong within the Asia Pacific Anti-Financial Crime Compliance team. The team covers 6 jurisdictions inclu…",
+      "jd_text": "Join us now as an Intern in Hong Kong within the Asia Pacific Anti-Financial Crime Compliance team. The team covers 6 jurisdictions including Hong Kong, China, Taiwan, Japan, Singapore and Indonesia. You're expected to work full-time for up to 8 months starting from early Jan 2027.\nWhat You Do\n• Prepare, provide support and coordinate regular monthly/quarterly/board reports\n• Prepare presentation/training materials and compile client statistics\n• Assist in research on Anti-Financial Crime Compliance related regulatory updates, such as AML/CTF, ABC, Sanctions, Fraud and FATCA/CRS\n• Coordinate and participate in projects, such as online Anti-Money Laundering/Know Your Customer (AML/KYC) platform and conduct UAT Testing\n• Assist in Global and Regional Projects\n• Support office administrative tasks such as filing, scheduling meetings and training sessions\n• Other tasks as assigned by the Anti-Financial Crime Compliance AP function\nWhat You Bring\n• University student preferably in Law, Finance or Business\n• Good command of written and spoken English and Mandarin Chinese and able to communicate in a clear, concise and effective manner\n• PC knowledge in Microsoft Office (Word, Excel, Powerpoint)\n• Good communication skills with strong motivation & willing to learn\n• Detail-oriented\n• AI skills: AI and Machine Learning, AI/Data Strategy, Microsoft CoPilot, ChatGPT, Data Intelligence\n• Priority will be given to students who are available to work full-time for 8 months starting from 4 Jan 2027.\nWhat We Offer\n• Balanced work environment: A dynamic office culture that supports flexibility and collaboration.\n• Support for what matters: Mental health and wellbeing programs\n• Investments in your career: Career opportunities within the entire Allianz Group\n• Investments in your skills:…",
+      "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "is_new": false
     },
@@ -1808,7 +1808,7 @@
       "summary": "该职位来源于猎聘 工作内容： 1. 收集、整理和分析行业数据、市场趋势和竞争信息； 2. 协助项目团队进行定量和定性分析，支持客户项目的决策； 3. 根据具体项目需求，熟练运用数据可视化工具协助制作项目报告、演示文稿和其他交付物； 4. 参与客户会议，记录会议纪要并跟进后续…",
       "jd_text": "该职位来源于猎聘 工作内容： 1. 收集、整理和分析行业数据、市场趋势和竞争信息； 2. 协助项目团队进行定量和定性分析，支持客户项目的决策； 3. 根据具体项目需求，熟练运用数据可视化工具协助制作项目报告、演示文稿和其他交付物； 4. 参与客户会议，记录会议纪要并跟进后续行动； 5. 协助咨询项目经理完成其他必要的事务性工作。 任职要求： 1. 有战略咨询、管理咨询等相关实习经历者优先； 2. 国内外高校本科或研究生； 3. 具有出色的沟通能力，优秀的中英文听说读写能力； 4. 出色的数据分析能力，熟练使用Excel、PPT、AI等工具（如果你有相关的作品集，欢迎随简历附上）； 5. 有较强的逻辑思维和商业分析能力； 6. 至少保证实习期为3个月以上，每周工作3天以上，因为项目周期一般较长，较短的时间可能无法真正参与到项目中。",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -1988,7 +1988,7 @@
       "summary": "该职位来源于猎聘 岗位职责： 项目支持：在项目经理的指导下，辅助支持IPO行业研究和商业尽调项目，参与蓝皮书、PR稿撰写和日常媒体回复等工作； 信息搜集：辅助搜集行业二手信息和数据，如产业链、商业模式、主要产品、市场份额、主要客群、销量等，能够按照格式及时正确地交付； 访谈…",
       "jd_text": "该职位来源于猎聘 岗位职责： 项目支持：在项目经理的指导下，辅助支持IPO行业研究和商业尽调项目，参与蓝皮书、PR稿撰写和日常媒体回复等工作； 信息搜集：辅助搜集行业二手信息和数据，如产业链、商业模式、主要产品、市场份额、主要客群、销量等，能够按照格式及时正确地交付； 访谈笔录：在明确访谈目标的前提下，整理记录专家访谈信息； 报告撰写：根据相关数据和信息辅助撰写全英文行业研究报告。 岗位要求： 本科或以上学历在读学生 热爱新兴行业，对互联网和高科技行业有浓厚兴趣 有相关咨询或行业研究实习经验优先 优秀的逻辑思维能力和数理分析技巧，有商业意识和理念 Office技能熟练，能够用商务风格画PPT 流利的英语听说读写能力 实习期至少三个月，每周至少3天 实习到岗要求 期望线下实习 该岗位长期招聘，咨询部实习生有转正机会 期望最短三个月的实习，每周可以保证至少出勤三天 加入灼识，你将获得： 行业视野：你将聚焦和关注行业热点，深入了解资本市场的运作和投融资流程，和世界的金融机构对接合作，积累研究经验，拓宽行业视野\n深度研究：你将有机会亲身学习和实践深度行业研究的方法论，深入挖掘行业推动因素以及加深对每个行业的理解 名校阵容：你将与最聪明的人一起共事。我们的团队成员来自国内外的优秀学府，如牛津大学、剑桥大学、康奈尔大学、加州大学洛杉矶分校、伦敦政经、帝国理工、北京大学、清华大学、上海交通大学、复旦大学、上海财经大学等。本科占比30%，研究生及以上占比70%。 转正机会：当你的实习累计满40个工作日，即可有机会申请转正，正式成为CIC灼识行业研究顾问团队中的一员",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -2008,7 +2008,7 @@
       "summary": "WeLab, a leading pan-Asian fintech platform, operates two digital banks (WeLab Bank and Bank Saqu) as well as multiple online financial s…",
       "jd_text": "WeLab, a leading pan-Asian fintech platform, operates two digital banks (WeLab Bank and Bank Saqu) as well as multiple online financial services in Hong Kong, Mainland China, and Indonesia, with over 70 million individual users and over 700 enterprise customers. WeLab uses game-changing technology to help users access credit, save money, and enjoy their financial journey.\nAt WeLab, we always put our people first. Embarking on a career with WeLab means being part of the driving force to make financial services accessible for everyone. In our flat and agile organization, you will get all the opportunities to make real impacts and deliver change. Most importantly, while you achieve greatness, we will ensure you have an amazing experience at WeLab!\nOur team is energetic and passionate who can deliver and execute, and we are looking for intellectually curious, open-minded, and smart-working individuals who are just as passionate as we are about making financial services enjoyable.\nJoin us to build a better financial future for everyone!\nAbout You\n• You're a go-getter with mad juggling skills (or multiple hats) who can thrive in a fast-paced, agile environment\n• You enjoy doing purpose-led and meaningful work\n• You have a strong thirst for knowledge and are driven to find solutions that don't exist yet\n• You are comfortable with ambiguity and extremely resourceful (in your past life, you could've been a detective)\n• You always find a way to get things done without sacrificing the quality of your work, integrity, and values\n• No task is off limits for you\n• You are humble and prioritize the success of the team over your own with an eagerness to help those around you\n• You don't shy away from challenges and can bounce back from setbacks\nWhat you’ll do and what success looks lik…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -2408,7 +2408,7 @@
       "summary": "一、工作职责 1. AI商业战略与行业洞察：聚焦新能源与AI赛道，结合AI技术发展趋势，开展系统性行业调研及多维度数据分析，精准研判国内外市场走势、竞争格局及AI商业落地契机，为AI商业战略制定、业务布局与产品迭代升级提供切实可行的策略支撑； 2. AI业务场景与价值梳理：…",
       "jd_text": "职位来源于实习僧。\n一、工作职责 1. AI商业战略与行业洞察：聚焦新能源与AI赛道，结合AI技术发展趋势，开展系统性行业调研及多维度数据分析，精准研判国内外市场走势、竞争格局及AI商业落地契机，为AI商业战略制定、业务布局与产品迭代升级提供切实可行的策略支撑； 2. AI业务场景与价值梳理：统筹内外部需求，结合AI商业战略导向，运用专业研究方法与工具，以客户需求和市场痛点为核心，协助团队梳理新能源领域AI赋能核心业务场景，明确场景落地的优先级、实施路径及商业价值转化方向； 3. AI商业价值赋能支持：深度参与能源、电力行业客户的数智化转型战略规划及蓝图设计，结合AI商业战略，精准挖掘客户在数智化升级与AI技术应用过程中的核心需求、关键突破点及商业价值增长点； 4. AI战略宣发协同支持：紧密配合亚太区域及国内产品研发进度与市场推广部署，联动产品团队，围绕AI商业战略及产品价值，完成行业洞察报告的撰写、优化工作，协同输出各类对外宣发素材。 二、任职要求 1. 专业不限，具备良好的英语听说读写能力者优先考虑； 2. 具备咨询公司相关实习经历，熟悉咨询行业运作模式及行业研究方法，具备扎实的专业基础； 3. 逻辑清晰、思路缜密，熟练掌握PPT制作与Excel数据处理技能，能高效完成数据呈现与报告输出； 4. 拥有出色的书面报告撰写能力、口头演讲表达能力及跨团队沟通协调能力，能高效完成工作对接与成果输出； 5. 对新能源、电力、人工智能等领域有一定了解，具备AI商业战略相关认知或兴趣，能快速理解AI技术的商业应用场景者优先； 6. 每周出勤3天及以上，连续实习不少于3个月，能稳定投入工作；工作态度积极端正，愿意主动学习、踏实务实，为人诚实可靠，具备良好的职业素养； 7. 工作地点为上海，需现场到岗办公。\n职位薪资：\n120-150/天\n想要了解更多，可以访问公司官网：https://www.envision-group.com/cn/",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
