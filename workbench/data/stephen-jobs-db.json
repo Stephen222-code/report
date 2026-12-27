@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-27 11:01",
+  "updated_at": "2026-12-27 12:31",
   "run_date": "2026-12-27",
   "stats": {
-    "total": 124,
-    "new_today": 93,
-    "with_jd": 94,
+    "total": 126,
+    "new_today": 96,
+    "with_jd": 103,
     "stale_dropped": 0,
     "by_track": {
-      "消费与大厂商科": 60,
-      "咨询与四大": 13,
-      "买方与资管": 32,
+      "咨询与四大": 14,
+      "消费与大厂商科": 62,
+      "买方与资管": 31,
       "投行与银行": 18,
       "金融数据与支付": 1
     },
     "by_stage": {
-      "实习/PTA": 80,
+      "实习/PTA": 82,
       "2027暑期": 35,
       "校招/应届": 7,
       "2026暑期/秋招": 2
     },
     "by_region": {
-      "内地": 47,
+      "内地": 49,
       "香港": 77
     },
     "by_ats": {
-      "linkedin": 75,
+      "linkedin": 78,
       "meituan": 15,
-      "workday": 21,
+      "workday": 20,
       "greenhouse": 13
     },
     "boards_ok": [
@@ -44,7 +44,6 @@
       "gh:okx",
       "gh:point72",
       "gh:stripe",
-      "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
       "wd:aia",
@@ -66,11 +65,32 @@
       "wd:wellington"
     ],
     "boards_failed": [
+      "gh:thirdbridge",
       "wd:mastercard",
       "wd:paypal"
     ]
   },
   "items": [
+    {
+      "id": "li:guest:4504727186",
+      "ats": "linkedin",
+      "company": "上海德予企业管理咨询有限公司",
+      "company_cn": "上海德予企业管理咨询有限公司",
+      "track": "咨询与四大",
+      "title": "Intern, Strategy and Communications Advisory - Shanghai",
+      "location": "Shanghai, Shanghai, China",
+      "department": "",
+      "url": "https://cn.linkedin.com/jobs/view/intern-strategy-and-communications-advisory-shanghai-at-%E4%B8%8A%E6%B5%B7%E5%BE%B7%E4%BA%88%E4%BC%81%E4%B8%9A%E7%AE%A1%E7%90%86%E5%92%A8%E8%AF%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4504727186",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-27",
+      "score": 99,
+      "summary": "该职位来源于猎聘 Teneo is the global CEO advisory firm. Working exclusively with the CEOs and senior executives of the world’s renowned companies…",
+      "jd_text": "该职位来源于猎聘 Teneo is the global CEO advisory firm. Working exclusively with the CEOs and senior executives of the world’s renowned companies, Teneo provides strategic counsel across their full range of key objectives and issues. Teneo’s clients include a significant number of the Fortune 100 and FTSE 100, as well as other corporations, financial institutions, and organizations. Integrating the disciplines of strategic communications, investor relations, restructuring, management consulting, physical & cyber risk, financial advisory, corporate governance advisory, ESG, DE&I, political & policy risk, and talent advisory, Teneo solves for the most complex business challenges and opportunities.\nAs we continue to grow our operations in Asia-Pacific, we are looking for a high caliber candidate to join our dynamic and professional Strategy and Communications Advisory team as a Consultant in Shanghai. This is a unique opportunity for a driven, self-motivated candidate to develop a successful career in a dynamic, growing international advisory company. Responsibilities:\n• Day-to-day coordination and management of client strategy and communications;\n• Monitoring and collating targeted industry intelligence, including media and analyst coverage;\n• Supporting client leads with research and preparation of strategy and briefing materials;\n• Supporting in the development of client deliverables including communications strategies, key messaging, Q&A documents, presentations and speeches;\n• Establishment of comprehensive understanding of Teneo’s full breadth of offerings and ongoing development as ‘subject matter expert’ in critical areas;\n• Develop market and policy analysis as well as research report development\n• Supporting the team to identify business growth opportunities;\n• Building…",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
     {
       "id": "li:guest:4504720525",
       "ats": "linkedin",
@@ -347,6 +367,26 @@
       "score": 96,
       "summary": "该职位来源于猎聘 公司名称：华势资本 职位名称：投资银行-实习生 工作地点：上海浦东-金桥中心 工作类型：实习生 岗位职责： 1、协助投融资项目的尽职调查、项目评估、方案设计等工作；",
       "jd_text": "该职位来源于猎聘 公司名称：华势资本 职位名称：投资银行-实习生 工作地点：上海浦东-金桥中心 工作类型：实习生 岗位职责： 1、协助投融资项目的尽职调查、项目评估、方案设计等工作；\n2、协助项目信息收集、资料准备和其他协调支持工作；\n3、协助开展行业研究、估值模型研究等工作； 4、其他交代的相关事宜。\n岗位要求： 1、2024/2025届毕业生，硕士，沟通社交能力强； 2、微电子、新能源新材料、市场营销、经济金融类相关专业背景优先； 3、具备证券、投资银行、股权投资机构、会计/律师事务所等金融机构实习经验者优先； 4、工作积极主动，认真负责，具有较强的快速学习能力、逻辑分析能力和沟通表达能力；\n5、具备良好的团队协作精神和较强的抗压能力；\n6、可尽快到岗，每周4天及以上，至少持续3个月以上。 您将收获： 1、中国TOP10的投资银行的实习经历； 2、20年产业实战经验的导师亲自指导； 3、与优秀创业者和企业家、投资精英面对面交流的机会；快速个人认知 4、实习证明； 5、实习补贴； 6、项目奖金（参与项目者）； 7、正式工作机会（表现优异者）。 有意向者请联系： 1、电话号码/微信同号： 2、电子邮件地址：",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
+      "id": "li:guest:4504713863",
+      "ats": "linkedin",
+      "company": "北京锐思达咨询有限公司",
+      "company_cn": "北京锐思达咨询有限公司",
+      "track": "消费与大厂商科",
+      "title": "咨询实习生",
+      "location": "Shanghai, Shanghai, China",
+      "department": "",
+      "url": "https://cn.linkedin.com/jobs/view/%E5%92%A8%E8%AF%A2%E5%AE%9E%E4%B9%A0%E7%94%9F-at-%E5%8C%97%E4%BA%AC%E9%94%90%E6%80%9D%E8%BE%BE%E5%92%A8%E8%AF%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4504713863",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-27",
+      "score": 96,
+      "summary": "该职位来源于猎聘 职责描述： 1. 协助项目负责人完成对咨询项目的调研、诊断、分析和报告工作； 2. 协助开展记录整理、数据分析、案例分析、报告撰写和汇报沟通等工作； 3. 支持项目团队产出精准并富有价值的高质量报告； 4. 在指导下完成项目相关指定任务。 任职要求： 1.…",
+      "jd_text": "该职位来源于猎聘 职责描述： 1. 协助项目负责人完成对咨询项目的调研、诊断、分析和报告工作； 2. 协助开展记录整理、数据分析、案例分析、报告撰写和汇报沟通等工作； 3. 支持项目团队产出精准并富有价值的高质量报告； 4. 在指导下完成项目相关指定任务。 任职要求： 1. 大学本科大二以上，财会、经济、金融、管理等相关专业； 2. 沟通能力强，能够积极和团队成员共同开展工作； 3. 较强的学习能力、逻辑分析能力，熟练操作办公软件； 4. 一定的抗压能力，必要时能够出差； 5. 一周可实习4天即可。 特别说明：实习生可留用，抢先拿offer。",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -812,6 +852,26 @@
       "is_new": true
     },
     {
+      "id": "li:guest:4488684771",
+      "ats": "linkedin",
+      "company": "Sunlife",
+      "company_cn": "Sunlife",
+      "track": "消费与大厂商科",
+      "title": "Finance Intern (Accounting)",
+      "location": "Kowloon, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/finance-intern-accounting-at-sunlife-4488684771",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-23",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
       "id": "li:guest:4503198135",
       "ats": "linkedin",
       "company": "bolttech",
@@ -845,8 +905,8 @@
       "stage": "2027暑期",
       "updated_at": "2026-12-22",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Shape your legendary journey at Louis Vuitton and become the House’s next retail leader with the HORIZONS graduate program!",
+      "jd_text": "About The Job\nShape your legendary journey at Louis Vuitton and become the House’s next retail leader with the HORIZONS graduate program!\nHORIZONS is Louis Vuitton’s pathway to leadership. Over 24 months, this rotational program—offered in Retail edition in North Asia—takes graduates to the heart of the House: new teams, new places, new responsibilities. Because excellence is part of our values, we help you grow into it: a development path built around each graduate, senior leadership mentoring, exclusive learning experiences and a global HORIZONS talent community.\nJob responsibilities\nHORIZONS RETAIL PROGRAM:\nDive into the core of our retail business. Through rotations across diverse teams and locations, you will build cross-functional expertise, strengthen your collaboration and networking skills, and discover how your work travels far beyond your team. By the end of the program, you will be ready to become a Team Manager at a retail store, and you will have grown along the way.\n360° VIEW OF RETAIL:\nIf selected, you will join our teams as a Management Trainee and complete several rotational assignments during the 24-month program:\nStage 1 | Retail & Client Discovery (6 months)\n• Work as Client Advisor - Learn in store the foundations of our success: the art of relationship with clients, team coordination and retail operations.\nStage 2 | Business Exposure (3 – 4 months) & Special Assignment (2 - 3 months)\n• Act as an Office Support - Based in the office, collaborate with cross-functional teams to understand how business functions support retail, contributing to impactful projects that see how every part of the House moves as one.\n• Special Assignment - Step into a targeted retail project assignment to apply office insights to store operations, test strategic initiative…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1505,8 +1565,8 @@
       "stage": "2027暑期",
       "updated_at": "2026-12-16",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "This is an exciting opportunity to join Challenge Elites Company Limited-AIA as a Wealth Management Internship(2026). We are seeking pass…",
+      "jd_text": "About the role\nThis is an exciting opportunity to join Challenge Elites Company Limited-AIA as a Wealth Management Internship(2026). We are seeking passionate individuals to embark on a rewarding career in financial planning and wealth management. This is a full-time position based in Causeway Bay Wan Chai District.\nWhat you'll be doing\n• Assist in providing high-quality financial planning and wealth management services to our diverse client base\n• Gain exposure to various aspects of the financial planning process, including investment analysis, portfolio management, and client relationship management\n• Participate in training programs and workshops to develop your knowledge and skills in the industry\n• Collaborate with experienced financial advisors to learn best practices and gain practical experience\n• Contribute to the ongoing development and improvement of our wealth management processes and procedures\nWhat we're looking for\n• Strong interest in financial planning and wealth management\n• Excellent communication and interpersonal skills\n• Analytical and problem-solving abilities\n• Commitment to providing exceptional client service\n• Willingness to learn and continuously develop your skills\n• Local applicants welcomed along with those holding IANG/TTPS/QMAS/dependent visas\nWhat we offer\nAt Challenge Elites Company Limited-AIA, we are dedicated to supporting our employees' growth and development. We offer a range of benefits, including:\n- Comprehensive training and mentorship program\n- Opportunities for career advancement and specialisation\n- Flexible work arrangements and work-life balance initiatives\n- Health and wellness programs to support your well-being\n- IIQE Papers 1,3 licensing training, with full coverage\nAbout us\nChallenge Elites Company Limited-AIA is a le…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1645,8 +1705,8 @@
       "stage": "校招/应届",
       "updated_at": "2026-12-14",
       "score": 91,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Management Trainee Programme of Dah Sing Financial Group",
+      "jd_text": "Management Trainee Programme of Dah Sing Financial Group\nShape and Create Your Future\nThe Dah Sing Group is a leading financial services group in Hong Kong offering banking, insurance, financial and other related services through its growing network of over 70 branches in Hong Kong, Macau and Mainland China.\nOur currency is caring, teamwork and progressiveness. We accept that everyone is unique and different in talent, but alike in the capacity for growth. Our task is to shape a culture that creates a sense of pride in achieving something beyond just a job, and an environment where you can be your true and authentic self, like at home.\nJoin us as a Management Trainee\nOur Management Trainee Programme is an 18-month comprehensive programme comprising classroom training, e-learning, job rotations & attachments, project assignments and on-the-job training. This wide spectrum of training, together with the support from dedicated mentors, enables young graduates to develop at personal and professional level and become the future leaders of the Group.\nWe offer Professional Opportunity in the following functions:\n• Corporate Banking\n• Retail Banking\n• Treasury & Global Markets\n• Wealth Management\n• Insurance\n• Group Risk\n• Human Resources\n• Information Technology\n• Internal Audit\n• Operations\nOur Offer\nAs a Dah Sing Management Trainee, you will be offered a competitive compensation package including but not limited to:\n• Competitive salary\n• Discretionary bonus\n• Flexi-medical scheme\n• Group life and personal accident insurance\n• Top-up MPF scheme\n• Staff housing loan with preferential interest rate\n• Education sponsorship and award for attainment of professional qualification\nOur Requirements\nIf you are ready to take up new challenges and possess the following qualifications a…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1725,8 +1785,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-11",
       "score": 95,
-      "summary": "",
-      "jd_text": "",
+      "summary": "WeLab, a leading pan-Asian fintech platform, operates two digital banks (WeLab Bank and Bank Saqu) as well as multiple online financial s…",
+      "jd_text": "WeLab, a leading pan-Asian fintech platform, operates two digital banks (WeLab Bank and Bank Saqu) as well as multiple online financial services in Hong Kong, Mainland China, and Indonesia, with over 70 million individual users and over 700 enterprise customers. WeLab uses game-changing technology to help users access credit, save money, and enjoy their financial journey.\nAt WeLab, we always put our people first. Embarking on a career with WeLab means being part of the driving force to make financial services accessible for everyone. In our flat and agile organization, you will get all the opportunities to make real impacts and deliver change. Most importantly, while you achieve greatness, we will ensure you have an amazing experience at WeLab!\nOur team is energetic and passionate who can deliver and execute, and we are looking for intellectually curious, open-minded, and smart-working individuals who are just as passionate as we are about making financial services enjoyable.\nJoin us to build a better financial future for everyone!\nAbout You\n• You're a go-getter with mad juggling skills (or multiple hats) who can thrive in a fast-paced, agile environment\n• You enjoy doing purpose-led and meaningful work\n• You have a strong thirst for knowledge and are driven to find solutions that don't exist yet\n• You are comfortable with ambiguity and extremely resourceful (in your past life, you could've been a detective)\n• You always find a way to get things done without sacrificing the quality of your work, integrity, and values\n• No task is off limits for you\n• You are humble and prioritize the success of the team over your own with an eagerness to help those around you\n• You don't shy away from challenges and can bounce back from setbacks\nWhat you’ll do and what success looks lik…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1745,8 +1805,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-11",
       "score": 93,
-      "summary": "",
-      "jd_text": "",
+      "summary": "该职位来源于猎聘 复星医药集团总部 — 并购投资实习生 【岗位职责】",
+      "jd_text": "该职位来源于猎聘 复星医药集团总部 — 并购投资实习生 【岗位职责】\n• 并购项目执行支持：参与对集团发展具有战略性意义的收并购项目全流程工作，包括但不限于项目筛选、立项、尽职调查、交易结构设计及投后整合等环节； 2.行业与赛道研究：协助团队完成生物医药细分赛道深度研究，追踪全球医药行业热门趋势（如创新药、医疗器械等），撰写行业分析报告； 3.公司基本面与估值分析：对标的企业进行基本面分析，包括财务数据梳理、商业模式评估、核心竞争力判断，协助搭建财务模型和估值模型（DCF、可比公司分析等）； 4.尽职调查参与：参与项目调研、行业专家访谈（KOL访谈）、标的企业管理层访谈，整理项目尽职调查资料，协助撰写尽调报告和投资分析报告； 5.投后管理与战略协同：协助投后管理相关工作，对接集团内各事业部及成员企业，挖掘产业协同机会，推进创新药引进、战略合作等项目落地； 6.其他工作：完成带教老师交办的其他任务，包括会议纪要整理、项目资料归档、中英文翻译等。 【任职要求】\n• 药学、医学、生物等医药相关专业硕士及以上学历（若有商科、法律、财务、金融等第二专业可优先考虑）； 2. 有基金公司、咨询公司、证券行业研究实习背景者优先； 有医药行业投资并购相关经验者优先考虑； 3. 需要PPT制作能力突出 4. 每周至少3天出勤，可实习3个月及以上。",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1785,8 +1845,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-11",
       "score": 90,
-      "summary": "",
-      "jd_text": "",
+      "summary": "\"岗位职责： 1.日常运营：协助负责网约车业务线上运营，日常数据跟进、漏斗数据分析、异常数据洞察、产品功能监测 2.数据分析：跟踪和监控重点业务数据，挖掘渠道增长问题，为提升订单/用户/司机规模等提供业务洞察 3.竞品调研：协助扫描竞品的供需营销、定价、产品功能等全方位维度…",
+      "jd_text": "职位来源于实习僧。\n\"岗位职责： 1.日常运营：协助负责网约车业务线上运营，日常数据跟进、漏斗数据分析、异常数据洞察、产品功能监测 2.数据分析：跟踪和监控重点业务数据，挖掘渠道增长问题，为提升订单/用户/司机规模等提供业务洞察 3.竞品调研：协助扫描竞品的供需营销、定价、产品功能等全方位维度信息，定期整理输出关键情报； 4.其他日常工作处理：如AI提效、方案、报表、复盘数据输出等 任职资格： 1.研究生在读，统计学或数据分析相关专业优先; 2.有运营经验、出行行业或互联网行业实习经验优先; 3.熟练使用Excel进行数据处理，了解SQL语言优先； 4.具有较强的学习能力、洞察能力、数据分析能力沟通表达能力; 5.能够实习6个月以上，有强烈的责任心，逻辑性强，自我驱动、结果导向。\"\n职位薪资：\n200-250/天\n想要了解更多，可以访问公司官网：https://join.huolala.cn/",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1832,6 +1892,26 @@
       "is_new": true
     },
     {
+      "id": "wd:aia:JR-72389",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Actuarial Intern",
+      "location": "Shanghai Hongkou, CN - AIA Group Office",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-10",
+      "score": 93,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
       "id": "li:guest:4497996245",
       "ats": "linkedin",
       "company": "Loro Piana",
@@ -1845,8 +1925,8 @@
       "stage": "2027暑期",
       "updated_at": "2026-12-09",
       "score": 98,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Loro Piana is an Italian luxury Maison founded in 1924, known for creating the finest quality textiles, ready-to-wear collections, access…",
+      "jd_text": "Position\nLoro Piana is an Italian luxury Maison founded in 1924, known for creating the finest quality textiles, ready-to-wear collections, accessories, and bespoke garments. Our dedication to exceptional craftsmanship and use of the world’s finest raw materials positions us a leader in the luxury industry. As an iconic Maison within the LVMH group, we uphold a strong commitment to unparalleled quality and excellence.\nOur Quest for Excellence\nExcellence threads through everything we do. It’s at the heart of our values. It’s our shared obsession with details that defines the Loro Piana uniqueness, allowing us to deliver tailor-made experiences beyond the imaginable.\nIt takes expertise to preserve our Made in Italy savoir-faire. Every one of us plays a part in our integrated value chain that ultimately contributes to defining tomorrow’s luxury.\nThe Loro Piana DNA is rooted in heritage — it forms the foundation for our ambition. For over 100 years, we’ve drawn on both time-honored traditions and state-of-the-art technology to set us apart.\nEach day brings opportunities to leverage our legacy while pioneering the future — both personally and for the Maison.\nRegardless of your role, we empower you to elevate your mastery, innovate, and deliver your best.\nAbout This Role\nWe’re looking for an emerging leader to join the Avenue Retail Acceleration Program 2027 in Asia Pacific.\nAvenue is a customized 18-month journey that prepares early-career talent for a Team Manager role in one of our flagship or strategic stores.\nWhat the program gives you:\n• Hands-on experience across various missions: selling floor, Retail Operations, CRM & Client Development, and Visual Merchandising.\n• Mentorship and coaching. A senior leader mentors you, and functional experts guide you through each rot…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -1912,26 +1992,6 @@
       "is_new": true
     },
     {
-      "id": "wd:aia:JR-72389",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Actuarial Intern",
-      "location": "Shanghai Hongkou, CN - AIA Group Office",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-09",
-      "score": 93,
-      "summary": "Build a healthier and more sustainable future for everyone.",
-      "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nBuild hands-on actuarial modelling skills by supporting the modelling team with Prophet model updates, testing, data checks and analysis. Work under the guidance of experienced team members to support LBUs and learn how model changes are documented and reviewed.\nRoles and Responsibilities:\n• Actuarial Model Development & Data Management\n• • Run model tests, compare results and document findings for review.\n• Work with the other internal teams to understand the business requirements behind model changes.\n• Assist with updates to Prophet models under supervision and follow the team’s model controls.\n• Support actuarial projects by preparing data and running analyses to assess financial impacts.\n• Help prepare and validate actuarial data for financial analysis and reporting.\n• Digital Tools & Process Improvement\n• • Help test digital tools and identify ways to simplify recurring modelling tasks.\n• Use Excel and other team tools to analyse data and summarise findings for review. • Additional Responsibilities\n• • Support other actuarial projects and tasks as assigned by the supervisor.\n• Track assigned tasks against agreed deadlines and flag issues early.\n• Use feedback from team members and internal stakeholders to improve your work.\n• Participate in team check-ins to discuss prioritie…",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "is_new": true
-    },
-    {
       "id": "li:guest:4500237635",
       "ats": "linkedin",
       "company": "昆明霸王茶姬餐饮管理有限公司",
@@ -1965,8 +2025,8 @@
       "stage": "2026暑期/秋招",
       "updated_at": "2026-12-09",
       "score": 92,
-      "summary": "",
-      "jd_text": "",
+      "summary": "✨我們正在招募和培養年輕人才✨歡迎各領域人才加入！✨",
+      "jd_text": "我們正在招聘！📢\n✨我們正在招募和培養年輕人才✨歡迎各領域人才加入！✨\n職位：\n- 財富管理顧問\n- 財務規劃管理培訓生\n- 實習生\n通过进行财务需求分析来评估客户的财务状况\n-分析并提供多方面金融服务规划\n-为香港和中国市场的客户提供全面的财富管理服务，包括：\n1.风险管理\n2.退休计划\n3.资产配置\n4.遗产规划\n-与客户建立密切的业务关系，并审查他们的金融投资组合\n-建立和管理财务规划团队\n实习课程包括：销售技巧、投资工具专业知识和投资工具简介建立个人网络\n我们在寻找：\n-所有学科的学位持有者（考虑应届毕业生）\n-成熟、上进、勤奋、乐于学习\n-精力充沛、热情外向\n-良好的人际关系和沟通能力\n-广东话或普通话流利，英语流利\n-有银行业工作经验者优先\n-欢迎有金融/旅游和酒店/的经验要求（实习）：精力充沛、外向的个人，勤奋，积极主动，大学生或硕士生（欢迎IANG）\n我们提供：\n-预期薪资：10-30k\n-专业培训和导师计划（如何成为MDRT合格者的岗前和在职培训）\n-通往管理层的卓越职业道路\n-月津贴+诱人的佣金套餐+年终奖+综合福利\n﻿\nAssess the financial situation of clients through financial needs analysis\n- Analyse and provide multi-faceted financial service planning\n- Offer comprehensive wealth management services for clients in Hong Kong and China, including:\n1. Risk management\n2. Retirement planning\n3. Asset allocation\n4. Estate planning - Build close business relationships with clients and review their financial investment portfolios\n- Establish and manage financial planning teams Internship programme includes: sales skills, investment tool expertise and investment tool introduction, building personal network\nWe are looking for:\n- Degree holders from all disciplines (fresh graduates also considered)\n- Mature, ambitious, hardworking, eager to learn\n- Energetic and outgoing - Good interpersonal and communication skills\n- Fluent in Cantonese or Mandarin and English\n- Prior banking experience preferred\n- Experience in finance/tourism and hospitality welcomed (internship requirement): energetic, outgoing individuals, hardworking, proactive, university or master students (IANG welcome)\nWe offer:\n- Expected annual salary: HKD 10-30k\n- Professional training and mentoring programme (pre-job and on-the-job training to become MDRT qualified)\n- Excellent career path to management\n- Monthly allowance + attractive commission package + yea…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
@@ -2012,26 +2072,6 @@
       "is_new": true
     },
     {
-      "id": "wd:sunlife:JR00129434-1",
-      "ats": "workday",
-      "company": "Sun Life",
-      "company_cn": "永明金融",
-      "track": "买方与资管",
-      "title": "Finance Intern (Accounting)",
-      "location": "Hunghom, Kowloon, Hong Kong",
-      "department": "",
-      "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Hunghom-Kowloon-Hong-Kong/Finance-Intern--Distribution-Compensation-Team-_JR00129434-1",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-08",
-      "score": 95,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "is_new": false
-    },
-    {
       "id": "wd:aia:JR-72388",
       "ats": "workday",
       "company": "AIA",
@@ -2050,6 +2090,26 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-27",
       "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72387-1",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "International HNW Business Development, Principal",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Principal_JR-72387-1",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-08",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "is_new": true
     },
     {
       "id": "wd:aia:JR-72386",
@@ -2130,26 +2190,6 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-27",
       "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72387",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "International HNW Business Development, Principal",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Principal_JR-72387-1",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-07",
-      "score": 95,
-      "summary": "Create connections that move people and business forward.",
-      "jd_text": "Create connections that move people and business forward.\nAt AIA, your customer insight, commercial expertise and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and turn insight into engaging experiences, trusted relationships and sustainable growth for our customers and communities.\nJoin us to shape how people engage with health, wellbeing and protection, grow through new experiences and extend your impact across Asia.\nAbout the Role\nReporting to the Director/ Associate Director of International HNW Business Development, drive new business growth within the International HNW segment by originating opportunities, deepening priority broker relationships and converting the sales pipeline into measurable premium and value growth across Hong Kong, Singapore and other priority markets.\nManage assigned distribution partner relationships and support the regional broker-support operating model, including partner performance and economics, onboarding, special quotations, sales enablement, communications, campaigns and training. Coordinate closely with other functions in International HNW to deliver agreed commercial, customer and governance outcomes.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey - both directly and indirectly.\nRoles and Responsibil…",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "is_new": true
     },
     {
       "id": "li:guest:4249138954",
@@ -2525,8 +2565,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-11-27",
       "score": 92,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Bowtie’s mission is to make insurance good again and our vision is to build a category-defining health insurance company.",
+      "jd_text": "Role Summary\nBowtie’s mission is to make insurance good again and our vision is to build a category-defining health insurance company.\nAs a young and fast-growing company, grooming and learning from the next generation is always our priority. We are looking for interns to join us throughout the year - as a Bowtie intern, you will be treated and work like the rest of the team (no fetching coffee duties), and gain experience in substantive marketing or growth projects.\nWe also offer return offers for high achievers who share our values!\nAbout The Role\nYou will be working closely with us to gain some hands-on experience and deliver some projects/campaigns to pave the way for your career in accounting and finance:\nKey Responsibilities:\n• Assist the accounting and finance team with day-to-day tasks, including data entry, account reconciliation, petty cash handling, policy management system updates, and invoice processing\n• Support the preparation of financial statements, management reports, and presentations\n• Assist in the preparation of budgets, forecasts, and variance analysis\n• Participate in month-end and year-end closing processes\n• Assist with the management of accounts payable and receivable\n• Assist with ad hoc projects and tasks as assigned by the accounting and finance team\nInternship Duration:\nPart-time: At least 3 days per week\nAbout You\nYou are/have:\n• Currently pursuing a degree in accounting, finance, or a related field\n• Strong analytical and problem-solving skills\n• Proficiency in Microsoft Office, particularly Excel\n• Excellent communication and interpersonal skills\n• Ability to work independently and as part of a team\n• Attention to detail and accuracy in all work\nWe Offer\nApart from a great learning experience, we also offer:\n• Return offer opportunity\n•…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": true
