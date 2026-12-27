@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 07:20",
+  "updated_at": "2026-12-28 07:30",
   "run_date": "2026-12-28",
   "stats": {
     "total": 118,
@@ -49,26 +49,25 @@
       "sr:NielsenIQ",
       "wd:aia",
       "wd:barclays",
-      "wd:citi",
-      "wd:fti",
-      "wd:lseg",
-      "wd:manulife",
-      "wd:ms",
-      "wd:pwc",
-      "wd:spglobal",
-      "wd:sunlife",
-      "wd:wellington"
-    ],
-    "boards_failed": [
       "wd:blackrock",
       "wd:blackstone",
       "wd:bofa",
+      "wd:citi",
       "wd:fidelity",
+      "wd:fti",
+      "wd:lseg",
+      "wd:manulife",
       "wd:mastercard",
+      "wd:ms",
       "wd:paypal",
       "wd:pg",
-      "wd:statestreet"
-    ]
+      "wd:pwc",
+      "wd:spglobal",
+      "wd:statestreet",
+      "wd:sunlife",
+      "wd:wellington"
+    ],
+    "boards_failed": []
   },
   "items": [
     {
@@ -1952,6 +1951,26 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72389",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Actuarial Intern",
+      "location": "Shanghai Hongkou, CN - AIA Group Office",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-10",
+      "score": 93,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4497996245",
       "ats": "linkedin",
       "company": "Loro Piana",
@@ -2029,26 +2048,6 @@
       "jd_text": "As an Investment & ALM Intern, you will support the Investment & ALM team in portfolio monitoring, market research, reporting, and data analysis.\nThis role provides valuable exposure to financial markets, investment management, and asset liability management activities within a professional investment environment.\nWhat the role is?\n• Conduct research on financial markets, economic trends, and industry developments\n• Assist in preparing market commentary and investment insights for internal use\n• Help monitor portfolio performance and risk metrics.\n• Prepare regular investment reports and presentations for internal stakeholders.\n• Maintain and update investment databases and dashboards.\n• Assist in automating data collection and reporting processes using Excel, Power BI, Python, or other tools (if applicable).\n• Provide general support to the investment team, including scheduling meetings, preparing materials, and documenting research findings.\n• Participate in team meetings and contribute to discussions on investment strategies and opportunities.\nWhat we look for?\n• University postgraduate or undergraduate students major in Actuarial Science, Statistics, finance or related disciplines\n• No prior full-time work experience required\n• Previous internship or project experience in finance, investment, or related fields is a plus\n• Experience with financial data platforms (e.g., Bloomberg) is advantageous but not mandatory\n• Strong analytical and problem-solving skills\n• Excellent written and verbal communication skills\n• Detail-oriented, self-motivated, and able to work both independently and in a team environment\n• Interest in financial markets and a willingness to learn\nPersonal Information Collection Statement\nAt Chow Tai Fook Life Insurance Company Limited (“the Company”…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72389",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Actuarial Intern",
-      "location": "Shanghai Hongkou, CN - AIA Group Office",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-09",
-      "score": 93,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
       "is_new": false
     },
     {
