@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:45",
+  "updated_at": "2026-12-28 18:30",
   "run_date": "2026-12-28",
   "stats": {
     "total": 120,
@@ -29,7 +29,8 @@
       "workday": 13,
       "greenhouse": 13
     },
-    "boards_ok": [
+    "boards_ok": [],
+    "boards_failed": [
       "cn:meituan",
       "cn:tencent",
       "gh:a16z",
@@ -57,6 +58,7 @@
       "wd:fti",
       "wd:lseg",
       "wd:manulife",
+      "wd:mastercard",
       "wd:ms",
       "wd:paypal",
       "wd:pg",
@@ -65,9 +67,6 @@
       "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
-    ],
-    "boards_failed": [
-      "wd:mastercard"
     ]
   },
   "items": [
