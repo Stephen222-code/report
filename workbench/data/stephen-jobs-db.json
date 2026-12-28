@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-28 07:30",
+  "updated_at": "2026-12-28 12:45",
   "run_date": "2026-12-28",
   "stats": {
-    "total": 118,
-    "new_today": 1,
-    "with_jd": 110,
+    "total": 120,
+    "new_today": 4,
+    "with_jd": 113,
     "stale_dropped": 0,
     "by_track": {
+      "买方与资管": 28,
       "咨询与四大": 13,
-      "买方与资管": 26,
       "消费与大厂商科": 63,
       "投行与银行": 15,
       "金融数据与支付": 1
     },
     "by_stage": {
-      "实习/PTA": 79,
-      "2027暑期": 31,
+      "2027暑期": 32,
+      "实习/PTA": 80,
       "校招/应届": 7,
       "2026暑期/秋招": 1
     },
     "by_region": {
-      "内地": 52,
-      "香港": 66
+      "香港": 67,
+      "内地": 53
     },
     "by_ats": {
-      "linkedin": 78,
+      "linkedin": 79,
       "meituan": 15,
-      "workday": 12,
+      "workday": 13,
       "greenhouse": 13
     },
     "boards_ok": [
@@ -57,7 +57,6 @@
       "wd:fti",
       "wd:lseg",
       "wd:manulife",
-      "wd:mastercard",
       "wd:ms",
       "wd:paypal",
       "wd:pg",
@@ -67,9 +66,31 @@
       "wd:sunlife",
       "wd:wellington"
     ],
-    "boards_failed": []
+    "boards_failed": [
+      "wd:mastercard"
+    ]
   },
   "items": [
+    {
+      "id": "li:guest:4505542320",
+      "ats": "linkedin",
+      "company": "AIA Hong Kong",
+      "company_cn": "AIA Hong Kong",
+      "track": "买方与资管",
+      "title": "2027 Business Consultant Trainee — Management Trainee Programme",
+      "location": "Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/2027-business-consultant-trainee-%E2%80%94-management-trainee-programme-at-aia-hong-kong-4505542320",
+      "region": "香港",
+      "stage": "2027暑期",
+      "updated_at": "2026-12-28",
+      "score": 99,
+      "summary": "We are hiring at CHALLENGE District, AIA Hong Kong.",
+      "jd_text": "We are hiring at CHALLENGE District, AIA Hong Kong.\nWe are one of the very few that can say this: four times first place in the Super Outstanding District Award (SGDOY) over the past fifteen years, on a team culture built across nearly forty years.\nOur benchmark is MDRT, the Million Dollar Round Table. It is not a title we hand out lightly. It is a standard we train towards, systematically, from day one. That standard is exactly why we select rather than mass-recruit.\nWe Are Recruiting: 2027 Management Trainee (Business Consultant)\nThis is a full-time management-trainee programme designed for 2026 to 2027 graduates who aspire to build a long-term career in the financial industry. You will be trained and mentored by experienced managers, with a clear path to leadership.\nProgramme Structure\n• 3-Month Pre-Employment Internship — Successful candidates will first join as interns for a three-month structured internship\n• Full-Time Conversion upon Graduation — Upon graduation, interns will be officially converted to full-time Management Trainees\nKey Responsibilities\n• Provide comprehensive financial solutions to clients, including risk management, investment planning, wealth management, and retirement planning\n• Conduct needs-based analysis to tailor solutions for high-net-worth individuals and families\n• Build and maintain long-term client relationships\n• Analyze portfolios, financial data, and market trends to generate insights and support advisory decisions\n• Participate in a structured fast-track programme to develop into managerial roles\n• Commit to continuous learning across financial products, planning tools, and client development\nWhat We Offer\nDuring the 3-Month Internship\n• License Support 丨 Guided preparation for two professional certifications\n• Structured Onboardi…",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "is_new": true
+    },
     {
       "id": "li:guest:4504727186",
       "ats": "linkedin",
@@ -429,6 +450,26 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "is_new": false
+    },
+    {
+      "id": "li:guest:4504704977",
+      "ats": "linkedin",
+      "company": "Dongfeng Nissan Auto Finance Co., Ltd.",
+      "company_cn": "Dongfeng Nissan Auto Finance Co., Ltd.",
+      "track": "消费与大厂商科",
+      "title": "信贷业务运营实习生",
+      "location": "Shanghai, Shanghai, China",
+      "department": "",
+      "url": "https://cn.linkedin.com/jobs/view/%E4%BF%A1%E8%B4%B7%E4%B8%9A%E5%8A%A1%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F-at-dongfeng-nissan-auto-finance-co-ltd-4504704977",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-27",
+      "score": 96,
+      "summary": "该职位来源于猎聘 岗位职责： 1, 参与审批系统改造测试 2. 业务系统数据清洗 3, 数据分析和报表 4. 数据驱动的决策支持 5. 梳理纸质合同文档 任职要求： 1.专业要求：有计算机、人工智能、数学、统计等相关背景优先 2. 年级要求：大三及以上年级的在校大学生或研究…",
+      "jd_text": "该职位来源于猎聘 岗位职责： 1, 参与审批系统改造测试 2. 业务系统数据清洗 3, 数据分析和报表 4. 数据驱动的决策支持 5. 梳理纸质合同文档 任职要求： 1.专业要求：有计算机、人工智能、数学、统计等相关背景优先 2. 年级要求：大三及以上年级的在校大学生或研究生 3. 实习经验要求：皆可",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "is_new": true
     },
     {
       "id": "cn:meituan:5005930253",
@@ -866,26 +907,6 @@
       "score": 96,
       "summary": "Business Analyst Intern",
       "jd_text": "Job Title\nBusiness Analyst Intern\nJob Description\nJob Responsibilities:\nData Cleansing & Maintenance: Assist in reviewing, cleaning, and maintaining pricing-related data to ensure accuracy and completeness.\n• Audit Support: Support internal audit preparation, including documentation collection, data reconciliation, and evidence organization.\n• Data Analysis & Reporting: Assist in consolidating pricing data, preparing routine reports, and identifying data discrepancies.\n• Process & Documentation Support: Maintain pricing-related trackers, records, and documentation to support daily operations.\n• Ad-hoc Support: Provide administrative and operational support for other pricing-related tasks as assigned.\nYou Are a Good Fit If You\n• Are currently pursuing a Bachelor's or Master's degree in Finance, Accounting, Economics, Business Administration, Statistics, or a related field.\n• Have strong proficiency in Microsoft Excel and good command of PowerPoint. Experience with Power BI is a plus.\n• Have good analytical and problem-solving skills, with strong attention to detail and accuracy.\n• Are proactive, responsible, and eager to learn, with good communication and teamwork skills.\n• Have good written and verbal communication skills in both English and Chinese.\n• Can attend internship as 3 days per week for 6 months.",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "is_new": false
-    },
-    {
-      "id": "li:guest:4488684771",
-      "ats": "linkedin",
-      "company": "Sunlife",
-      "company_cn": "Sunlife",
-      "track": "消费与大厂商科",
-      "title": "Finance Intern (Accounting)",
-      "location": "Kowloon, Hong Kong SAR",
-      "department": "",
-      "url": "https://hk.linkedin.com/jobs/view/finance-intern-accounting-at-sunlife-4488684771",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-23",
-      "score": 95,
-      "summary": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best…",
-      "jd_text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\nJob Description:\nOverview\nThis is a 6-months full-time internship for our Distribution Compensation Team in Finance.\nAs an Intern, you will gain hands-on exposure on agency compensation operations, data analysis, system processes, and business operations of a renowned insurer in Hong Kong.\nStart Date: Early Jan 2027\nEnd Date: End of Jun 2027\nPreferred Candidate\n• Strong interest in business operations, data analytics, finance, or problem-solving\n• Comfortable working with Excel and large sets of data\n• Analytical mindset with strong attention to detail and accuracy\n• Interest in using AI, automation, and digital tools to improve work processes\n• Good communication and interpersonal skills, with a willingness to learn and work collaboratively\nQualifications\n• Year 2 or Year 3 student in Bus…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "is_new": false
@@ -1599,15 +1620,15 @@
       "title": "2027 NEXT Program银保渠道管培生（分公司）",
       "location": "Beijing, Beijing",
       "department": "",
-      "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
       "region": "内地",
       "stage": "2027暑期",
       "updated_at": "2026-12-16",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program",
+      "jd_text": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program\nNimble/Evolutionary/X-crossover/Talent\n中宏保险NEXT管理培训生项目，依托体系化轮岗、实战历练与业务赋能，定向培养分公司营销管理与总部职能管理人才，为全公司各条线核心管理梯队储备未来青年领袖。\n在这里，您将迎来\n• 实战深耕 ｜ 跨核心模块轮岗历练，覆盖业务经营、职能拓展、技术赋能等关键领域\n• 定向赋能 ｜ 专属导师带教与定制化成长路径，同步夯实专业功底与管理领导力\n• 一线历练 ｜ 深度参与核心业务与重点攻坚项目，直面真实经营挑战，快速建立全局商业视角\n• 全球视野 ｜ 对接全球化企业平台与资源，拓展职业边界与多元发展可能\n2027招聘方向\n银保渠道管培生\n工作地点：北京\n培养定位：扎根分公司银保业务体系，统筹银行渠道合作、产品推动、机构运营等核心模块，打造银保业务领域专业管理人才。\n投递要求：\n• 认同金融保险行业价值，对银保领域具备强烈的事业进取心与成就导向\n• 海内外院校本科及以上学历，专业不限，全职工作经验不超过2年\n• 具备金融行业、银行渠道相关实习或项目经历，熟悉银保业务生态者优先\n• 具备出色的渠道资源整合能力与商务谈判素养，能够统筹推动跨机构合作落地\n• 对银保业务模式与产品运营体系有系统认知与深耕意愿，具备敏锐的业务洞察力\n• 商务英语读写熟练，可顺畅适应跨国企业工作场景\n招聘流程\n简历投递（10-11月） ➡ AI测评 ➡ HR面试（11-12月） ➡ 业务面试 ➡ 发放offer（次年1-2月）\n关于中宏保险\n中宏人寿保险有限公司是国内**中外合资人寿保险公司，由加拿大宏利旗下的宏利人寿保险（国际）有限公司和中国中化核心成员——中化集团财务有限责任公司合资组建。中宏保险成立于1996年11月，为近300万客户提供专业的金融保险服务。目前，中宏保险在上海、北京、广东、浙江、江苏、四川、山东、福建、重庆、辽宁、天津、湖北、河北、湖南和陕西等地的50多个城市稳步发展，不断迈向全国。中宏保险深耕经营中国保险市场，致力于为公众提供稳健可靠、深受信赖和具有远见的保险产品和服务。\n与你同行 成就更好\nWhere will better take you\nAbout Manulife and John Hancock\nManulife Financial Corporation is a leading international financial services provider, helping people make their decisions easier and lives better. To learn more about us, visit https://www.manulife.com/en/about/our-story.html .\nManulife is an Equal Opportunity Employer\nAt Manulife/John Hancock, we embrace our diversity. We strive to attract, develop and retain a workforce that is as diverse as the customers we serve and to foster an inclusive work environment that embraces the strength of cultures and individuals. We are committed to fair recruitment, retention, advancement and compensation, and we administer all of our practices and programs without discrimination on the basis of race, ancestry, place of origin, colour, ethnic origin, citizenship, religion or religious beliefs, creed, sex (inc…",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -1951,26 +1972,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72389",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Actuarial Intern",
-      "location": "Shanghai Hongkou, CN - AIA Group Office",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-10",
-      "score": 93,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4497996245",
       "ats": "linkedin",
       "company": "Loro Piana",
@@ -2046,6 +2047,26 @@
       "score": 95,
       "summary": "As an Investment & ALM Intern, you will support the Investment & ALM team in portfolio monitoring, market research, reporting, and data a…",
       "jd_text": "As an Investment & ALM Intern, you will support the Investment & ALM team in portfolio monitoring, market research, reporting, and data analysis.\nThis role provides valuable exposure to financial markets, investment management, and asset liability management activities within a professional investment environment.\nWhat the role is?\n• Conduct research on financial markets, economic trends, and industry developments\n• Assist in preparing market commentary and investment insights for internal use\n• Help monitor portfolio performance and risk metrics.\n• Prepare regular investment reports and presentations for internal stakeholders.\n• Maintain and update investment databases and dashboards.\n• Assist in automating data collection and reporting processes using Excel, Power BI, Python, or other tools (if applicable).\n• Provide general support to the investment team, including scheduling meetings, preparing materials, and documenting research findings.\n• Participate in team meetings and contribute to discussions on investment strategies and opportunities.\nWhat we look for?\n• University postgraduate or undergraduate students major in Actuarial Science, Statistics, finance or related disciplines\n• No prior full-time work experience required\n• Previous internship or project experience in finance, investment, or related fields is a plus\n• Experience with financial data platforms (e.g., Bloomberg) is advantageous but not mandatory\n• Strong analytical and problem-solving skills\n• Excellent written and verbal communication skills\n• Detail-oriented, self-motivated, and able to work both independently and in a team environment\n• Interest in financial markets and a willingness to learn\nPersonal Information Collection Statement\nAt Chow Tai Fook Life Insurance Company Limited (“the Company”…",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72389",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Actuarial Intern",
+      "location": "Shanghai Hongkou, CN - AIA Group Office",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-09",
+      "score": 93,
+      "summary": "Build a healthier and more sustainable future for everyone.",
+      "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nBuild hands-on actuarial modelling skills by supporting the modelling team with Prophet model updates, testing, data checks and analysis. Work under the guidance of experienced team members to support LBUs and learn how model changes are documented and reviewed.\nRoles and Responsibilities:\n• Actuarial Model Development & Data Management\n• • Run model tests, compare results and document findings for review.\n• Work with the other internal teams to understand the business requirements behind model changes.\n• Assist with updates to Prophet models under supervision and follow the team’s model controls.\n• Support actuarial projects by preparing data and running analyses to assess financial impacts.\n• Help prepare and validate actuarial data for financial analysis and reporting.\n• Digital Tools & Process Improvement\n• • Help test digital tools and identify ways to simplify recurring modelling tasks.\n• Use Excel and other team tools to analyse data and summarise findings for review. • Additional Responsibilities\n• • Support other actuarial projects and tasks as assigned by the supervisor.\n• Track assigned tasks against agreed deadlines and flag issues early.\n• Use feedback from team members and internal stakeholders to improve your work.\n• Participate in team check-ins to discuss prioritie…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "is_new": false
@@ -2129,6 +2150,26 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "is_new": false
+    },
+    {
+      "id": "wd:sunlife:JR00129434-1",
+      "ats": "workday",
+      "company": "Sun Life",
+      "company_cn": "永明金融",
+      "track": "买方与资管",
+      "title": "Finance Intern (Accounting)",
+      "location": "Hunghom, Kowloon, Hong Kong",
+      "department": "",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Hunghom-Kowloon-Hong-Kong/Finance-Intern--Distribution-Compensation-Team-_JR00129434-1",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-08",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "is_new": true
     },
     {
       "id": "li:guest:4475541585",
