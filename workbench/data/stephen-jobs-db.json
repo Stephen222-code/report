@@ -1,36 +1,35 @@
 {
-  "updated_at": "2026-12-28 18:30",
+  "updated_at": "2026-12-28 22:31",
   "run_date": "2026-12-28",
   "stats": {
-    "total": 120,
-    "new_today": 4,
-    "with_jd": 113,
+    "total": 122,
+    "new_today": 6,
+    "with_jd": 115,
     "stale_dropped": 0,
     "by_track": {
+      "投行与银行": 16,
       "买方与资管": 28,
+      "消费与大厂商科": 64,
       "咨询与四大": 13,
-      "消费与大厂商科": 63,
-      "投行与银行": 15,
       "金融数据与支付": 1
     },
     "by_stage": {
+      "实习/PTA": 82,
       "2027暑期": 32,
-      "实习/PTA": 80,
       "校招/应届": 7,
       "2026暑期/秋招": 1
     },
     "by_region": {
-      "香港": 67,
-      "内地": 53
+      "香港": 68,
+      "内地": 54
     },
     "by_ats": {
-      "linkedin": 79,
+      "linkedin": 81,
       "meituan": 15,
       "workday": 13,
       "greenhouse": 13
     },
-    "boards_ok": [],
-    "boards_failed": [
+    "boards_ok": [
       "cn:meituan",
       "cn:tencent",
       "gh:a16z",
@@ -67,9 +66,30 @@
       "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
-    ]
+    ],
+    "boards_failed": []
   },
   "items": [
+    {
+      "id": "li:guest:4505551149",
+      "ats": "linkedin",
+      "company": "CICC",
+      "company_cn": "CICC",
+      "track": "投行与银行",
+      "title": "Wealth Management-Project Intern- Digital Finance Centre",
+      "location": "Hong Kong, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/wealth-management-project-intern-digital-finance-centre-at-cicc-4505551149",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-28",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "is_new": true
+    },
     {
       "id": "li:guest:4505542320",
       "ats": "linkedin",
@@ -89,6 +109,26 @@
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "is_new": true
+    },
+    {
+      "id": "li:guest:4464874656",
+      "ats": "linkedin",
+      "company": "Sunlife",
+      "company_cn": "Sunlife",
+      "track": "消费与大厂商科",
+      "title": "FLAME Management Trainee Program",
+      "location": "Kowloon, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/flame-management-trainee-program-at-sunlife-4464874656",
+      "region": "香港",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-28",
+      "score": 97,
+      "summary": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best…",
+      "jd_text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\nJob Description:\nIgnite Your Potential. Shape the Future.\nAs client expectations, technology and AI continue to evolve, so does the future of insurance.\nAt Sun Life, we believe the leaders of tomorrow are built through meaningful experiences today. The Sun Life FLAME (Future Leader in AI Modern Enterprise) Management Trainee Program is a structured 24-month leadership development journey designed to accelerate your growth through broad business exposure, meaningful impact, and opportunities to develop the business, leadership and AI capabilities needed to thrive in a rapidly evolving industry.\nGain Broad Business Exposure Through Cross-Functional Rotations\nOne of the most exciting aspects of FLAME is the opportunity to gain exposure across the Life & Health business through three developme…",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "is_new": false
     },
     {
       "id": "li:guest:4504727186",
@@ -609,6 +649,26 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "is_new": false
+    },
+    {
+      "id": "li:guest:4504269889",
+      "ats": "linkedin",
+      "company": "深圳市无限进制科技有限公司",
+      "company_cn": "深圳市无限进制科技有限公司",
+      "track": "消费与大厂商科",
+      "title": "产品运营实习生",
+      "location": "Shenzhen, Guangdong, China",
+      "department": "",
+      "url": "https://cn.linkedin.com/jobs/view/%E4%BA%A7%E5%93%81%E8%BF%90%E8%90%A5%E5%AE%9E%E4%B9%A0%E7%94%9F-at-%E6%B7%B1%E5%9C%B3%E5%B8%82%E6%97%A0%E9%99%90%E8%BF%9B%E5%88%B6%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4504269889",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-26",
+      "score": 96,
+      "summary": "该职位来源于猎聘 产品运营实习生（有校招机会） 岗位职责 1. 策略配置与管理",
+      "jd_text": "该职位来源于猎聘 产品运营实习生（有校招机会） 岗位职责 1. 策略配置与管理\n• 负责网文内容解锁及充值策略的日常配置、上线执行与动态调优，确保策略准确触达用户； 2. AB测试设计与分析\n• 针对解锁与充值策略的调整协同设计，AB实验方案（包含假设、分组、指标、样本量等），推动测试上线；\n• 回收并清洗测试数据，运用统计学方法分析实验结果，形成可落地的结论，驱动策略迭代。 3. 产品需求数据评估与跟踪\n• 在产品需求评审阶段，跟踪需求上线后可能带来的数据影响（如对解锁率、付费率、ARPU、LTV等核心指标的预期波动）；\n• 产品功能或策略上线后，持续跟踪关键数据变化，识别异常波动，主动挖掘数据背后的原因，并输出优化建议。 4. 运营后台优化\n• 结合日常策略配置和数据复盘中的痛点，协助提出运营后台的功能优化需求（如配置效率提升、数据监控看板、自动化告警等）；\n• 与产品、技术团队协作，跟进需求评审、开发排期及上线验收，持续提升运营工具化水平。\n任职要求 1. 学历与经验\n• 本科及以上学历，大三大四或研二在校生，可实习6个月以上，每周到岗5天，考核通过者，可进入校招通道；\n• 有相关实习运营经验者加分。 2. 了解AB测试的流程与常用统计概念，有完整的AB测试项目经验加分； 3. 业务理解与逻辑\n• 对用户付费动机、价格敏感度、解锁转化漏斗有理解，能够基于数据提出策略优化方向；逻辑清晰。",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "is_new": true
     },
     {
       "id": "cn:meituan:4694966493",
@@ -2239,15 +2299,15 @@
       "title": "International HNW Business Development, Senior Principal",
       "location": "Hong Kong, HK-AIA Hong Kong & Macau",
       "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Senior-Principal_JR-72388",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Senior-Principal_JR-72388",
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-07",
       "score": 95,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Create connections that move people and business forward.",
+      "jd_text": "Create connections that move people and business forward.\nAt AIA, your customer insight, commercial expertise and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and turn insight into engaging experiences, trusted relationships and sustainable growth for our customers and communities.\nJoin us to shape how people engage with health, wellbeing and protection, grow through new experiences and extend your impact across Asia.\nAbout the Role\nReporting to the Director of International HNW Business Development, support the development and execution of the International HNW distribution strategy across Hong Kong, Singapore and other priority and emerging markets. Lead business planning, performance management, management information and selected strategic initiatives, translating the International HNW Business Development’s priorities into coordinated execution across markets and functions.\nManage assigned distribution partner relationships and the regional broker-support operating model, including partner performance and economics, onboarding, special quotations, sales enablement, communications, campaigns and training. Coordinate closely with other functions in International HNW to deliver agreed commercial, customer and governance outcomes.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to c…",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -2267,7 +2327,7 @@
       "summary": "Create connections that move people and business forward.",
       "jd_text": "Create connections that move people and business forward.\nAt AIA, your customer insight, commercial expertise and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and turn insight into engaging experiences, trusted relationships and sustainable growth for our customers and communities.\nJoin us to shape how people engage with health, wellbeing and protection, grow through new experiences and extend your impact across Asia.\nAbout the Role\nReporting to the Director/ Associate Director of International HNW Business Development, drive new business growth within the International HNW segment by originating opportunities, deepening priority broker relationships and converting the sales pipeline into measurable premium and value growth across Hong Kong, Singapore and other priority markets.\nManage assigned distribution partner relationships and support the regional broker-support operating model, including partner performance and economics, onboarding, special quotations, sales enablement, communications, campaigns and training. Coordinate closely with other functions in International HNW to deliver agreed commercial, customer and governance outcomes.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey - both directly and indirectly.\nRoles and Responsibil…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -2287,7 +2347,7 @@
       "summary": "Create connections that move people and business forward.",
       "jd_text": "Create connections that move people and business forward.\nAt AIA, your customer insight, commercial expertise and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and turn insight into engaging experiences, trusted relationships and sustainable growth for our customers and communities.\nJoin us to shape how people engage with health, wellbeing and protection, grow through new experiences and extend your impact across Asia.\nAbout the Role\nReporting to the Director/ Associate Director of International HNW Business Development, drive new business growth within the International HNW segment by originating opportunities, deepening priority broker relationships and converting the sales pipeline into measurable premium and value growth across Hong Kong, Singapore and other priority markets.\nManage assigned distribution partner relationships and support the regional broker-support operating model, including partner performance and economics, onboarding, special quotations, sales enablement, communications, campaigns and training. Coordinate closely with other functions in International HNW to deliver agreed commercial, customer and governance outcomes.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey - both directly and indirectly.\nRoles and Responsibil…",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -2308,26 +2368,6 @@
       "jd_text": "FIND YOUR 'BETTER' AT AIA\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout The Role\nResponsible for supporting the day-to-day activities of a particular area of the business on either full-time or part-time basis, with the aim of learning practical knowledge of the business area, the company and the industry\nRoles And Responsibilities\n• Assist preparation of monthly valuations, calculations, data extraction, and validation checks\n• Assist financial strategy testing through scenario analysis and capital modeling\n• Assist Preparation financial reports, projections, and management reporting\n• Extract data and perform checks to compile monthly/quarterly financial statements\n• Verify and document valuation methodologies and assumptions in financial models\n• Conduct quantitative analysis and interpret results to provide business insights\n• Identify operational improvements for enhanced efficiency in financial reporting\nMinimum Job Requirements\n• University students major in Actuarial Science, Risk Management, Mathematics, Statistics, Insurance or Finance with strong mathematics background\n• Good analytical and communication skills\n• Good command of written and spoken English\n• Proficiency in Microsoft Office, knowledge of Prophet, Visual Basic for Applications (VBA) or other computer programming language is an advantage\nOthers\n• You are required to obtain relevant lic…",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "is_new": false
-    },
-    {
-      "id": "li:guest:4464874656",
-      "ats": "linkedin",
-      "company": "Sunlife",
-      "company_cn": "Sunlife",
-      "track": "消费与大厂商科",
-      "title": "FLAME Management Trainee Program",
-      "location": "Kowloon, Hong Kong SAR",
-      "department": "",
-      "url": "https://hk.linkedin.com/jobs/view/flame-management-trainee-program-at-sunlife-4464874656",
-      "region": "香港",
-      "stage": "校招/应届",
-      "updated_at": "2026-12-06",
-      "score": 91,
-      "summary": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best…",
-      "jd_text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\nJob Description:\nIgnite Your Potential. Shape the Future.\nAs client expectations, technology and AI continue to evolve, so does the future of insurance.\nAt Sun Life, we believe the leaders of tomorrow are built through meaningful experiences today. The Sun Life FLAME (Future Leader in AI Modern Enterprise) Management Trainee Program is a structured 24-month leadership development journey designed to accelerate your growth through broad business exposure, meaningful impact, and opportunities to develop the business, leadership and AI capabilities needed to thrive in a rapidly evolving industry.\nGain Broad Business Exposure Through Cross-Functional Rotations\nOne of the most exciting aspects of FLAME is the opportunity to gain exposure across the Life & Health business through three developme…",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
       "is_new": false
     },
     {
