@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 07:26",
+  "updated_at": "2026-12-29 07:27",
   "run_date": "2026-12-29",
   "stats": {
     "total": 123,
     "new_today": 2,
     "with_jd": 116,
-    "stale_dropped": 1,
+    "stale_dropped": 0,
     "by_track": {
       "投行与银行": 17,
       "买方与资管": 28,
@@ -47,8 +47,6 @@
       "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
-      "wd:aia",
-      "wd:barclays",
       "wd:blackrock",
       "wd:blackstone",
       "wd:bofa",
@@ -56,18 +54,21 @@
       "wd:fidelity",
       "wd:fti",
       "wd:lseg",
-      "wd:manulife",
       "wd:mastercard",
       "wd:ms",
-      "wd:paypal",
-      "wd:pg",
       "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
-      "wd:sunlife",
       "wd:wellington"
     ],
-    "boards_failed": []
+    "boards_failed": [
+      "wd:aia",
+      "wd:barclays",
+      "wd:manulife",
+      "wd:paypal",
+      "wd:pg",
+      "wd:sunlife"
+    ]
   },
   "items": [
     {
