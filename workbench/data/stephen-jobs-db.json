@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-30 09:35",
+  "updated_at": "2026-12-30 12:30",
   "run_date": "2026-12-30",
   "stats": {
-    "total": 130,
-    "new_today": 1,
-    "with_jd": 122,
+    "total": 131,
+    "new_today": 3,
+    "with_jd": 121,
     "stale_dropped": 0,
     "by_track": {
+      "投行与银行": 19,
       "消费与大厂商科": 69,
-      "投行与银行": 18,
       "买方与资管": 29,
       "咨询与四大": 13,
       "金融数据与支付": 1
     },
     "by_stage": {
-      "实习/PTA": 86,
+      "实习/PTA": 87,
       "2027暑期": 36,
       "校招/应届": 7,
       "2026暑期/秋招": 1
     },
     "by_region": {
-      "内地": 57,
-      "香港": 73
+      "香港": 74,
+      "内地": 57
     },
     "by_ats": {
-      "linkedin": 88,
+      "linkedin": 89,
       "workday": 14,
       "meituan": 15,
       "greenhouse": 13
@@ -55,22 +55,42 @@
       "wd:citi",
       "wd:fidelity",
       "wd:fti",
+      "wd:lseg",
       "wd:manulife",
       "wd:ms",
       "wd:pg",
-      "wd:pwc",
+      "wd:spglobal",
       "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:lseg",
       "wd:mastercard",
       "wd:paypal",
-      "wd:spglobal"
+      "wd:pwc"
     ]
   },
   "items": [
+    {
+      "id": "li:guest:4506293023",
+      "ats": "linkedin",
+      "company": "CICC",
+      "company_cn": "CICC",
+      "track": "投行与银行",
+      "title": "Wealth Management - Project Intern- Operation Specialist Support Intern",
+      "location": "Hong Kong, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/wealth-management-project-intern-operation-specialist-support-intern-at-cicc-4506293023",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-30",
+      "score": 99,
+      "summary": "1.Assist the team in reviewing and optimizing internal control management-related processes and procedures;",
+      "jd_text": "Responsibilities:\n职责描述：\n1.Assist the team in reviewing and optimizing internal control management-related processes and procedures;\n协助团队开展内控管理相关的制度流程检视及优化提升；\n2.Assist in building the systematic framework of internal control-related flowcharts and support daily operation & maintenance;\n协助完成内控管理相关流程图表的系统搭建，并支持日常的运行维护；\n3.Assist in the digital transformation initiatives related to internal control management;\n协助内控管理相关的数字化建设\n4.Provide internal control inquiry support to department staff, act as the dedicated customer service contact, refine the internal control Q&A database continuously and train the AI employee service assistant;\n为部门员工提供内控咨询支持，担任专属客服对接人，持续完善内控问答题库，并训练 AI 员工服务助手； Any other ad-hoc works required. 其他需要完成的临时事项。\nRequirements:\n任职要求：\n1.Candidate with majors in Finance, Economics, Risk & Compliance Management, FinTech, Computer Science or related disciplines is preferred\n金融学、经济学、风险合规管理、金融科技、计算计相关专业优先\n2. Good knowledge in Word/Excel/PowerPoint and programming languages such as VBA or Python is preferred\n熟练掌握Word/Excel/PowerPoint及编程语言如VBA, Python者优先\n3.Bilingual proficiency in both spoken and written English and Mandarin, with clear logical expression\n精通英语与汉语普通话的口语及书面表达，逻辑表达清晰\n4.Strong passion for undertaking wealth management internal control support-related work\n对从事财富管理内控支持相关工作有强烈的意愿\n5.Excellent teamwork, interpersonal, multitasking, and self-driven capabilities\n良好的团队合作能力、人际交往能力、多任务处理能力及自我驱动能力\nDisclaimer:\nCICC is committed to fostering an environment of equity and diversity. We recognize the importance of fair treatment in all aspects of our business, from recruitment and hiring to professional development and advancement.\nCICC aims to build an inclusive workplace that values the diverse backgrounds, ideas, and cultures of our employees. We strive to create an envir…",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "is_new": true
+    },
     {
       "id": "li:guest:4507015553",
       "ats": "linkedin",
@@ -152,6 +172,26 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72873",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Business Process Analyst, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Business-Process-Analyst--Intern_JR-72873",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-28",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4505551149",
       "ats": "linkedin",
       "company": "CICC",
@@ -208,26 +248,6 @@
       "summary": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best…",
       "jd_text": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. Your leaders will inspire and help you reach your potential and soar to new heights. Every day, you'll have new and exciting opportunities to make life brighter for our Clients - who are at the heart of everything we do.\nAt Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Our values shape how we work: caring, authentic, bold, inspiring, and impactful.\nWhen you join Sun Life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our Clients' lives.\nDiscover how you can make a difference in the lives of individuals, families and communities around the world.\nJob Description:\nIgnite Your Potential. Shape the Future.\nAs client expectations, technology and AI continue to evolve, so does the future of insurance.\nAt Sun Life, we believe the leaders of tomorrow are built through meaningful experiences today. The Sun Life FLAME (Future Leader in AI Modern Enterprise) Management Trainee Program is a structured 24-month leadership development journey designed to accelerate your growth through broad business exposure, meaningful impact, and opportunities to develop the business, leadership and AI capabilities needed to thrive in a rapidly evolving industry.\nGain Broad Business Exposure Through Cross-Functional Rotations\nOne of the most exciting aspects of FLAME is the opportunity to gain exposure across the Life & Health business through three developme…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72873",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Business Process Analyst, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Business-Process-Analyst--Intern_JR-72873",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-27",
-      "score": 99,
-      "summary": "FIND YOUR 'BETTER' AT Blue Cross",
-      "jd_text": "FIND YOUR 'BETTER' AT Blue Cross\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout the Role\nMain responsibilities involve creating comprehensive business process maps and process documents to support familiarization journey for new-hire. This role provides a broad exposure in various insurance functions and creates values by improving onboarding experience.\nRoles and Responsibilities:\n• Use Visio or other process modelling tools to create clear and comprehensive business process maps and supporting documentation\n• Collaborate with cross-functional teams to gather relevant onboarding contents (e.g. IT, Operations, Management)\n• Design and develop engaging presentations, handbooks and informational documents for new-hires / cross-functional teams’ reference\n• Contribute to the development of checklists, quick reference guides and other tools to enable an effective new-hire onboarding\n• Provide insights and recommendations for improving the overall new hire experience\nMinimum Job Requirements:\n• University students major in business, economics, human resources, information systems or related field.\n• Good analytical and problem-solving skills\n• Good communication and interpersonal skills\n• Proficiency in Microsoft Office and Visio\nOthers:\n• You are required to obtain the relevant license(s) if your job involves regulated activities\nBuild a career with us as we help…",
-      "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "is_new": false
     },
@@ -808,7 +828,7 @@
       "summary": "Amazon Private Brands’ Global Sourcing Program team is looking for customer-obsessed interns to lead AI-driven automation initiatives tha…",
       "jd_text": "Description\nAmazon Private Brands’ Global Sourcing Program team is looking for customer-obsessed interns to lead AI-driven automation initiatives that improve operational efficiency across the product lifecycle for our Private Brands business. The duration of the internship will be 24 weeks starting from March 2026. Interns will work in the Amazon office in Nanshan, Shenzhen.\nThe successful candidates will enjoy building AI agents, automation solutions, and data pipelines that streamline product development, supply chain operations, and post-launch performance optimization. The ideal candidates will thrive in a highly collaborative, analytical, creative, and fast-paced environment. The ideal candidates must be self-driven, have strong problem-solving skills to break down complex workflows, and a results-oriented mindset to deliver measurable business impact. Finally, candidates must also be strong communicators, with the ability to explain technical solutions to business stakeholders clearly and effectively.\nKey job responsibilities\n• Conduct product cost analysis, including cost breakdowns, landed cost build-ups and cost benchmarking, to identify savings opportunities and support supplier cost discussions\n• Analyze supplier performance across cost, quality, delivery and capacity to support supplier selection, business allocation and flexible sourcing decisions\n• Assess the impact of external factors such as import duty, tariff changes, freight and currency on product cost and model scenarios to support sourcing strategy\n• Build and maintain dashboards and recurring reports that track key sourcing metrics and program progress\n• Prepare clear, data-driven documents and presentations for business reviews and leadership decisions\n• Collaborate with cross-functional teams i…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -952,6 +972,26 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72833",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Internal Audit Data Analytics, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Internal-Audit-Data-Analytics--Intern_JR-72833",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-24",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4506194761",
       "ats": "linkedin",
       "company": "Amazon",
@@ -968,7 +1008,7 @@
       "summary": "Amazon Private Brands' Origin Supply Chain team is looking for customer-obsessed interns to build AI agents, automation tools, data analy…",
       "jd_text": "Description\nAmazon Private Brands' Origin Supply Chain team is looking for customer-obsessed interns to build AI agents, automation tools, data analysis, and reporting that help our Private Brands business deliver products on time, at the right inventory level, and at lower cost. Our team owns the supply chain at origin, from the factory to the destination warehouse. This includes vendor performance management and vendor excellence, purchase order execution for new and existing products, production lead time and delivery performance, inventory health, and cross-border logistics and warehousing. The duration of the internship will be 24 weeks starting from March 2027. Interns will work in the Amazon office in Nanshan, Shenzhen.\nThe successful candidates will enjoy building AI agents, automation solutions, data pipelines, and dashboards that simplify manual work and improve supply chain decisions. No prior supply chain experience is required; we will teach you the business. The ideal candidates will thrive in a highly collaborative, analytical, creative, and fast-paced environment. They must be self-motivated, have strong problem-solving skills to break down complex workflows, and a results-oriented mindset to deliver measurable business impact. Finally, candidates must be strong communicators, able to explain technical solutions and data findings clearly to business stakeholders.\nKey job responsibilities\n• Design and develop AI agents that automate origin supply chain workflows, such as vendor performance tracking, purchase order follow-up, production and shipment status updates, and inventory health reviews\n• Build data pipelines and automation tools that integrate multiple data sources, enable faster decision-making, and track key supply chain metrics\n• Develop convers…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1008,7 +1048,7 @@
       "summary": "• Post-trade Control: Assist in performing post-trade monitoring to help ensure adherence to internal policies and regulatory standards.",
       "jd_text": "Responsibilities\n• Post-trade Control: Assist in performing post-trade monitoring to help ensure adherence to internal policies and regulatory standards.\n• Trade Surveillance: Support the trade surveillance of HK/US stocks and cryptocurrencies, including day-to-day monitoring, data collection, and preparing case documentation for review by the team.\n• Governance: Help prepare materials, agendas, and minutes for meetings on compliance, risk, and operational topics.\n• Audit & Compliance Reviews: Assist in tracking follow-up action items from compliance and audit reviews to support their timely completion.\n• Regulatory Research: Conduct research and support gap analysis on new regulatory requirements relevant to the wealth management business.\n• Ad-hoc Support: Provide general administrative and analytical support to the Risk & Control team as required.\nRequirements\n• Currently pursuing a Bachelor's or Master's degree in Finance, Business Administration, Economics, Risk Management, or a related field.\n• Strong interest in risk management, compliance, or the financial services / fintech industry.\n• Good analytical, organisational, and problem-solving skills, with strong attention to detail.\n• Proficient in Microsoft Excel, Word, and PowerPoint.\n• Good written and verbal communication skills.\n• Proficiency in English and Chinese (Cantonese and/or Mandarin) is preferred.\n• A proactive, eager-to-learn attitude and the ability to work well in a fast-paced team environment.\nMandatory Reference Checking Scheme\nMandatory Reference Checking Scheme (MRC Scheme) may be applicable for certain relevant positions. It is a standardised reference-checking arrangement that is designed to support the integrity of \"authorized institutions\" regulated by the Hong Kong Monetary Authority (HKMA)…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1052,26 +1092,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72833",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Internal Audit Data Analytics, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Internal-Audit-Data-Analytics--Intern_JR-72833",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-23",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4504920305",
       "ats": "linkedin",
       "company": "Philips",
@@ -1108,7 +1128,7 @@
       "summary": "As a bolttech intern you will....",
       "jd_text": "Job Description\nAs a bolttech intern you will....\nHave the opportunity to gain on-the-job experience and training, exposure to exciting opportunities including managing your own project. You will be embedded in a team working along side some of our best SMEs. You will also be supported by our intern program which offers a structured learning experience.\nYou will be working with the Group Internal Audit team located in Hong Kong, Singapore, Taiwan and Indonesia.\nYou will have the opportunity to…\n• Explore, design, build and test practical AI agents, automation tools and data driven solutions for Internal Audit, including document review, evidence extraction, control testing and audit reporting.\n• Work alongside experienced auditors, participate in audit assignments, and interact with key business process owners across different functions.\n• Gain practical exposure to internal audit methodologies, risk and control assessments, continuous auditing, and transformation initiatives.\nWhat We Are Looking For…\n• Currently pursuing a degree in Accounting, Finance, Information Systems, Computer Science, Data Analytics or a related discipline.\n• Curious, proactive and self-motivated, with a willingness to learn, experiment with new technologies and explore innovative solutions.\n• Strong interest in AI, automation and emerging technologies. Familiarity with AI agents or automation tools, such as Amazon Kiro, Amazon Quick, Microsoft Power Automate or Microsoft Copilot Studio, would be an advantage but is not required.\n• Comfortable working with data, with experience using Excel, Power BI, SQL or Python for data analysis and visualisation considered an advantage.\n• No prior audit experience is required, but an interest in internal audit, risk management and internal controls is expect…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1148,7 +1168,7 @@
       "summary": "The Hong Kong Student Work Placement is a 6-month placement that allows students to apply their academic knowledge in a real-world bankin…",
       "jd_text": "The Hong Kong Student Work Placement is a 6-month placement that allows students to apply their academic knowledge in a real-world banking environment, make meaningful contributions to our teams, and develop the professional and personal skills needed for their future careers.\nProgramme details\n• Placement period: 6 July 2027 – 31 December 2027\n• Duration: 6 months\n• Applications open: 16 December 2026\n• Applications close: 30 April 2027\nWho you are\nWe’re looking for undergraduate students from local or overseas universities, studying any degree or discipline.\nYou could be a great fit if you enjoy working with others, communicate clearly and want to learn through real experience, not just theory. You ask questions, stay open to feedback and like building relationships as you go. You’re curious, proactive and ready to contribute in a professional environment.\nYou don’t need to study finance to belong here. What matters most is your mindset, your willingness to learn and how you work with people.\nWhat you’ll do\nDuring your six-month placement, you’ll work on real HSBC projects and support day-to-day team activity in a live banking environment. You’ll build workplace confidence, develop practical skills and get a clearer view of how a global bank operates.\nDepending on your team, you could support projects, help coordinate tasks, contribute ideas, work with data, prepare materials for stakeholders or help improve how work gets done. Along the way, you’ll learn from experienced colleagues and see how different teams come together to deliver for customers, clients and the wider business.\nFor year 1 and 2 students, this is a chance to explore financial services and experience HSBC early in your academic journey.\nFor penultimate year students, this placement is a valuable step…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1268,7 +1288,7 @@
       "summary": "As one of the world’s leading independent global investment firms, Invesco is dedicated to rethinking possibilities for our clients. By d…",
       "jd_text": "About Invesco\nAs one of the world’s leading independent global investment firms, Invesco is dedicated to rethinking possibilities for our clients. By delivering the combined power of our distinctive investment management capabilities, we provide a wide range of investment strategies and vehicles to our clients around the world. If you're looking for challenging work, intelligent colleagues, and exposure across a global footprint, come explore your potential at Invesco.\nWhat's in it for you?\nOur people are at the very core of our success. Invesco employees get more out of life through our comprehensive compensation and benefit offerings including:\n• Generous annual leave plus flexible paid time off\n• Hybrid work schedule\n• Learning and development programs\n• Health & wellbeing benefits\n• Parental Leave benefits\n• Employee stock purchase plan (if applicable in your region)\nJob Description\nAt Invesco, supporting early career development is an important part of our commitment to Corporate Social Responsibility and strengthening our presence as an employer of choice. This Summer Internship Program will provide you with valuable exposure to the asset management industry and the opportunity to gain meaningful workplace experience while contributing to one of the teams below:\n• Finance\n• CAO Office\n• Institutional Sales\n• Intermediary Sales\n• Investment\n• Product Specialist\n• Marketing\n• Compliance\n• Internal Audit\n• Technology\n• Fixed Income\n• Investment Performance / Performance Measurement\n• Equity Trading\n• Real Estate\n• Each candidates can apply up to 3 positions. Please indicate your preference in the questionnaire when submitting your application.\n• Finance (8 weeks)\nThe successful candidate will gain hands-on experience working with Finance professionals and will have t…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1308,7 +1328,7 @@
       "summary": "该职位来源于猎聘 1.洞察集团战略赋能及子公司战略管理需求，整合通用问题解决思路，将相关战略知识框架和战略方法论转换为数据产品及服务 2.协作挖掘高质量、有效的战略分析、战略规划、战略管理、投后管理等方法体系，将其转为数字化工具，提升效率、赋能决策 3.协助子公司进行战略信…",
       "jd_text": "该职位来源于猎聘 1.洞察集团战略赋能及子公司战略管理需求，整合通用问题解决思路，将相关战略知识框架和战略方法论转换为数据产品及服务 2.协作挖掘高质量、有效的战略分析、战略规划、战略管理、投后管理等方法体系，将其转为数字化工具，提升效率、赋能决策 3.协助子公司进行战略信息系统和战略BI产品的功能开发与完善 职责要求： 1.本科及以上学历 2.熟练掌握Python/VBA中的一种，会VBA爬虫的优先 3.具备一定的图表制作能力和PPT制作能力，能够制作图形展示和效果图的优先 4.具备良好的商业敏感度和逻辑推理能力，能够对复杂问题进行框架性思考和系统拆解 其他： 1.实习期至少4个月，可以远程实习，珠三角优先 2.实习津贴：2000-3000元/月 3.做满3个月，可开实习证明；表现优异者，有望留用 4.建议附写过的代码或做过的PPT",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1572,6 +1592,46 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72702",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "International HNW Case Management & Operations, Principal",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Case-Management---Operations--Principal_JR-72702",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-18",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72565",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Product Pricing, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Product-Pricing--Intern_JR-72565",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-18",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
       "id": "gh:point72:8899750002",
       "ats": "greenhouse",
       "company": "Point72",
@@ -1732,44 +1792,24 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72702",
+      "id": "wd:aia:JR-72150-3",
       "ats": "workday",
       "company": "AIA",
       "company_cn": "友邦保险",
       "track": "买方与资管",
-      "title": "International HNW Case Management & Operations, Principal",
+      "title": "International HNW Underwriting, Principal",
       "location": "Hong Kong, HK-AIA Hong Kong & Macau",
       "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Case-Management---Operations--Principal_JR-72702",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Underwriting--Principal_JR-72150-3",
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-17",
       "score": 95,
       "summary": "",
       "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72565",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Product Pricing, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Product-Pricing--Intern_JR-72565",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-17",
-      "score": 95,
-      "summary": "Build a healthier and more sustainable future for everyone.",
-      "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe Actuarial, Product Pricing and Capital Management, Investment Department of AIA Hong Kong consists of various functions. As an actuarial intern, you will have a unique 6-month experience to expose into different functions/sections during the internship period.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey—both directly and indirectly.\nRoles and Responsibilities:\nActuarial Department - Product Development\nMain function of the product team would be to develop new products, review existing product performance and actual operational experience\n• Performing data analysis and generate product financials through the use of spreadsheet and/or Prophet models\n• Checking on IT systems related to product administration\n• Preparing data and calculation for experience/claim monitoring\nActuarial Department -Reporting\nThis function is further divided into different sections for reporting under different valuation basis. T…",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "is_new": false
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "is_new": true
     },
     {
       "id": "li:guest:4499855884",
@@ -1788,7 +1828,7 @@
       "summary": "Join us now as an Intern in Hong Kong within the Asia Pacific Anti-Financial Crime Compliance team. The team covers 6 jurisdictions inclu…",
       "jd_text": "Join us now as an Intern in Hong Kong within the Asia Pacific Anti-Financial Crime Compliance team. The team covers 6 jurisdictions including Hong Kong, China, Taiwan, Japan, Singapore and Indonesia. You're expected to work full-time for up to 8 months starting from early Jan 2027.\nWhat You Do\n• Prepare, provide support and coordinate regular monthly/quarterly/board reports\n• Prepare presentation/training materials and compile client statistics\n• Assist in research on Anti-Financial Crime Compliance related regulatory updates, such as AML/CTF, ABC, Sanctions, Fraud and FATCA/CRS\n• Coordinate and participate in projects, such as online Anti-Money Laundering/Know Your Customer (AML/KYC) platform and conduct UAT Testing\n• Assist in Global and Regional Projects\n• Support office administrative tasks such as filing, scheduling meetings and training sessions\n• Other tasks as assigned by the Anti-Financial Crime Compliance AP function\nWhat You Bring\n• University student preferably in Law, Finance or Business\n• Good command of written and spoken English and Mandarin Chinese and able to communicate in a clear, concise and effective manner\n• PC knowledge in Microsoft Office (Word, Excel, Powerpoint)\n• Good communication skills with strong motivation & willing to learn\n• Detail-oriented\n• AI skills: AI and Machine Learning, AI/Data Strategy, Microsoft CoPilot, ChatGPT, Data Intelligence\n• Priority will be given to students who are available to work full-time for 8 months starting from 4 Jan 2027.\nWhat We Offer\n• Balanced work environment: A dynamic office culture that supports flexibility and collaboration.\n• Support for what matters: Mental health and wellbeing programs\n• Investments in your career: Career opportunities within the entire Allianz Group\n• Investments in your skills:…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -1872,26 +1912,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72150",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "International HNW Underwriting, Principal",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Underwriting--Principal_JR-72150-3",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-16",
-      "score": 95,
-      "summary": "Transform insights into action and impact.",
-      "jd_text": "Transform insights into action and impact.\nAt AIA, your skills, perspective and ideas can help us protect customers, balance risk and opportunity, and contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on real-world challenges, collaborate with talented colleagues and bring together data, technical expertise and commercial understanding to strengthen customer solutions and support sustainable growth.\nJoin us to shape better decisions, grow through new experiences and extend your impact across Asia.\nAbout the Role\nOwn and drive High Net Worth (HNW) underwriting outcomes for the International HNW COE by providing strong technical and consistent underwriting risk decisioning, and fit-for-purpose underwriting solutions for large-sum-assured and complex HNW cases, balancing risk management, service excellence, and business growth.\nPartner with cross functional teams in delivering professional, high-quality operational services to distribution partners under the International HNW COE. Act as the key liaison between Sales Channels and Operations, providing technical expertise, driving issue resolution, and facilitating cross-functional collaboration to remove operational roadblocks and support business growth.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey—both directly and indirectly.\nRoles and Responsibilities:\nHNW under…",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4454772292",
       "ats": "linkedin",
       "company": "CICC",
@@ -1928,7 +1948,7 @@
       "summary": "Job Description 1. Understand business requirements and inspect data to help ensure data quality. 2. Support data analysis for the Accoun…",
       "jd_text": "职位来源于实习僧。\nJob Description 1. Understand business requirements and inspect data to help ensure data quality. 2. Support data analysis for the Account Management team, including data filtering, categorization, and visualization. 3. Assist in responding to customer inquiries, handling feedback, and tracking issue resolution to help maintain customer satisfaction. 4. Support other tasks assigned by the supervisor, such as updating supplier information, collecting financial data, and maintaining CRM records. Requirements 1. Bachelor's degree or above; available for an internship of at least three months. 2. Proficient in English (listening, speaking, reading, and writing); CET-6 or above. Overseas study or work experience is preferred. 3. Competent in data analysis and proficient in Excel; experience with SQL or BI tools is a plus. 4. Strong analytical mindset, attention to detail, and data awareness. 5. Meticulous, patient, and proactive, with strong communication and coordination skills and a collaborative mindset.\n职位薪资：\n180-200/天\n想要了解更多，可以访问公司官网：https://www.flywheeldigital.com.cn",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -2148,7 +2168,7 @@
       "summary": "\"岗位职责： 1.日常运营：协助负责网约车业务线上运营，日常数据跟进、漏斗数据分析、异常数据洞察、产品功能监测 2.数据分析：跟踪和监控重点业务数据，挖掘渠道增长问题，为提升订单/用户/司机规模等提供业务洞察 3.竞品调研：协助扫描竞品的供需营销、定价、产品功能等全方位维度…",
       "jd_text": "职位来源于实习僧。\n\"岗位职责： 1.日常运营：协助负责网约车业务线上运营，日常数据跟进、漏斗数据分析、异常数据洞察、产品功能监测 2.数据分析：跟踪和监控重点业务数据，挖掘渠道增长问题，为提升订单/用户/司机规模等提供业务洞察 3.竞品调研：协助扫描竞品的供需营销、定价、产品功能等全方位维度信息，定期整理输出关键情报； 4.其他日常工作处理：如AI提效、方案、报表、复盘数据输出等 任职资格： 1.研究生在读，统计学或数据分析相关专业优先; 2.有运营经验、出行行业或互联网行业实习经验优先; 3.熟练使用Excel进行数据处理，了解SQL语言优先； 4.具有较强的学习能力、洞察能力、数据分析能力沟通表达能力; 5.能够实习6个月以上，有强烈的责任心，逻辑性强，自我驱动、结果导向。\"\n职位薪资：\n200-250/天\n想要了解更多，可以访问公司官网：https://join.huolala.cn/",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -2392,6 +2412,46 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72387-1",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "International HNW Business Development, Principal",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Principal_JR-72387-1",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-08",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72386",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "International HNW Business Development, Consultant",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Consultant_JR-72386",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-08",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4475541585",
       "ats": "linkedin",
       "company": "Grand Hyatt",
@@ -2460,55 +2520,15 @@
       "title": "International HNW Business Development, Senior Principal",
       "location": "Hong Kong, HK-AIA Hong Kong & Macau",
       "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Senior-Principal_JR-72388",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Senior-Principal_JR-72388",
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-07",
       "score": 95,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Create connections that move people and business forward.",
+      "jd_text": "Create connections that move people and business forward.\nAt AIA, your customer insight, commercial expertise and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and turn insight into engaging experiences, trusted relationships and sustainable growth for our customers and communities.\nJoin us to shape how people engage with health, wellbeing and protection, grow through new experiences and extend your impact across Asia.\nAbout the Role\nReporting to the Director of International HNW Business Development, support the development and execution of the International HNW distribution strategy across Hong Kong, Singapore and other priority and emerging markets. Lead business planning, performance management, management information and selected strategic initiatives, translating the International HNW Business Development’s priorities into coordinated execution across markets and functions.\nManage assigned distribution partner relationships and the regional broker-support operating model, including partner performance and economics, onboarding, special quotations, sales enablement, communications, campaigns and training. Coordinate closely with other functions in International HNW to deliver agreed commercial, customer and governance outcomes.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to c…",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72387-1",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "International HNW Business Development, Principal",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Principal_JR-72387-1",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-07",
-      "score": 95,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72386",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "International HNW Business Development, Consultant",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Business-Development--Consultant_JR-72386",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-07",
-      "score": 95,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -2548,7 +2568,7 @@
       "summary": "Build a healthier and more sustainable future for everyone.",
       "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe role is to provide support in completing and analyzing various assignments or projects of actuarial nature.\nRoles and Responsibilities:\n• Assist in validating projection ALM models and performing reasonableness checks\n• Compile and verify data, prepare reports and other documentation, and provide various levels of analysis and modeling work\nMinimum Job Requirements:\n• University students major in Actuarial Science / Risk Management Science\n• Good analytical and communication skills\n• Good command of written and spoken English\n• Team player, who works effectively under pressure\n• Proficiency in Microsoft Office, knowledge of Prophet, Visual Basic for Applications (VBA) and Prophet or other computer programming language is an advantage\nBuild a career with us as we help our customers and the community live Healthier, Longer, Better Lives.\nYou must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_new": false
     },
     {
@@ -2612,6 +2632,26 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72159",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Digital Platform, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Digital-Platform--Intern_JR-72159",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-02",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4495158468",
       "ats": "linkedin",
       "company": "Hellobike",
@@ -2628,26 +2668,6 @@
       "summary": "工作职责： 1. 为事业部经营策略优化、业务创新、战略规划提供研究支持 2. 运用SQL、excel、BI工具等对业务数据进行加工处理并深入分析 任职资格： 1. 具有较强的逻辑思维、信息搜索与研究分析能力 2. 较强的学习能力、沟通能力及团队合作精神，对TMT/互联网行业…",
       "jd_text": "职位来源于实习僧。\n工作职责： 1. 为事业部经营策略优化、业务创新、战略规划提供研究支持 2. 运用SQL、excel、BI工具等对业务数据进行加工处理并深入分析 任职资格： 1. 具有较强的逻辑思维、信息搜索与研究分析能力 2. 较强的学习能力、沟通能力及团队合作精神，对TMT/互联网行业充满热情 3. 统计学专业或理工科优先 4. 了解互联网商业模式、有行研经验或者熟练使用SQL、数据处理者优先 5. 实习周期3-6个月以上，每周工作3-4天；\n职位薪资：\n200-250/天\n想要了解更多，可以访问公司官网：https://www.hello-inc.com/",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72159",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Digital Platform, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Digital-Platform--Intern_JR-72159",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-01",
-      "score": 95,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
       "last_seen": "2026-12-29",
       "is_new": false
     },
