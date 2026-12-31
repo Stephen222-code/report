@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:27",
+  "updated_at": "2027-01-01 07:28",
   "run_date": "2027-01-01",
   "stats": {
     "total": 143,
     "new_today": 2,
-    "with_jd": 126,
+    "with_jd": 125,
     "stale_dropped": 0,
     "by_track": {
       "投行与银行": 21,
@@ -55,19 +55,19 @@
       "wd:citi",
       "wd:fidelity",
       "wd:fti",
-      "wd:lseg",
       "wd:manulife",
       "wd:ms",
-      "wd:pg",
+      "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
+      "wd:lseg",
       "wd:mastercard",
       "wd:paypal",
-      "wd:pwc"
+      "wd:pg"
     ]
   },
   "items": [
@@ -988,7 +988,7 @@
       "summary": "1. 业务数据分析：使用数据分析工具进行项目业务数据提取、分析及监控，支持项目目标制定、实施过程的前期数据分析工作，以支持运营策略输出和落地；",
       "jd_text": "岗位职责：\n1. 业务数据分析：使用数据分析工具进行项目业务数据提取、分析及监控，支持项目目标制定、实施过程的前期数据分析工作，以支持运营策略输出和落地；\n2. 项目运营支持：根据项目各项主要策略执行推动前线落地，追踪项目进度持续在轨\n3. 跨部门协同及资源拉通：对接各类协同方，协调各方资源，推动关键运营策略落地\n4. 工具搭建：搭建及维护业务报表、数据看板及指标口径，持续提升数据分析效率。\n任职要求：\n1. 本科及以上学历，统计学、数学、计算机等相关专业优先。\n2. 熟练掌握数据分析工具，具备在商业场景进行数据分析的能力，具备1年以上数据分析相关工作经验，有平台类业务背景者优先。\n3. 细致、有责任心，对业务具备好奇心和学习意愿\n4. 具备较强的协调沟通能力，有过在项目上对接多方共同协作的经验优先，具备跨团队协作能力。\n5. 每周能全职工作4天及以上，持续实习6个月以上优先（可选base 北京 上海 深圳 香港）。",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -1708,7 +1708,7 @@
       "summary": "We provide you with the knowledge and skills you need to succeed:",
       "jd_text": "We provide you with the knowledge and skills you need to succeed:\nThe Wealth (Citigold) Summer Analyst Program trains and cultivates key pipeline for our full time program. The 10-week Summer program normally starts with intensive training that will provide essential skills knowledge as well as a comprehensive orientation to Citi’s culture. After initial training, participants will join one of Citi’s key businesses or functions and be assigned a tailored project for an in-depth and immersive experience. To support your growth, you will also participate in mentoring programs, networking events, speaker series, and other structured development opportunities.\nYour time here will look something like this:\nThe Wealth (Citigold) Summer Analyst Program is dedicated to giving future business leaders a holistic view of Citi's business. Through mentorship, training and other development opportunities, Summer Analysts can expect to finish the program with broad understanding of the Wealth business, as well as operational intricacies of Citi.\nThe specific team you are assigned to will vary based on current business requirements. Potential team assignments include, but are not limited to, the following:\n• Frontline Advisory\n• Investment Insurance & Advisory\n• Digital\n• Business Execution\n• Wealth Continuum\n• Data Analytics\n• Risk Management\n• Investment Solutions / Products\nWhat we need from you:\n• You are in your penultimate year of university pursuing a degree in any discipline (graduating between Dec 2027 - June 2028),\n• You have demonstrated strong leadership, teamwork, and communication skills\n• You have a strong understanding of the global banking landscape and place a priority on client service\nExtensive work experience is not a requirement, but dedication to learning and a t…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -1788,7 +1788,7 @@
       "summary": "The Wealth (Citi Private Bank) Summer Analyst Program trains and cultivates key pipeline for our full time program. The 10-week Summer pr…",
       "jd_text": "The Wealth (Citi Private Bank) Summer Analyst Program trains and cultivates key pipeline for our full time program. The 10-week Summer program normally starts with intensive training that will provide essential skills knowledge as well as a comprehensive orientation to Citi's culture. After initial training, participants will join one of Citi's key businesses or functions and be assigned a tailored project for an in-depth and immersive experience. To support your growth, you will also participate in mentoring programs, networking events, speaker series, and other structured development opportunities.\nYour time here will look something like this:\nThe Wealth (Citi Private Bank) Summer Analyst Program is dedicated to giving future business leaders a holistic view of Citi's business. Through mentorship, training and other development opportunities, Summer Analysts can expect to finish the program with broad understanding of the Wealth business, as well as operational intricacies of Citi.The specific team you are assigned to will vary based on current business requirements. Potential team assignments include, but are not limited to, the following:\n• Banker\n• Investment Solutions / Product\n• Investment Counselling\n• Strategy & Development\n• Lending\n• Chief Investment Office\nWhat we need from you:\n• You are in your penultimate year of university pursuing a degree in any discipline (graduating between Dec 2027 - June 2028),\n• You have demonstrated strong leadership, teamwork, and communication skills\n• You have a strong understanding of the global banking landscape and place a priority on client service\nExtensive work experience is not a requirement, but dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructur…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -1932,6 +1932,26 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72702",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "International HNW Case Management & Operations, Principal",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Case-Management---Operations--Principal_JR-72702",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-18",
+      "score": 95,
+      "summary": "",
+      "jd_text": "",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
       "id": "wd:aia:JR-72565",
       "ats": "workday",
       "company": "AIA",
@@ -2052,26 +2072,6 @@
       "is_new": false
     },
     {
-      "id": "wd:manulife:JR26101052",
-      "ats": "workday",
-      "company": "Manulife",
-      "company_cn": "宏利金融",
-      "track": "买方与资管",
-      "title": "2027 NEXT Program银保渠道管培生（分公司）",
-      "location": "Beijing, Beijing",
-      "department": "",
-      "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
-      "region": "内地",
-      "stage": "2027暑期",
-      "updated_at": "2026-12-17",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
       "id": "gh:thirdbridge:5071818101",
       "ats": "greenhouse",
       "company": "Third Bridge",
@@ -2108,26 +2108,6 @@
       "summary": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s nee…",
       "jd_text": "Third Bridge is a leading global provider of expert insights, delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions with conviction.\nFounded in 2007 and powered by 1,500+ people worldwide, we bridge the gap between automated data and real-world clarity by connecting clients with direct expertise and our extensive content Library. At Third Bridge, we blend expert opinions with advanced AI infrastructure, empowering our team to work smarter, learn faster, and focus on high-value strategic thinking.\nWhy Join Us?\nWe’re offering more than a role — we’re offering a career launchpad . As a Client Services Associate intern, you’ll develop the commercial awareness and business acumen that open doors to long-term careers in sales, account management, leadership, research, and so much more. We promote from within , and our top performers move into management in as little as two years.\nYou’ll thrive if you:\n•\nLove a fast-paced, target-driven environment\n•\nHave the confidence to pick up the phone and start conversations with anyone\n•\nAre naturally curious, quick to learn, and love to solve complex problems\n•\nBuild rapport fast and think on your feet\n•\nAre resilient and motivated to exceed goals\nWhat You’ll Do\nYou’ll be at the heart of our business — finding, calling, and engaging industry experts to deliver the insights our clients need, often under extremely tight deadlines. Expect to spend much of your day on the phone, persuading specialists to share their expertise and securing their time for client calls.\nDay to day, you’ll:\n•\nExpert Sourcing : Use our internal database and external directories to identify specialists who match the client’s project requirements.\n•\nCold Calling & Outreach : Proactively reach out to potential e…",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
-      "id": "wd:aia:JR-72702",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "International HNW Case Management & Operations, Principal",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/International-HNW-Case-Management---Operations--Principal_JR-72702",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-17",
-      "score": 95,
-      "summary": "Transform insights into action and impact.",
-      "jd_text": "Transform insights into action and impact.\nAt AIA, your skills, perspective and ideas can help us protect customers, balance risk and opportunity, and contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on real-world challenges, collaborate with talented colleagues and bring together data, technical expertise and commercial understanding to strengthen customer solutions and support sustainable growth.\nJoin us to shape better decisions, grow through new experiences and extend your impact across Asia.\nAbout the Role\nSupport the International HNW Operations & Underwriting, Director by driving day-to-day operational execution and the delivery of agreed business initiatives. Coordinate HNW operational workflows to ensure efficiency, accuracy, and compliance with internal policies and service standards. Partner with underwriting and operations teams across the region to enable consistent execution of HNW business processes. Produce operational reporting, case dashboards, management updates, and performance tracking to support governance and decision-making. Lead the implementation and ongoing monitoring of process improvements to strengthen the customer and distributor experience.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey—both directly and indirectly.\nRoles and Responsibilities:\n1. Case Management\n• Manage end-to-end…",
-      "first_seen": "2026-12-26",
       "last_seen": "2027-01-01",
       "is_new": false
     },
@@ -2192,6 +2172,26 @@
       "is_new": false
     },
     {
+      "id": "wd:manulife:JR26101052",
+      "ats": "workday",
+      "company": "Manulife",
+      "company_cn": "宏利金融",
+      "track": "买方与资管",
+      "title": "2027 NEXT Program银保渠道管培生（分公司）",
+      "location": "Beijing, Beijing",
+      "department": "",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
+      "region": "内地",
+      "stage": "2027暑期",
+      "updated_at": "2026-12-16",
+      "score": 99,
+      "summary": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program",
+      "jd_text": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program\nNimble/Evolutionary/X-crossover/Talent\n中宏保险NEXT管理培训生项目，依托体系化轮岗、实战历练与业务赋能，定向培养分公司营销管理与总部职能管理人才，为全公司各条线核心管理梯队储备未来青年领袖。\n在这里，您将迎来\n• 实战深耕 ｜ 跨核心模块轮岗历练，覆盖业务经营、职能拓展、技术赋能等关键领域\n• 定向赋能 ｜ 专属导师带教与定制化成长路径，同步夯实专业功底与管理领导力\n• 一线历练 ｜ 深度参与核心业务与重点攻坚项目，直面真实经营挑战，快速建立全局商业视角\n• 全球视野 ｜ 对接全球化企业平台与资源，拓展职业边界与多元发展可能\n2027招聘方向\n银保渠道管培生\n工作地点：北京\n培养定位：扎根分公司银保业务体系，统筹银行渠道合作、产品推动、机构运营等核心模块，打造银保业务领域专业管理人才。\n投递要求：\n• 认同金融保险行业价值，对银保领域具备强烈的事业进取心与成就导向\n• 海内外院校本科及以上学历，专业不限，全职工作经验不超过2年\n• 具备金融行业、银行渠道相关实习或项目经历，熟悉银保业务生态者优先\n• 具备出色的渠道资源整合能力与商务谈判素养，能够统筹推动跨机构合作落地\n• 对银保业务模式与产品运营体系有系统认知与深耕意愿，具备敏锐的业务洞察力\n• 商务英语读写熟练，可顺畅适应跨国企业工作场景\n招聘流程\n简历投递（10-11月） ➡ AI测评 ➡ HR面试（11-12月） ➡ 业务面试 ➡ 发放offer（次年1-2月）\n关于中宏保险\n中宏人寿保险有限公司是国内**中外合资人寿保险公司，由加拿大宏利旗下的宏利人寿保险（国际）有限公司和中国中化核心成员——中化集团财务有限责任公司合资组建。中宏保险成立于1996年11月，为近300万客户提供专业的金融保险服务。目前，中宏保险在上海、北京、广东、浙江、江苏、四川、山东、福建、重庆、辽宁、天津、湖北、河北、湖南和陕西等地的50多个城市稳步发展，不断迈向全国。中宏保险深耕经营中国保险市场，致力于为公众提供稳健可靠、深受信赖和具有远见的保险产品和服务。\n与你同行 成就更好\nWhere will better take you\nAbout Manulife and John Hancock\nManulife Financial Corporation is a leading international financial services provider, helping people make their decisions easier and lives better. To learn more about us, visit https://www.manulife.com/en/about/our-story.html .\nManulife is an Equal Opportunity Employer\nAt Manulife/John Hancock, we embrace our diversity. We strive to attract, develop and retain a workforce that is as diverse as the customers we serve and to foster an inclusive work environment that embraces the strength of cultures and individuals. We are committed to fair recruitment, retention, advancement and compensation, and we administer all of our practices and programs without discrimination on the basis of race, ancestry, place of origin, colour, ethnic origin, citizenship, religion or religious beliefs, creed, sex (inc…",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4502115162",
       "ats": "linkedin",
       "company": "Challenge Elites",
@@ -2208,7 +2208,7 @@
       "summary": "This is an exciting opportunity to join Challenge Elites Company Limited-AIA as a Wealth Management Internship(2026). We are seeking pass…",
       "jd_text": "About the role\nThis is an exciting opportunity to join Challenge Elites Company Limited-AIA as a Wealth Management Internship(2026). We are seeking passionate individuals to embark on a rewarding career in financial planning and wealth management. This is a full-time position based in Causeway Bay Wan Chai District.\nWhat you'll be doing\n• Assist in providing high-quality financial planning and wealth management services to our diverse client base\n• Gain exposure to various aspects of the financial planning process, including investment analysis, portfolio management, and client relationship management\n• Participate in training programs and workshops to develop your knowledge and skills in the industry\n• Collaborate with experienced financial advisors to learn best practices and gain practical experience\n• Contribute to the ongoing development and improvement of our wealth management processes and procedures\nWhat we're looking for\n• Strong interest in financial planning and wealth management\n• Excellent communication and interpersonal skills\n• Analytical and problem-solving abilities\n• Commitment to providing exceptional client service\n• Willingness to learn and continuously develop your skills\n• Local applicants welcomed along with those holding IANG/TTPS/QMAS/dependent visas\nWhat we offer\nAt Challenge Elites Company Limited-AIA, we are dedicated to supporting our employees' growth and development. We offer a range of benefits, including:\n- Comprehensive training and mentorship program\n- Opportunities for career advancement and specialisation\n- Flexible work arrangements and work-life balance initiatives\n- Health and wellness programs to support your well-being\n- IIQE Papers 1,3 licensing training, with full coverage\nAbout us\nChallenge Elites Company Limited-AIA is a le…",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2328,7 +2328,7 @@
       "summary": "Employer: DWS Group",
       "jd_text": "Position Overview\nEmployer: DWS Group\nTitle: 2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR\nLocation: Hong Kong SAR\nJob Code:\nAbout DWS:\nAt DWS we’re capturing the opportunities of tomorrow. Join our leading global asset management firm and make an impact on individuals, communities and the world. Whether collaborating to discover innovative solutions, exploring your curiosity or developing new skills – at DWS, we support you in achieving your goals. Invest in your future!\nAbout The DWS Internship\nThe DWS Internship offers a unique and exciting opportunity to gain a wide range of practical experiences through individual projects, speaker sessions and networking events. With strong support from mentors and managers, you will be challenged to grow while gaining valuable insights into the world of Asset Management. This is an excellent way to determine whether a career in Financial Services & Asset Management meets your personal aspirations.\nSubject to performance, successful interns may be offered a place on the DWS Graduate P.A.C.E. Program the following year.\nAs Sales Intern for Xtrackers and Private Wealth Team you will:\n• Assist the Sales team in their daily tasks in close collaboration with the management, product, marketing and support teams based in London and Frankfurt, US.\n• Prepare materials for prospective/current client pitches as well as create product and strategy materials on campaigns and other sales-related requests.\n• Perform competitive landscape intelligence: competitor activity, market trends, ETF flows\n• Participate in conference calls, meetings and contribute to ongoing strategic projects by conducting industry research and presenting findings to the team\nWe are looking for\n• Student in the field of Econo…",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2368,7 +2368,7 @@
       "summary": "• Build and maintain DCF, LBO, merger and other valuation models;",
       "jd_text": "What You Will Do\n• Build and maintain DCF, LBO, merger and other valuation models;\n• Draft pitch books, prospectuses, diligence reports, investor presentations and marketing materials;\n• Perform industry, company and comparable company / transaction analysis for AI, Healthcare, Consumer or Industrial clients;\n• Track market developments, investor sentiment and trading activity;\n• Support order gathering, price discovery and book-building for IPOs and other equity offerings;\n• Coordinate roadshows, one-on-ones and conference calls with key investors;\n• Liaise with lawyers, accountants and regulators to keep transactions on schedule;\n• Prepare internal memos for risk, pricing and investment committees.\nCandidate Profile\nMust-Have\n• Master’s degree expected in 2027 ;\n• STEM backgrounds strongly preferred. We particularly value candidates from Engineering, Biotechnology, Chemistry, Physics, Computer Science, Mathematics, Data Science, or other quantitative / technical disciplines—especially for our Sector Teams. Candidates from other majors with strong analytical credentials are also welcome;\n• Demonstrated passion for Investment Banking and capital markets;\n• Exceptional analytical ability, numerical accuracy and attention to detail;\n• Strong presentation, communication and interpersonal skills—able to build rapport with clients and convey complex ideas clearly;\n• Familiarity with VBA, Python or SQL for data analysis / automation;\n• Proven time-management and multi-tasking ability in a fast-paced environment;\n• Team player with strong business acumen;\n• Full professional proficiency in English and Mandarin (spoken and written).\nNice-to-Have\n• Previous internship or project experience in finance, consulting or a technical field;\n• Leadership or extracurricular achievements…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2448,7 +2448,7 @@
       "summary": "WeLab, a leading pan-Asian fintech platform, operates two digital banks (WeLab Bank and Bank Saqu) as well as multiple online financial s…",
       "jd_text": "WeLab, a leading pan-Asian fintech platform, operates two digital banks (WeLab Bank and Bank Saqu) as well as multiple online financial services in Hong Kong, Mainland China, and Indonesia, with over 70 million individual users and over 700 enterprise customers. WeLab uses game-changing technology to help users access credit, save money, and enjoy their financial journey.\nAt WeLab, we always put our people first. Embarking on a career with WeLab means being part of the driving force to make financial services accessible for everyone. In our flat and agile organization, you will get all the opportunities to make real impacts and deliver change. Most importantly, while you achieve greatness, we will ensure you have an amazing experience at WeLab!\nOur team is energetic and passionate who can deliver and execute, and we are looking for intellectually curious, open-minded, and smart-working individuals who are just as passionate as we are about making financial services enjoyable.\nJoin us to build a better financial future for everyone!\nAbout You\n• You're a go-getter with mad juggling skills (or multiple hats) who can thrive in a fast-paced, agile environment\n• You enjoy doing purpose-led and meaningful work\n• You have a strong thirst for knowledge and are driven to find solutions that don't exist yet\n• You are comfortable with ambiguity and extremely resourceful (in your past life, you could've been a detective)\n• You always find a way to get things done without sacrificing the quality of your work, integrity, and values\n• No task is off limits for you\n• You are humble and prioritize the success of the team over your own with an eagerness to help those around you\n• You don't shy away from challenges and can bounce back from setbacks\nWhat you’ll do and what success looks lik…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2568,7 +2568,7 @@
       "summary": "",
       "jd_text": "",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2648,7 +2648,7 @@
       "summary": "Within the APAC entities of Mizuho Securities, our greatest asset is our people, and we are committed to promoting a vibrant and supporti…",
       "jd_text": "Why Mizuho\nWithin the APAC entities of Mizuho Securities, our greatest asset is our people, and we are committed to promoting a vibrant and supportive environment full of opportunities. Just like our global client and customer base, our people come from diverse backgrounds and our success is supported by our creativity, teamwork, and collective abilities as individuals to exceed the dynamic needs of our customers.\nWe provide the stability of an international industry leader with the career trajectory of a growing business. Our strategic growth gives our people at all levels rewarding degrees of responsibility and a richer work experience than a boutique firm or an established giant could offer alone. With a focus on growing and expanding our platform across Asia, we are committed to attracting, hiring, retaining, and rewarding the best-in-class talent.\nSummer Internship Program\nOur 8-week Summer Internship Program provides you with a valuable opportunity to work in a fast-growing financial institution in one of the following areas: Sales & Trading, Investment Banking and Back Office Functions.\nDuring the program, you will receive excellent learning opportunities through dedicated support from managers and on-the-job training. You will be immersed in our initial training program, which includes a range of technical skills, soft skills and business knowledge trainings. Through social and professional networking events, you will meet senior management and peers across the bank at all levels, which will add new insights and fresh perspectives to your understanding of what we do, and equip you to thrive at Mizuho Securities Asia.\nRole Prerequisites\n• Interns: Penultimate year student graduating in 2028\n• Excellent communication skills in English and Cantonese\n• A team player…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2820,13 +2820,13 @@
       "title": "Actuarial Intern",
       "location": "Hong Kong, HK-AIA Group Office",
       "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Group-Office/Actuarial-Intern_JR-72301",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Group-Office/Actuarial-Intern_JR-72301",
       "region": "香港",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "score": 95,
-      "summary": "Build a healthier and more sustainable future for everyone.",
-      "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe role is to provide support in completing and analyzing various assignments or projects of actuarial nature.\nRoles and Responsibilities:\n• Assist in validating projection ALM models and performing reasonableness checks\n• Compile and verify data, prepare reports and other documentation, and provide various levels of analysis and modeling work\nMinimum Job Requirements:\n• University students major in Actuarial Science / Risk Management Science\n• Good analytical and communication skills\n• Good command of written and spoken English\n• Team player, who works effectively under pressure\n• Proficiency in Microsoft Office, knowledge of Prophet, Visual Basic for Applications (VBA) and Prophet or other computer programming language is an advantage\nBuild a career with us as we help our customers and the community live Healthier, Longer, Better Lives.\nYou must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
+      "summary": "",
+      "jd_text": "",
       "first_seen": "2026-12-26",
       "last_seen": "2027-01-01",
       "is_new": false
