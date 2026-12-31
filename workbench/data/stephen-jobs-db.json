@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:30",
+  "updated_at": "2026-12-31 18:45",
   "run_date": "2026-12-31",
   "stats": {
     "total": 136,
@@ -29,7 +29,8 @@
       "meituan": 15,
       "greenhouse": 13
     },
-    "boards_ok": [
+    "boards_ok": [],
+    "boards_failed": [
       "cn:meituan",
       "cn:tencent",
       "gh:a16z",
@@ -45,29 +46,27 @@
       "gh:point72",
       "gh:stripe",
       "gh:thirdbridge",
+      "li:guest",
       "sr:NielsenIQ",
       "wd:aia",
       "wd:barclays",
       "wd:blackrock",
       "wd:blackstone",
+      "wd:bofa",
       "wd:citi",
       "wd:fidelity",
       "wd:fti",
       "wd:lseg",
+      "wd:manulife",
+      "wd:mastercard",
       "wd:ms",
+      "wd:paypal",
+      "wd:pg",
       "wd:pwc",
+      "wd:spglobal",
       "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
-    ],
-    "boards_failed": [
-      "li:guest",
-      "wd:bofa",
-      "wd:manulife",
-      "wd:mastercard",
-      "wd:paypal",
-      "wd:pg",
-      "wd:spglobal"
     ]
   },
   "items": [
