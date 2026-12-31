@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:30",
+  "updated_at": "2027-01-01 07:58",
   "run_date": "2027-01-01",
   "stats": {
     "total": 143,
     "new_today": 2,
-    "with_jd": 125,
+    "with_jd": 128,
     "stale_dropped": 0,
     "by_track": {
       "投行与银行": 21,
@@ -47,27 +47,27 @@
       "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
+      "wd:aia",
       "wd:barclays",
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:citi",
-      "wd:fidelity",
       "wd:fti",
       "wd:lseg",
       "wd:manulife",
-      "wd:ms",
-      "wd:pg",
+      "wd:mastercard",
+      "wd:paypal",
       "wd:pwc",
-      "wd:spglobal",
-      "wd:statestreet",
-      "wd:sunlife",
-      "wd:wellington"
+      "wd:sunlife"
     ],
     "boards_failed": [
-      "wd:aia",
+      "wd:blackrock",
+      "wd:blackstone",
       "wd:bofa",
-      "wd:mastercard",
-      "wd:paypal"
+      "wd:citi",
+      "wd:fidelity",
+      "wd:ms",
+      "wd:pg",
+      "wd:spglobal",
+      "wd:statestreet",
+      "wd:wellington"
     ]
   },
   "items": [
@@ -85,8 +85,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-31",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Huatai International Financial Holdings Company Limited (“Huatai International” or “the Company”), is the only overseas wholly-owned or c…",
+      "jd_text": "About Us\nHuatai International Financial Holdings Company Limited (“Huatai International” or “the Company”), is the only overseas wholly-owned or controlled subsidiary of Huatai Securities. Huatai International is the Huatai Group’s international arm which plays as a crucial role in the group's internationalization strategy by:\n• not only providing offshore capital market services (and a global business platform) but also provides onshore clients with valuable cross-border capital market services (aligned with the mainland China government’s policies and commercial intentions);\n• actively making use of Huatai Securities’ leading position, distribution network and customer base in mainland China;\n• integrating on a global basis across many jurisdictions and regions, a successful and fully integrated international financial platform with innovative financial services solutions.\nHuatai International operates as a holding company for consolidating all of the group’s cross-border businesses and companies under one umbrella, offering a truly unified and international business platform. In recognition of such international strength, the renowned international rating agency Standard and Poor’s has assigned Huatai International a “BBB+” rating (for long term) and “A-2” (for short-term).\nJob Description\n• Perform product control and valuation control for offshore financial assets, including over-the-counter derivatives. Conduct daily independent price verification, profit and loss (P&L) analysis, position reconciliation, and market data consistency checks. Apply end-to-end, look-through valuation governance; assess the financial valuation impact of new models and changes to models, parameters, or methodologies; and oversee valuation reviews, parameter monitoring, and P&L calculati…",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "is_new": true
@@ -125,8 +125,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-31",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "该职位来源于猎聘 【工作职责】 1、对所负责的垂直细分领域的进行研究分析、跟踪趋势、梳理投资逻辑；",
+      "jd_text": "该职位来源于猎聘 【工作职责】 1、对所负责的垂直细分领域的进行研究分析、跟踪趋势、梳理投资逻辑；\n2、负责寻找、筛选优秀股权投资项目；分析项目前景；协助投资团队开展尽职调查、撰写项目投资可行性报告； 3、协助投资团队进行项目商务谈判，制定项目投资实施计划；\n4、协助募资渠道开发建设、合作模式设计及维护工作、与投资人谈判、签约工作；\n5、全程参与项目成果的撰写和汇报沟通工作，参与项目投后管理、退出等全面工作。\n【任职要求】 1、2024年以后硕士及以上毕业，对私募股权投资有一定了解，有金融机构实习经历者优先。\n2、热爱投资行业，拥有强烈的责任感、良好的职业道德和保密意识。 3、极强的沟通和表达能力、优秀的分析和解决问题的能力、较强的执行力、较强的抗压能力。 4、逻辑思维能力强，团队意识强，具有创造力和创新精神。\n5、文字功底突出，可出色完成文案起草工作。 本实习项目旨在发掘专业人才，培养入行起步的各项素质，提供基金管理和股权投资行业的全方位实操机会，使实习人员快速提升能力、扩大视野、拓展资源、积累经验，从而培养并择优选取候选人全职入职。 实习要求实习3个月，每周5天 招聘人数3人",
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-01",
       "is_new": false
@@ -165,8 +165,8 @@
       "stage": "实习/PTA",
       "updated_at": "2026-12-31",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "该职位来源于猎聘 1、硕士及以上学历； 2、了解私募基金或股权投资的基本情况，具备知名PE、投行或战略投资机构实习经验优先，金融类、理工类专业优先； 3、一周3天或以上，能长期实习者优先，需尽快到岗。",
+      "jd_text": "该职位来源于猎聘 1、硕士及以上学历； 2、了解私募基金或股权投资的基本情况，具备知名PE、投行或战略投资机构实习经验优先，金融类、理工类专业优先； 3、一周3天或以上，能长期实习者优先，需尽快到岗。\n工作职责\n1、基金工作：深度参与基金设计、制作和募集全过程； 2、投资工作：关于医疗健康、汽车产业链、智能制造、信息技术等行业的项目报备立项等材料辅助制作；行业研究和企业对比辅助分析；尽职调查支持； 3、协助完成其他业务相关的工作。",
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-01",
       "is_new": false
