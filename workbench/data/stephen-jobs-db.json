@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:28",
+  "updated_at": "2027-01-01 07:30",
   "run_date": "2027-01-01",
   "stats": {
     "total": 143,
@@ -47,16 +47,16 @@
       "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
-      "wd:aia",
       "wd:barclays",
       "wd:blackrock",
       "wd:blackstone",
-      "wd:bofa",
       "wd:citi",
       "wd:fidelity",
       "wd:fti",
+      "wd:lseg",
       "wd:manulife",
       "wd:ms",
+      "wd:pg",
       "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
@@ -64,10 +64,10 @@
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:lseg",
+      "wd:aia",
+      "wd:bofa",
       "wd:mastercard",
-      "wd:paypal",
-      "wd:pg"
+      "wd:paypal"
     ]
   },
   "items": [
@@ -468,7 +468,7 @@
       "summary": "Jefferies Group LLC is the largest independent, global, full-service investment banking firm headquartered in the U.S. Focused on serving…",
       "jd_text": "About Jefferies\nJefferies Group LLC is the largest independent, global, full-service investment banking firm headquartered in the U.S. Focused on serving clients for nearly 60 years, Jefferies is a leader in providing insight, expertise and execution to investors, companies and governments. Our firm provides a full range of investment banking, advisory, sales and trading, research and wealth management services across all products in the Americas, Europe and Asia. Jefferies Group LLC is a wholly-owned subsidiary of Jefferies Financial Group Inc. (NYSE: JEF), a diversified financial services company.\nWhat you can expect\nJefferies Investment Banking Analysts have the unique opportunity to gain insight into a global, client-focused investment bank and experience an entrepreneurial environment where employees have the opportunity to make an immediate impact and are rewarded for performance. Our Analysts are exposed to Jefferies’ full range of top-tier investment banking products and leading industry expertise by working closely with senior bankers on pitches and live deals. Our lean deal team structure will not only provide you with unparalleled hands-on experience, it will help you develop lasting personal and professional relationships with peers and senior bankers that will serve as the foundation for a successful career.\nAll Investment Banking Analysts at Jefferies receive an enriching orientation comprising a structured training curriculum in August, once our entire 2027 Graduate Analyst cohort has joined us. Following an enriching orientation and training program, Analysts will begin working on their day-to-day responsibilities, with support from colleagues serving as both instructors and mentors. Jefferies’ collegial program also offers a series of social and educati…",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -1608,7 +1608,7 @@
       "summary": "2027 Investment Banking Full-Time Analyst Program (Hong Kong)",
       "jd_text": "2027 Investment Banking Full-Time Analyst Program (Hong Kong)\nIn the Investment Banking division, we offer global expertise in market analysis and in advisory and capital-raising services for corporations, institutions, and governments. Morgan Stanley is a worldwide leader in Investment Banking. We are one of the top firms in Mergers & Acquisitions (M&A), underwriting of equity transactions, corporate debt issuance, and high-yield debt financing. With professionals in 30 countries, we are consistently recognized for our performance in traditional and innovative financing techniques, helping clients around the world to make decisions about their business strategy and financial structure.\nTraining Program\nRealize your full potential at Morgan Stanley through our campus programs.\nThe Investment Banking Analyst Program begins in the summer with intensive classroom training in Hong Kong. This includes business presentations, practical sessions and the opportunity to exchange ideas and learn from your peers. At the end of training, analysts will be able to understand financial concepts, build a dynamic model and have a strong understanding of the Morgan Stanley culture.\nRole and Responsibilities\n• Conduct company and industry due diligence, analyzing historical financials, operating performance, capital structure and key business drivers\n• Benchmark clients and transaction targets against relevant peers using operating metrics, trading multiples and precedent transaction valuations\n• Build and maintain financial models to forecast company performance, assess valuation and evaluate potential transactions\n• Prepare client pitch books, board presentations and transaction marketing materials and other materials for client meetings and transaction processes\n• Support the originati…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2668,7 +2668,7 @@
       "summary": "Within the APAC entities of Mizuho Securities, our greatest asset is our people, and we are committed to promoting a vibrant and supporti…",
       "jd_text": "Why Mizuho\nWithin the APAC entities of Mizuho Securities, our greatest asset is our people, and we are committed to promoting a vibrant and supportive environment full of opportunities. Just like our global client and customer base, our people come from diverse backgrounds and our success is supported by our creativity, teamwork, and collective abilities as individuals to exceed the dynamic needs of our customers.\nWe provide the stability of an international industry leader with the career trajectory of a growing business. Our strategic growth gives our people at all levels rewarding degrees of responsibility and a richer work experience than a boutique firm or an established giant could offer alone. With a focus on growing and expanding our platform across Asia, we are committed to attracting, hiring, retaining, and rewarding the best-in-class talent.\nGraduate Analyst Program\nOur Graduate Analyst Program is a full-time program and runs from late-June every year. As a Graduate Analyst, you will work in a fast-growing financial institution in one of the following areas: Sales & Trading, Investment Banking and Back Office Functions.\nDuring our Graduate Analyst Program, you will receive excellent learning and advancement opportunities through dedicated support from managers and on-the-job training. You will be immersed in our training program, which includes a range of technical skills and business knowledge trainings. MHSA believes that personal development is equally crucial. Thus, you will be paired with a business leader who will provide on-going guidance and support throughout the program. The program will develop your financial skills, knowledge and capabilities, and as such, we will become partners in your future success in this industry.\nRole Prerequisites\n• Gradua…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -2768,7 +2768,7 @@
       "summary": "Transaction Services Internship Programme 2027",
       "jd_text": "Transaction Services Internship Programme 2027\nWe partner with clients across Corporate & Investment Banking to deliver innovation solutions through cash management, trade and supply chain finance, and digital banking solutions. Leveraging data, technology and our global network, we help clients optimise liquidity, manage risk and unlock growth opportunities across borders.\nAbout the Internship Programme – how you’ll learn and grow\nJoin a skills-first organisation where your potential matters more than your background. Over 10 weeks, you’ll work on real business challenges, build future-ready skills, and gain insight into how we support clients, facilitate trade and finance growth across our markets. Working alongside colleagues across our global network, you’ll develop the skills, confidence and connections to accelerate your career. For many interns, this is the first step towards a graduate role with us.\nThe Programme Will Support Your Development Through\n• A 10-week summer internship\n• A structured induction and orientation\n• Exposure to our products, clients and international network\n• Real projects and meaningful responsibilities from day one\n• Technical, professional and behavioural skills development\n• Support from managers, mentors and buddies\n• Opportunities to learn from senior leaders and industry experts\n• Community and volunteering initiatives.\nWhere you could work\nCash Management: Shape how global clients move money, optimising liquidity, powering real-time seamless payments, and driving innovation across markets.\nTrade : Enable global trade by helping buyers and sellers transact securely and efficiently.\nImplementation: Oversee the delivery of products and services to clients, ensuring seamless digital integration and execution.\nTransaction Banking Sales…",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "is_new": false
     },
     {
