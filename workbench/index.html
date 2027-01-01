@@ -1969,14 +1969,14 @@
   }
   .wb-search:focus { border-color: var(--accent); width: 260px; }
   .wb-wrap {
-    max-width: 1340px;
+    max-width: 980px;
     margin: 0 auto;
-    padding: 12px 20px 28px;
+    padding: 14px 20px 32px;
   }
   .wb-meta-bar {
     font-size: 12px;
     color: var(--ink-3);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1985,7 +1985,7 @@
   }
   .wb-pack-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     align-items: start;
   }
@@ -2071,7 +2071,7 @@
     border: 1px solid var(--line);
     border-left: 3px solid var(--accent);
     border-radius: 10px;
-    padding: 13px 15px;
+    padding: 18px 22px;
     display: flex;
     flex-direction: column;
     min-width: 0;
@@ -2198,23 +2198,21 @@
     color: var(--ink-2);
   }
   .wb-item-title {
-    font-size: 13.8px;
+    font-size: 16.5px;
     font-weight: 600;
     color: var(--ink);
-    line-height: 1.42;
+    line-height: 1.45;
+    display: block;
+  }
+  .wb-item-conc {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--ink-2);
+    line-height: 1.65;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
-  }
-  .wb-item-conc {
-    margin-top: 3px;
-    font-size: 12.2px;
-    color: var(--ink-2);
-    line-height: 1.4;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
   }
   .wb-row-date {
     font-family: var(--mono);
@@ -3687,23 +3685,23 @@
       return hay.includes(q);
     }
 
-    const sortByFit = (a, b) => {
+    const sortByDateDesc = (a, b) => {
+      const da = a.source_date || a.added_date || "";
+      const db = b.source_date || b.added_date || "";
+      if (db !== da) return db.localeCompare(da);
       const fa = Number(a.fit_score || a.score || 0);
       const fb = Number(b.fit_score || b.score || 0);
       if (fb !== fa) return fb - fa;
-      const da = a.added_date || a.source_date || "";
-      const db = b.added_date || b.source_date || "";
-      if (db !== da) return db.localeCompare(da);
       return (b.score || 0) - (a.score || 0);
     };
 
     const pool = TOPICS.filter(matchTopic);
     const items = pool
       .filter(it => Number(it.fit_score || it.score || 0) >= 70 && getMark(it.id) !== "done")
-      .sort(sortByFit);
+      .sort(sortByDateDesc);
     const dropped = pool
       .filter(it => Number(it.fit_score || it.score || 0) < 70 || getMark(it.id) === "done")
-      .sort(sortByFit);
+      .sort(sortByDateDesc);
     return { items, dropped, latest };
   }
 
@@ -3764,20 +3762,10 @@
       </div>
     `;
 
-    const tasteStripHtml = (TASTE_PROFILE && (TASTE_PROFILE.top_archetypes || []).length) ? `
-      <div class="taste-strip mono" style="margin-bottom:10px;border-radius:8px;border:1px solid var(--line);">
-        <strong>自适应罗尼风向</strong>
-        ${(TASTE_PROFILE.top_archetypes || []).slice(0, 3).map(a => `<span class="taste-pill">${esc(a.name)} · 近14天${esc(a.count_14d)}</span>`).join("")}
-        <span>命中雷达 ${esc(TASTE_PROFILE.adopted_count || 0)} 篇</span>
-        ${(TASTE_PROFILE.pacing_signals || [])[0] ? `<span style="color:var(--ink-3);">｜ ${esc(TASTE_PROFILE.pacing_signals[0])}</span>` : ""}
-      </div>
-    ` : "";
-
     const cardsHtml = items.length ? items.map(it => {
       const sd = it.source_date || it.added_date || "";
       const mmdd = sd.length >= 10 ? sd.slice(5, 10) : sd;
       const srcName = ((it.sources || [])[0] || {}).name || it.subtag || "";
-      const fitScore = Number(it.fit_score || it.score || 0);
       const mk = getMark(it.id);
       const isExpanded = wbExpandedIds.has(it.id);
       return `
@@ -3787,7 +3775,6 @@
               <div class="wb-item-meta">
                 ${srcName ? `<span class="wb-item-tag">${esc(srcName)}</span>` : ""}
                 ${mmdd ? `<span>${esc(mmdd)}</span>` : ""}
-                <span class="wb-item-tag" style="color:var(--accent);border-color:rgba(217,108,0,0.28);">适配${esc(fitScore)}</span>
                 ${it.has_transcript ? `<span class="wb-item-tag" style="color:var(--accent);border-color:rgba(217,108,0,0.3);">含逐字稿</span>` : ""}
                 ${mk === "todo" ? `<span class="wb-item-tag" style="color:var(--accent);font-weight:700;">★待写</span>` : ""}
               </div>
@@ -3799,24 +3786,23 @@
           ${isExpanded ? renderInlineTopicDetail(it) : ""}
         </article>
       `;
-    }).join("") : `<div class="mono" style="font-size:12px;color:var(--ink-3);padding:18px 4px;">当前筛选下暂无高适配素材</div>`;
+    }).join("") : `<div class="mono" style="font-size:12px;color:var(--ink-3);padding:18px 4px;">当前筛选下暂无素材</div>`;
 
     const filteredBoxHtml = dropped.length ? `
       <div class="wb-filtered-box">
         <button type="button" class="wb-filtered-toggle" data-wb-toggle-filtered="1">
-          <span>已折叠低适配 (&lt;70) / 已写素材 · ${dropped.length} 条</span>
+          <span>已折叠低适配 / 已写素材 · ${dropped.length} 条</span>
           <span>${wbShowFiltered ? "收起 ▴" : "展开查看 ▾"}</span>
         </button>
         ${wbShowFiltered ? `
           <div class="wb-filtered-list">
             ${dropped.map(it => {
               const mk = getMark(it.id);
-              const fit = Number(it.fit_score || it.score || 0);
               const src = (it.sources || [])[0] || {};
               return `
                 <div class="wb-filtered-row">
                   <div style="min-width:0;flex:1;">
-                    <span class="wb-item-tag" style="margin-right:6px;">${mk === "done" ? "✓已写" : `适配${fit}`}</span>
+                    <span class="wb-item-tag" style="margin-right:6px;">${mk === "done" ? "✓已写" : "已过滤"}</span>
                     ${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener" style="color:var(--ink-2);text-decoration:none;">${esc(it.title)} ↗</a>` : esc(it.title)}
                   </div>
                   ${mk === "done" ? `<button type="button" class="mark-btn" data-mark="${esc(it.id)}" data-val="done">恢复</button>` : ""}
@@ -3830,9 +3816,8 @@
 
     document.getElementById("mainContainer").innerHTML = `
       <div class="wb-wrap">
-        ${tasteStripHtml}
         <div class="wb-meta-bar mono">
-          <span>${wbWindow === "today" ? `今日最新 (${esc(latest)})` : `近 3 天更新`} · 共 ${items.length} 条素材（独立卡片展示）</span>
+          <span>${wbWindow === "today" ? `今日最新 (${esc(latest)})` : `近 3 天更新`} · 共 ${items.length} 条素材（按发布时间排序）</span>
           <span>点击任意卡片就地展开主要内容 / 一键复制</span>
         </div>
         <div class="wb-pack-grid">${cardsHtml}</div>
@@ -5409,7 +5394,7 @@
       fr.id = "dailyNewsEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "每日新闻 · 行业情报 / 投融资 / BidClub 播客";
-      fr.src = `./daily-news.html?embed=1&v=20270101192836&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./daily-news.html?embed=1&v=20270101193114&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
@@ -5436,7 +5421,7 @@
       fr.id = "ashareIpoEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "A 股 IPO 轻档案 · 上交所 / 深交所";
-      fr.src = `./a-share-ipo.html?embed=1&v=20270101192836&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./a-share-ipo.html?embed=1&v=20270101193114&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
