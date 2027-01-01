@@ -5397,7 +5397,7 @@
       fr.id = "dailyNewsEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "每日新闻 · 国际大事 / 相关投融资 / 中文播客";
-      fr.src = `./daily-news.html?embed=1&v=20270101200453&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}&section=${encodeURIComponent(section)}`;
+      fr.src = `./daily-news.html?embed=1&v=20270101201747&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}&section=${encodeURIComponent(section)}`;
       fr.addEventListener("load", () => {
         syncEmbedPrefs();
         const curSec = ["storylines", "deals", "podcasts"].includes(state.tab) ? state.tab : section;
@@ -5429,7 +5429,7 @@
       fr.id = "ashareIpoEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "A 股 IPO 轻档案 · 上交所 / 深交所";
-      fr.src = `./a-share-ipo.html?embed=1&v=20270101200453&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./a-share-ipo.html?embed=1&v=20270101201747&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
