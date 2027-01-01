@@ -158,6 +158,13 @@
   /* Embed mode inside Workbench */
   html.is-embed .standalone-only { display: none !important; }
   html.is-embed .sitehead-inner { padding: 8px 16px; }
+  html[data-section="storylines"] #secDeals,
+  html[data-section="storylines"] #secPodcasts,
+  html[data-section="deals"] #secStorylines,
+  html[data-section="deals"] #secPodcasts,
+  html[data-section="podcasts"] #secStorylines,
+  html[data-section="podcasts"] #secDeals { display: none !important; }
+  html[data-section] .news-section + .news-section { margin-top: 0; padding-top: 0; border-top: 0; }
 
   /* Wide Multi-Column Stacked Layout */
   .main-wrap {
@@ -940,6 +947,10 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
       const pSize = usp.get("size");
       if (pSize === "lg") document.documentElement.setAttribute("data-size", "lg");
       else if (pSize === "md") document.documentElement.removeAttribute("data-size");
+      const pSec = usp.get("section");
+      if (pSec === "storylines" || pSec === "deals" || pSec === "podcasts") {
+        document.documentElement.setAttribute("data-section", pSec);
+      }
     } else {
       const savedTheme = localStorage.getItem("news_club_theme");
       if (savedTheme === "dark") document.documentElement.setAttribute("data-theme", "dark");
@@ -950,9 +961,21 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
 
   window.addEventListener("message", e => {
     const d = e && e.data;
-    if (!d || d.type !== "wb-sync-prefs") return;
+    if (!d) return;
+    if (d.type === "wb-section") {
+      if (d.section === "storylines" || d.section === "deals" || d.section === "podcasts") {
+        document.documentElement.setAttribute("data-section", d.section);
+        if (state.drawer) {
+          state.drawer = null;
+          if (typeof renderDrawer === "function") renderDrawer();
+        }
+        window.scrollTo(0, 0);
+      }
+      return;
+    }
+    if (d.type !== "wb-sync-prefs") return;
     if (d.theme === "dark" || d.theme === "light") document.documentElement.setAttribute("data-theme", d.theme);
-    if (d.size === "lg") document.documentElement.setAttribute("data-size", "lg");
+    if (d.size === "lg") document.documentElement.setAttribute("data-size", d.size);
     else if (d.size === "md") document.documentElement.removeAttribute("data-size");
   });
 

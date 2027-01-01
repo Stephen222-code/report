@@ -3290,14 +3290,16 @@
     const wbBadge = todoCnt > 0 ? `${activeCnt} · ★${todoCnt}` : String(activeCnt);
     const tabs = [
       { id: "workbench", label: "罗尼素材", cnt: wbBadge },
-      { id: "news", label: "每日新闻", cnt: NEWS_ITEMS.length },
+      { id: "storylines", label: "国际大事", cnt: "" },
+      { id: "deals", label: "相关投融资", cnt: "" },
+      { id: "podcasts", label: "中文播客", cnt: NEWS_PODCASTS.length || "" },
       { id: "ashare", label: "A 股 IPO", cnt: ASHARE_COUNT },
       { id: "jobs", label: "学长招聘素材", cnt: JOBS_ITEMS.length }
     ];
     document.getElementById("topTabsNav").innerHTML = tabs.map(t => `
       <button class="top-tab ${state.tab === t.id ? "active" : ""}" data-switch-tab="${t.id}">
         <span>${esc(t.label)}</span>
-        <span class="tab-cnt">${esc(t.cnt)}</span>
+        ${t.cnt !== "" ? `<span class="tab-cnt">${esc(t.cnt)}</span>` : ""}
       </button>
     `).join("");
   }
@@ -5375,7 +5377,7 @@
   }
   window.addEventListener("resize", syncEmbedHeight);
 
-  function renderNewsEmbedTab() {
+  function renderNewsEmbedTab(section = "storylines") {
     document.getElementById("subToolbar").innerHTML = "";
     document.getElementById("subToolbar").classList.add("hidden");
     document.getElementById("mainContainer").classList.add("hidden");
@@ -5387,18 +5389,24 @@
     host.classList.remove("hidden");
     document.body.classList.add("news-embed-mode");
     syncEmbedHeight();
-    if (!document.getElementById("dailyNewsEmbedFrame")) {
+    let fr = document.getElementById("dailyNewsEmbedFrame");
+    if (!fr) {
       const theme = document.documentElement.getAttribute("data-theme") || "light";
       const size = document.documentElement.getAttribute("data-size") === "lg" ? "lg" : "md";
-      const fr = document.createElement("iframe");
+      fr = document.createElement("iframe");
       fr.id = "dailyNewsEmbedFrame";
       fr.className = "embed-news-frame";
-      fr.title = "每日新闻 · 行业情报 / 投融资 / BidClub 播客";
-      fr.src = `./daily-news.html?embed=1&v=20270101195607&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
-      fr.addEventListener("load", syncEmbedPrefs);
+      fr.title = "每日新闻 · 国际大事 / 相关投融资 / 中文播客";
+      fr.src = `./daily-news.html?embed=1&v=20270101200453&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}&section=${encodeURIComponent(section)}`;
+      fr.addEventListener("load", () => {
+        syncEmbedPrefs();
+        const curSec = ["storylines", "deals", "podcasts"].includes(state.tab) ? state.tab : section;
+        try { fr.contentWindow.postMessage({ type: "wb-section", section: curSec }, "*"); } catch (e) {}
+      });
       host.appendChild(fr);
     } else {
       syncEmbedPrefs();
+      try { fr.contentWindow.postMessage({ type: "wb-section", section }, "*"); } catch (e) {}
     }
   }
 
@@ -5421,7 +5429,7 @@
       fr.id = "ashareIpoEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "A 股 IPO 轻档案 · 上交所 / 深交所";
-      fr.src = `./a-share-ipo.html?embed=1&v=20270101195607&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./a-share-ipo.html?embed=1&v=20270101200453&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
@@ -5540,8 +5548,13 @@
     renderTopNav();
     document.getElementById("detailView").classList.add("hidden");
 
+    if (state.tab === "storylines" || state.tab === "deals" || state.tab === "podcasts") {
+      renderNewsEmbedTab(state.tab);
+      return;
+    }
     if (state.tab === "news") {
-      renderNewsEmbedTab();
+      state.tab = "storylines";
+      renderNewsEmbedTab("storylines");
       return;
     }
     if (state.tab === "ashare") {
@@ -5562,7 +5575,9 @@
     const mt = h.match(/^#\/topic\/(.+)$/);
     if (mt) { hideNewsEmbed(); renderTopNav(); renderTopicDetail(decodeURIComponent(mt[1])); return; }
     if (h === "#ashare") state.tab = "ashare";
-    else if (h === "#news") state.tab = "news";
+    else if (h === "#storylines" || h === "#news") state.tab = "storylines";
+    else if (h === "#deals") state.tab = "deals";
+    else if (h === "#podcasts") state.tab = "podcasts";
     else if (h === "#jobs") state.tab = "jobs";
 
     renderActiveTab();
