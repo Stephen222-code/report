@@ -2066,6 +2066,32 @@
     min-width: 0;
   }
   .wb-row:hover { background: var(--surface); }
+  .wb-item-card-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.14s ease, box-shadow 0.14s ease;
+  }
+  .wb-item-card-box:hover {
+    border-color: var(--line-2);
+    border-left-color: var(--accent);
+  }
+  .wb-item-card-box.is-expanded {
+    border-color: var(--accent);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  }
+  .wb-item-card-box.is-expanded .wb-item-title {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
   .wb-item-row {
     padding: 9px 10px;
     border-radius: 7px;
@@ -3260,8 +3286,8 @@
   }
 
   function renderTopNav() {
-    const todayPacks = typeof buildWorkbenchPacks === "function" ? buildWorkbenchPacks("", wbWindow || "today") : [];
-    const activeCnt = todayPacks.reduce((acc, p) => acc + p.items.length, 0);
+    const wbRes = typeof buildWorkbenchItems === "function" ? buildWorkbenchItems("", wbWindow || "today") : { items: [] };
+    const activeCnt = wbRes.items.length;
     const todoCnt = Object.values(marks).filter(v => v === "todo").length;
     const wbBadge = todoCnt > 0 ? `${activeCnt} · ★${todoCnt}` : String(activeCnt);
     const tabs = [
@@ -3628,33 +3654,23 @@
   const wbExpandedIds = new Set();
   let wbShowFiltered = false;
 
-  function routeWorkbenchCol(it) {
+  function isWorkbenchEligible(it) {
     const titleBlob = `${it.title || ""} ${it.subtag || ""}`;
     const arch = it.archetype || "";
-    const isEssayOrTalk =
-      it.theme === "访谈" ||
-      arch === "大佬长文与方法" ||
-      arch === "中文深度访谈" ||
-      arch === "海外顶流专访" ||
-      /(长文|公开信|股东信|访谈|专访|对谈|播客|实录)/i.test(titleBlob);
-    if (isEssayOrTalk) return "essays-talks";
-
-    const isBookReportTool =
-      it.theme === "开源与书课" ||
-      arch === "书单课单与工具" ||
-      /(书单|好书|公开课|免费.*课|课程|研报|研究报告|白皮书|数据集|工具箱|实战指南|提示词|prompt)/i.test(titleBlob);
-    if (isBookReportTool) return "books-reports-tools";
-
-    return null;
+    if (it.theme === "访谈" || it.theme === "开源与书课") return true;
+    if (["大佬长文与方法", "中文深度访谈", "海外顶流专访", "书单课单与工具"].includes(arch)) return true;
+    if (/(长文|公开信|股东信|访谈|专访|对谈|播客|实录|书单|好书|公开课|免费.*课|课程|研报|研究报告|白皮书|数据集|工具箱|实战指南|提示词|prompt)/i.test(titleBlob)) return true;
+    return false;
   }
 
-  function buildWorkbenchPacks(query, winMode) {
+  function buildWorkbenchItems(query, winMode) {
     const latest = getWbLatestDate();
     const latestMs = latest ? new Date(latest + "T00:00:00").getTime() : Date.now();
     const cutoff3d = latestMs - 2 * 86400000;
     const q = (query || "").trim().toLowerCase();
 
     function matchTopic(it) {
+      if (!isWorkbenchEligible(it)) return false;
       const dStr = it.added_date || it.source_date || "";
       if (winMode === "today" && latest) {
         if (dStr !== latest) return false;
@@ -3671,19 +3687,6 @@
       return hay.includes(q);
     }
 
-    const colDefs = [
-      {
-        id: "books-reports-tools",
-        title: "书单、课单、研报与工具",
-        summary: "名校免费课、机构书单、重磅投行研报、开源数据集与实用投研工具"
-      },
-      {
-        id: "essays-talks",
-        title: "大佬长文与深度访谈",
-        summary: "X/Substack 爆款长文、CEO/投资人公开信与中英文高密度深度访谈"
-      }
-    ];
-
     const sortByFit = (a, b) => {
       const fa = Number(a.fit_score || a.score || 0);
       const fb = Number(b.fit_score || b.score || 0);
@@ -3694,17 +3697,14 @@
       return (b.score || 0) - (a.score || 0);
     };
 
-    const filteredPool = TOPICS.filter(matchTopic);
-    return colDefs.map(def => {
-      const routed = filteredPool.filter(it => routeWorkbenchCol(it) === def.id);
-      const items = routed
-        .filter(it => Number(it.fit_score || it.score || 0) >= 70 && getMark(it.id) !== "done")
-        .sort(sortByFit);
-      const dropped = routed
-        .filter(it => Number(it.fit_score || it.score || 0) < 70 || getMark(it.id) === "done")
-        .sort(sortByFit);
-      return { ...def, items, dropped, latest };
-    });
+    const pool = TOPICS.filter(matchTopic);
+    const items = pool
+      .filter(it => Number(it.fit_score || it.score || 0) >= 70 && getMark(it.id) !== "done")
+      .sort(sortByFit);
+    const dropped = pool
+      .filter(it => Number(it.fit_score || it.score || 0) < 70 || getMark(it.id) === "done")
+      .sort(sortByFit);
+    return { items, dropped, latest };
   }
 
   function formatWbTopicMd(it) {
@@ -3720,18 +3720,12 @@
     return lines.join("\n");
   }
 
-  function formatWbPackMd(pack) {
-    const head = `# ${pack.title}（${pack.latest}）\n> ${pack.summary}\n`;
-    const body = pack.items.map(it => formatWbTopicMd(it)).join("\n\n");
-    return `${head}\n${body}`;
-  }
-
   function renderWbDrawer() {
     const bd = document.getElementById("wbDrawerBackdrop");
     if (bd) bd.classList.add("hidden");
   }
 
-  function renderInlineTopicDetail(it, packId) {
+  function renderInlineTopicDetail(it) {
     const hasFacts = it.facts && it.facts.length > 0;
     const src = (it.sources || [])[0] || {};
     const mk = getMark(it.id);
@@ -3744,7 +3738,7 @@
           <ul class="wb-fact-list" style="margin-top:8px;">${it.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
         ` : ""}
         <div class="wb-action-bar">
-          <button type="button" class="wb-btn-primary" data-wb-copy-item="${esc(it.id)}" data-wb-pack-id="${esc(packId)}">一键复制</button>
+          <button type="button" class="wb-btn-primary" data-wb-copy-item="${esc(it.id)}">一键复制</button>
           <button type="button" class="wb-btn-ghost ${mk === "todo" ? "active-todo" : ""}" data-mark="${esc(it.id)}" data-val="todo">${mk === "todo" ? "★ 已在待写" : "☆ 待写"}</button>
           <button type="button" class="wb-btn-ghost ${mk === "done" ? "active-done" : ""}" data-mark="${esc(it.id)}" data-val="done">${mk === "done" ? "✓ 已标已写" : "✓ 已写"}</button>
           ${hasFull ? `<button type="button" class="wb-btn-ghost" data-wb-full-topic="${esc(it.id)}">${it.has_transcript ? "查看精编纪要与逐字稿 ↗" : "查看精编全文 ↗"}</button>` : ""}
@@ -3756,18 +3750,17 @@
   }
 
   function renderWorkbenchTab() {
-    const packs = buildWorkbenchPacks(wbQuery, wbWindow);
-    const totalCount = packs.reduce((acc, p) => acc + p.items.length, 0);
-    const droppedAll = packs.flatMap(p => p.dropped.map(it => ({ ...it, _colTitle: p.title })));
-    const latest = getWbLatestDate();
+    const { items, dropped, latest } = buildWorkbenchItems(wbQuery, wbWindow);
+    const allExpanded = items.length > 0 && items.every(it => wbExpandedIds.has(it.id));
 
     document.getElementById("subToolbar").innerHTML = `
       <div class="wb-toolbar">
         <div class="wb-toolbar-left">
           <button type="button" class="wb-pill ${wbWindow === "today" ? "active" : ""}" data-wb-win="today">今日最新 (${esc(latest.slice(5))})</button>
           <button type="button" class="wb-pill ${wbWindow === "3d" ? "active" : ""}" data-wb-win="3d">近 3 天</button>
+          ${items.length ? `<button type="button" class="wb-pill" data-wb-toggle-all="1">${allExpanded ? "全部收起 ▴" : "全部展开 ▾"}</button>` : ""}
         </div>
-        <input type="search" class="wb-search" id="wbSearchInp" value="${esc(wbQuery)}" placeholder="搜索书单、课单、研报、长文、访谈…">
+        <input type="search" class="wb-search" id="wbSearchInp" value="${esc(wbQuery)}" placeholder="搜索今日素材…">
       </div>
     `;
 
@@ -3780,61 +3773,43 @@
       </div>
     ` : "";
 
-    const gridHtml = packs.map(p => {
-      const allExpanded = p.items.length > 0 && p.items.every(it => wbExpandedIds.has(it.id));
-      const rowsHtml = p.items.length ? p.items.map(it => {
-        const dStr = it.added_date || it.source_date || "";
-        const mmdd = dStr.length >= 10 ? dStr.slice(5, 10) : dStr;
-        const badgeTxt = it.archetype || it.material_tag || it.subtag || "";
-        const fitScore = Number(it.fit_score || it.score || 0);
-        const mk = getMark(it.id);
-        const isExpanded = wbExpandedIds.has(it.id);
-        return `
-          <div class="wb-item-row ${isExpanded ? "is-expanded" : ""}" data-wb-item-id="${esc(it.id)}">
-            <div class="wb-item-summary" data-wb-toggle-item="${esc(it.id)}">
-              <div class="wb-item-head">
-                <div class="wb-item-meta">
-                  ${badgeTxt ? `<span class="wb-item-tag">${esc(badgeTxt)}</span>` : ""}
-                  <span class="wb-item-tag" style="color:var(--accent);border-color:rgba(217,108,0,0.28);">适配${esc(fitScore)}</span>
-                  ${it.has_transcript ? `<span class="wb-item-tag" style="color:var(--accent);border-color:rgba(217,108,0,0.3);">含逐字稿</span>` : ""}
-                  ${mk === "todo" ? `<span class="wb-item-tag" style="color:var(--accent);font-weight:700;">★待写</span>` : ""}
-                  ${wbWindow === "3d" && mmdd ? `<span>${esc(mmdd)}</span>` : ""}
-                </div>
-                <span class="wb-expand-chevron">${isExpanded ? "▴" : "▾"}</span>
-              </div>
-              <div class="wb-item-title" title="${esc(it.title)}">${esc(it.title)}</div>
-              ${!isExpanded && (it.brief || it.conclusion) ? `<div class="wb-item-conc" title="${esc(it.brief || it.conclusion)}">${esc(it.brief || it.conclusion)}</div>` : ""}
-            </div>
-            ${isExpanded ? renderInlineTopicDetail(it, p.id) : ""}
-          </div>
-        `;
-      }).join("") : `<div class="mono" style="font-size:11.5px;color:var(--ink-3);padding:14px 4px;">今日暂无高适配新增条目</div>`;
-
+    const cardsHtml = items.length ? items.map(it => {
+      const sd = it.source_date || it.added_date || "";
+      const mmdd = sd.length >= 10 ? sd.slice(5, 10) : sd;
+      const srcName = ((it.sources || [])[0] || {}).name || it.subtag || "";
+      const fitScore = Number(it.fit_score || it.score || 0);
+      const mk = getMark(it.id);
+      const isExpanded = wbExpandedIds.has(it.id);
       return `
-        <section class="wb-pack-card has-today">
-          <div class="wb-pack-head">
-            <h2 class="wb-pack-title">${esc(p.title)}</h2>
-            <span class="wb-pack-badge">${p.items.length} 条</span>
+        <article class="wb-item-card-box ${isExpanded ? "is-expanded" : ""}" data-wb-item-id="${esc(it.id)}">
+          <div class="wb-item-summary" data-wb-toggle-item="${esc(it.id)}">
+            <div class="wb-item-head">
+              <div class="wb-item-meta">
+                ${srcName ? `<span class="wb-item-tag">${esc(srcName)}</span>` : ""}
+                ${mmdd ? `<span>${esc(mmdd)}</span>` : ""}
+                <span class="wb-item-tag" style="color:var(--accent);border-color:rgba(217,108,0,0.28);">适配${esc(fitScore)}</span>
+                ${it.has_transcript ? `<span class="wb-item-tag" style="color:var(--accent);border-color:rgba(217,108,0,0.3);">含逐字稿</span>` : ""}
+                ${mk === "todo" ? `<span class="wb-item-tag" style="color:var(--accent);font-weight:700;">★待写</span>` : ""}
+              </div>
+              <span class="wb-expand-chevron">${isExpanded ? "▴" : "▾"}</span>
+            </div>
+            <div class="wb-item-title" title="${esc(it.title)}">${esc(it.title)}</div>
+            ${!isExpanded && (it.brief || it.conclusion) ? `<div class="wb-item-conc" title="${esc(it.brief || it.conclusion)}">${esc(it.brief || it.conclusion)}</div>` : ""}
           </div>
-          <p class="wb-pack-sub" title="${esc(p.summary)}">${esc(p.summary)}</p>
-          <div class="wb-pack-rows">${rowsHtml}</div>
-          <div class="wb-pack-foot">
-            <button type="button" class="wb-foot-btn" data-wb-copy-pack="${esc(p.id)}">⎘ 复制本列全部</button>
-            <button type="button" class="wb-foot-btn" data-wb-toggle-pack="${esc(p.id)}">${allExpanded ? "全部收起 ▴" : "全部展开 ▾"}</button>
-          </div>
-        </section>
+          ${isExpanded ? renderInlineTopicDetail(it) : ""}
+        </article>
       `;
-    }).join("");
+    }).join("") : `<div class="mono" style="font-size:12px;color:var(--ink-3);padding:18px 4px;">当前筛选下暂无高适配素材</div>`;
 
-    const filteredBoxHtml = droppedAll.length ? `
+    const filteredBoxHtml = dropped.length ? `
       <div class="wb-filtered-box">
         <button type="button" class="wb-filtered-toggle" data-wb-toggle-filtered="1">
-          <span>已折叠低适配 (&lt;70) / 已写素材 · ${droppedAll.length} 条</span>
+          <span>已折叠低适配 (&lt;70) / 已写素材 · ${dropped.length} 条</span>
           <span>${wbShowFiltered ? "收起 ▴" : "展开查看 ▾"}</span>
         </button>
         ${wbShowFiltered ? `
           <div class="wb-filtered-list">
-            ${droppedAll.map(it => {
+            ${dropped.map(it => {
               const mk = getMark(it.id);
               const fit = Number(it.fit_score || it.score || 0);
               const src = (it.sources || [])[0] || {};
@@ -3857,10 +3832,10 @@
       <div class="wb-wrap">
         ${tasteStripHtml}
         <div class="wb-meta-bar mono">
-          <span>${wbWindow === "today" ? `今日最新 (${esc(latest)})` : `近 3 天更新`} · 两列共 ${totalCount} 条高适配素材</span>
-          <span>点击任意标题就地展开论据 / 关键数字 / 一键复制</span>
+          <span>${wbWindow === "today" ? `今日最新 (${esc(latest)})` : `近 3 天更新`} · 共 ${items.length} 条素材（独立卡片展示）</span>
+          <span>点击任意卡片就地展开主要内容 / 一键复制</span>
         </div>
-        <div class="wb-pack-grid">${gridHtml}</div>
+        <div class="wb-pack-grid">${cardsHtml}</div>
         ${filteredBoxHtml}
       </div>
     `;
@@ -5434,7 +5409,7 @@
       fr.id = "dailyNewsEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "每日新闻 · 行业情报 / 投融资 / BidClub 播客";
-      fr.src = `./daily-news.html?embed=1&v=20270101192601&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./daily-news.html?embed=1&v=20270101192836&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
@@ -5461,7 +5436,7 @@
       fr.id = "ashareIpoEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "A 股 IPO 轻档案 · 上交所 / 深交所";
-      fr.src = `./a-share-ipo.html?embed=1&v=20270101192601&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./a-share-ipo.html?embed=1&v=20270101192836&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
@@ -5866,15 +5841,14 @@
       window.scrollTo(0, y);
       return;
     }
-    const wbTogglePack = e.target.closest("[data-wb-toggle-pack]");
-    if (wbTogglePack) {
-      const pid = wbTogglePack.getAttribute("data-wb-toggle-pack");
-      const pack = buildWorkbenchPacks(wbQuery, wbWindow).find(p => p.id === pid);
-      if (pack && pack.items.length) {
+    const wbToggleAll = e.target.closest("[data-wb-toggle-all]");
+    if (wbToggleAll) {
+      const { items } = buildWorkbenchItems(wbQuery, wbWindow);
+      if (items.length) {
         const y = window.scrollY || 0;
-        const allExp = pack.items.every(it => wbExpandedIds.has(it.id));
-        if (allExp) pack.items.forEach(it => wbExpandedIds.delete(it.id));
-        else pack.items.forEach(it => wbExpandedIds.add(it.id));
+        const allExp = items.every(it => wbExpandedIds.has(it.id));
+        if (allExp) items.forEach(it => wbExpandedIds.delete(it.id));
+        else items.forEach(it => wbExpandedIds.add(it.id));
         renderWorkbenchTab();
         window.scrollTo(0, y);
       }
@@ -5890,28 +5864,13 @@
     }
     const wbCopyItem = e.target.closest("[data-wb-copy-item]");
     if (wbCopyItem) {
-      const pid = wbCopyItem.getAttribute("data-wb-pack-id");
       const iid = wbCopyItem.getAttribute("data-wb-copy-item");
-      const pack = buildWorkbenchPacks(wbQuery, wbWindow).find(p => p.id === pid);
-      const it = pack && pack.items.find(x => x.id === iid);
+      const it = TOPICS.find(x => x.id === iid);
       if (it) {
         copyTextSafe(formatWbTopicMd(it)).then(() => {
           const old = wbCopyItem.textContent;
           wbCopyItem.textContent = "已复制 ✓";
           setTimeout(() => { wbCopyItem.textContent = old; }, 1400);
-        });
-      }
-      return;
-    }
-    const wbCopyPack = e.target.closest("[data-wb-copy-pack]");
-    if (wbCopyPack) {
-      const pid = wbCopyPack.getAttribute("data-wb-copy-pack");
-      const pack = buildWorkbenchPacks(wbQuery, wbWindow).find(p => p.id === pid);
-      if (pack) {
-        copyTextSafe(formatWbPackMd(pack)).then(() => {
-          const old = wbCopyPack.textContent;
-          wbCopyPack.textContent = "已复制整列 ✓";
-          setTimeout(() => { wbCopyPack.textContent = old; }, 1400);
         });
       }
       return;
