@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02 07:19",
+  "updated_at": "2027-01-02 07:21",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
     "new_today": 0,
-    "with_jd": 81,
-    "stale_dropped": 2,
+    "with_jd": 82,
+    "stale_dropped": 0,
     "by_track": {
       "买方与资管": 26,
       "咨询与四大": 8,
@@ -52,9 +52,6 @@
       "sr:NielsenIQ",
       "wd:aia",
       "wd:barclays",
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:bofa",
       "wd:citi",
       "wd:fti",
       "wd:lseg",
@@ -62,15 +59,18 @@
       "wd:mastercard",
       "wd:ms",
       "wd:paypal",
-      "wd:pg",
       "wd:pwc",
-      "wd:spglobal",
-      "wd:statestreet",
-      "wd:sunlife",
-      "wd:wellington"
+      "wd:sunlife"
     ],
     "boards_failed": [
-      "wd:fidelity"
+      "wd:blackrock",
+      "wd:blackstone",
+      "wd:bofa",
+      "wd:fidelity",
+      "wd:pg",
+      "wd:spglobal",
+      "wd:statestreet",
+      "wd:wellington"
     ]
   },
   "items": [
@@ -115,7 +115,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -137,7 +137,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -885,7 +885,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1017,7 +1017,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1215,7 +1215,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1281,7 +1281,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1633,7 +1633,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1677,7 +1677,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1787,7 +1787,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1953,13 +1953,13 @@
       "title": "Actuarial Intern",
       "location": "Hong Kong, HK-AIA Group Office",
       "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Group-Office/Actuarial-Intern_JR-72301",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Group-Office/Actuarial-Intern_JR-72301",
       "region": "香港",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-04",
       "score": 99,
-      "summary": "",
-      "jd_text": "",
+      "summary": "Build a healthier and more sustainable future for everyone.",
+      "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe role is to provide support in completing and analyzing various assignments or projects of actuarial nature.\nRoles and Responsibilities:\n• Assist in validating projection ALM models and performing reasonableness checks\n• Compile and verify data, prepare reports and other documentation, and provide various levels of analysis and modeling work\nMinimum Job Requirements:\n• University students major in Actuarial Science / Risk Management Science\n• Good analytical and communication skills\n• Good command of written and spoken English\n• Team player, who works effectively under pressure\n• Proficiency in Microsoft Office, knowledge of Prophet, Visual Basic for Applications (VBA) and Prophet or other computer programming language is an advantage\nBuild a career with us as we help our customers and the community live Healthier, Longer, Better Lives.\nYou must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-26",
