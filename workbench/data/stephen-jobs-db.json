@@ -1,35 +1,35 @@
 {
-  "updated_at": "2027-01-01 19:11",
+  "updated_at": "2027-01-01 21:20",
   "run_date": "2027-01-01",
   "stats": {
-    "total": 89,
-    "new_today": 3,
+    "total": 90,
+    "new_today": 4,
     "with_jd": 81,
     "stale_dropped": 0,
     "by_track": {
+      "买方与资管": 27,
       "投行与银行": 25,
-      "买方与资管": 26,
       "消费与大厂商科": 24,
       "咨询与四大": 8,
       "金融数据与支付": 6
     },
     "by_stage": {
+      "2027暑期": 18,
       "实习/PTA": 52,
-      "校招/应届": 20,
-      "2027暑期": 17
+      "校招/应届": 20
     },
     "by_region": {
-      "香港": 65,
+      "香港": 66,
       "内地": 24
     },
     "by_ats": {
-      "linkedin": 58,
+      "linkedin": 59,
       "workday": 9,
       "meituan": 14,
       "greenhouse": 8
     },
     "by_source_tier": {
-      "linkedin_direct": 58,
+      "linkedin_direct": 59,
       "official_ats": 31
     },
     "boards_ok": [
@@ -51,14 +51,13 @@
       "li:guest",
       "sr:NielsenIQ",
       "wd:aia",
-      "wd:barclays",
       "wd:blackrock",
+      "wd:blackstone",
       "wd:bofa",
       "wd:citi",
       "wd:fidelity",
       "wd:fti",
       "wd:lseg",
-      "wd:manulife",
       "wd:mastercard",
       "wd:ms",
       "wd:paypal",
@@ -66,14 +65,37 @@
       "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
-      "wd:wellington"
+      "wd:sunlife"
     ],
     "boards_failed": [
-      "wd:blackstone",
-      "wd:sunlife"
+      "wd:barclays",
+      "wd:manulife",
+      "wd:wellington"
     ]
   },
   "items": [
+    {
+      "id": "li:guest:4506766450",
+      "ats": "linkedin",
+      "company": "emotion Capital",
+      "company_cn": "emotion Capital",
+      "track": "买方与资管",
+      "title": "ETA｜Search Fund Internship - 2027",
+      "location": "Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/eta%EF%BD%9Csearch-fund-internship-2027-at-emotion-capital-4506766450",
+      "region": "香港",
+      "stage": "2027暑期",
+      "updated_at": "2027-01-01",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "source_tier": "linkedin_direct",
+      "source_label": "LinkedIn直发",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "is_new": true
+    },
     {
       "id": "li:guest:4507576152",
       "ats": "linkedin",
@@ -1769,28 +1791,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72389",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Actuarial Intern",
-      "location": "Shanghai Hongkou, CN - AIA Group Office",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
-      "region": "内地",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-10",
-      "score": 97,
-      "summary": "",
-      "jd_text": "",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4491602778",
       "ats": "linkedin",
       "company": "Milliman",
@@ -1808,6 +1808,28 @@
       "jd_text": "ACTUARIAL INTERNSHIP - General Insurance & Health\nHon g Kong office\nFull-time / part-time internship\ncovering general insurance and health insurance\nThe Position\nRole\nAs an intern, you will be working with leading actuaries and consultants to bring best-practice solutions to insurance companies across Asia. The role will encompass general insurance and healthcare assignments, which would include:\n• Claim reserves review for statutory filings\n• Mergers and acquisitions, including actuarial support for due diligence and appraisal value\n• Strategic work including reinsurance optimization, risk and capital management, market entry support, etc.\n• Modelling support for IFRS17 implementation\n• HKRBC implementation support, including statutory filings, capital analysis, ORSA requirements\n• Portfolio review and risk profile analysis\n• Actuarial assistance for the development of new general/health products and premium rates\n• Actuarial analytics applied in non-traditional areas\n• Market research and analysis\nBesides acquiring actuarial analysis and financial modelling skills, in this role you will gain invaluable insights into the business and operations of different insurers as well as an understanding of how their underwriting strategy and claims management ultimately related to financial performance.\nYou will be working with a small, friendly team of experienced actuarial consultants who will provide the necessary supervision and guidance to ensure that you will succeed in the role. We are looking for quick learners who are enthusiastic, proactive and enjoy working in a challenging environment. Good Excel and VBA skills would be highly advantageous.\nInterested candidates should e-mail their full resumes and academic transcripts to us.",
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72389",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Actuarial Intern",
+      "location": "Shanghai Hongkou, CN - AIA Group Office",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Shanghai-Hongkou-CN---AIA-Group-Office/Actuarial-Intern_JR-72389",
+      "region": "内地",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-09",
+      "score": 97,
+      "summary": "",
+      "jd_text": "",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
       "first_seen": "2026-12-27",
       "last_seen": "2027-01-01",
       "is_new": false
