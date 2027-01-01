@@ -84,35 +84,20 @@
     gap: 12px;
     flex-wrap: wrap;
   }
-  .navtabs {
+  .head-meta {
     display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--ink-3);
+    min-width: 0;
   }
-  .tab {
-    padding: 5px 11px;
-    border-radius: 6px;
-    font-size: 13px;
-    color: var(--ink-2);
-    cursor: pointer;
-    border: 1px solid transparent;
-    transition: all 0.15s ease;
-    white-space: nowrap;
-  }
-  .tab:hover {
-    background: var(--hover);
+  .head-brand {
+    font-family: var(--serif);
+    font-size: 14.5px;
+    font-weight: 600;
     color: var(--ink);
-  }
-  .tab.active {
-    background: var(--ink);
-    color: var(--bg);
-    font-weight: 500;
-  }
-  .tab .cnt {
-    opacity: 0.72;
-    font-size: 11.5px;
-    margin-left: 3px;
+    white-space: nowrap;
   }
   .head-right {
     display: flex;
@@ -174,16 +159,44 @@
   html.is-embed .standalone-only { display: none !important; }
   html.is-embed .sitehead-inner { padding: 8px 16px; }
 
-  /* Wide Multi-Column One-Screen Viewport Layout */
+  /* Wide Multi-Column Stacked Layout */
   .main-wrap {
     max-width: 1340px;
     margin: 0 auto;
-    padding: 10px 20px 28px;
+    padding: 16px 20px 44px;
+  }
+  .news-section {
+    scroll-margin-top: 56px;
+  }
+  .news-section + .news-section {
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-bottom: 12px;
+  }
+  .section-title-group {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .section-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 1.25em;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink);
   }
   .meta-bar {
     font-size: 12px;
     color: var(--ink-3);
-    margin-bottom: 8px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -372,7 +385,7 @@
 
   /* Raw Drawer (Collapsed by default) */
   .raw-drawer {
-    margin-top: 26px;
+    margin-top: 14px;
     border: 1px solid var(--line);
     border-radius: 10px;
     background: var(--surface);
@@ -814,11 +827,10 @@
 <body>
 <header class="sitehead">
   <div class="sitehead-inner">
-    <nav class="navtabs">
-      <a class="tab active" data-tab="storylines">国际大事 · 主线<span class="cnt" id="cntStorylines"></span></a>
-      <a class="tab" data-tab="deals">相关投融资<span class="cnt" id="cntDeals"></span></a>
-      <a class="tab" data-tab="podcasts">中文播客<span class="cnt" id="cntPodcasts"></span></a>
-    </nav>
+    <div class="head-meta">
+      <span class="head-brand standalone-only">每日新闻</span>
+      <span class="mono" id="headerMeta"></span>
+    </div>
     <div class="head-right">
       <div class="search-wrap">
         <input type="search" class="search-input" id="searchInput" placeholder="搜索主线、融资、播客…">
@@ -832,8 +844,14 @@
 </header>
 
 <main class="main-wrap">
-  <div id="tabStorylines">
-    <div class="meta-bar mono" id="storyMeta"></div>
+  <section class="news-section" id="secStorylines">
+    <div class="section-head">
+      <div class="section-title-group">
+        <h2 class="section-title">国际大事 · 主线</h2>
+        <span class="badge badge-muted" id="cntStorylines"></span>
+      </div>
+      <div class="meta-bar mono" id="storyMeta"></div>
+    </div>
     <div class="story-list" id="storyList"></div>
     <details class="raw-drawer" id="rawDrawer">
       <summary>
@@ -843,9 +861,16 @@
       <div class="date-pills" id="rawDatePills"></div>
       <div id="rawList"></div>
     </details>
-  </div>
+  </section>
 
-  <div id="tabDeals" class="hidden">
+  <section class="news-section" id="secDeals">
+    <div class="section-head">
+      <div class="section-title-group">
+        <h2 class="section-title">相关投融资</h2>
+        <span class="badge badge-muted" id="cntDeals"></span>
+      </div>
+      <div class="meta-bar mono" id="dealMeta"></div>
+    </div>
     <div class="filter-strip">
       <div class="pill-group" id="trackPills"></div>
       <div class="pill-group" id="windowPills"></div>
@@ -858,13 +883,19 @@
       </summary>
       <div class="deal-list" id="otherDealList" style="margin-top:12px;"></div>
     </details>
-  </div>
+  </section>
 
-  <div id="tabPodcasts" class="hidden">
-    <div class="meta-bar mono" id="podMeta"></div>
+  <section class="news-section" id="secPodcasts">
+    <div class="section-head">
+      <div class="section-title-group">
+        <h2 class="section-title">中文播客</h2>
+        <span class="badge badge-muted" id="cntPodcasts"></span>
+      </div>
+      <div class="meta-bar mono" id="podMeta"></div>
+    </div>
     <div class="pod-list" id="podList"></div>
     <div class="pager-bar hidden" id="podPager"></div>
-  </div>
+  </section>
 </main>
 
 <div class="drawer-backdrop hidden" id="drawerBackdrop">
@@ -889,7 +920,6 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
 
 (function () {
   const state = {
-    tab: "storylines",
     query: "",
     stage: "ALL",
     dealDays: 7,
@@ -945,14 +975,6 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
   }
 
   // Header controls
-  document.querySelectorAll(".tab[data-tab]").forEach(el => {
-    el.addEventListener("click", () => {
-      state.tab = el.dataset.tab;
-      document.querySelectorAll(".tab[data-tab]").forEach(t => t.classList.toggle("active", t === el));
-      render();
-    });
-  });
-
   const searchInput = document.getElementById("searchInput");
   const searchClear = document.getElementById("searchClear");
   searchInput.addEventListener("input", () => {
@@ -985,8 +1007,6 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
     const q = state.query;
     const stories = DATA.storylines || [];
     const todayUpdated = stories.filter(s => s.today_count > 0).length;
-    document.getElementById("storyMeta").textContent =
-      `更新至 ${DATA.latest_date} · 追踪 ${stories.length} 条国际主线 · 今日 ${todayUpdated} 条有新进展`;
 
     const filtered = stories.map(s => {
       if (!q) return s;
@@ -995,6 +1015,11 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
       if (!storyMatch && items.length === 0) return null;
       return Object.assign({}, s, { items });
     }).filter(Boolean);
+
+    document.getElementById("cntStorylines").textContent = `${filtered.length} 条`;
+    document.getElementById("storyMeta").textContent = q
+      ? `匹配 ${filtered.length} / ${stories.length} 条主线`
+      : `近 14 天追踪 · 今日 ${todayUpdated} 条有新进展`;
 
     const listEl = document.getElementById("storyList");
     if (!filtered.length) {
@@ -1111,6 +1136,10 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
       inWindow(d.date) && matchesQuery(q, d.title, d.fact, d.sector)
     );
 
+    document.getElementById("cntDeals").textContent = `${rel.length} 笔`;
+    document.getElementById("dealMeta").textContent =
+      `近 ${state.dealDays} 天 · ${rel.length} 笔核心赛道${others.length ? ` · 另 ${others.length} 条其他行业` : ""}`;
+
     const themes = DATA.deal_themes || [];
     const byTheme = {};
     themes.forEach(t => { byTheme[t.id] = []; });
@@ -1200,8 +1229,9 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
     const start = (state.podPage - 1) * pageSize;
     const pagePods = pods.slice(start, start + pageSize);
 
+    document.getElementById("cntPodcasts").textContent = `${pods.length} 期`;
     document.getElementById("podMeta").textContent =
-      `共 ${pods.length} 期中文播客精编（每页 8 期 · 点击卡片看核心要点）`;
+      `每页 8 期 · 点击卡片看核心要点`;
     const podList = document.getElementById("podList");
     podList.innerHTML = pagePods.length ? pagePods.map(p => {
       const origLabel = p.orig_lang === "ZH" ? "中文原声" : "译自英文";
@@ -1389,17 +1419,10 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
   }
 
   function render() {
-    document.getElementById("cntStorylines").textContent = ` (${(DATA.storylines || []).length})`;
-    document.getElementById("cntDeals").textContent = ` (${(DATA.relevant_deals_7d_count || 0)})`;
-    document.getElementById("cntPodcasts").textContent = ` (${(DATA.podcasts || []).length})`;
-
-    document.getElementById("tabStorylines").classList.toggle("hidden", state.tab !== "storylines");
-    document.getElementById("tabDeals").classList.toggle("hidden", state.tab !== "deals");
-    document.getElementById("tabPodcasts").classList.toggle("hidden", state.tab !== "podcasts");
-
-    if (state.tab === "storylines") renderStorylines();
-    else if (state.tab === "deals") renderDeals();
-    else renderPodcasts();
+    document.getElementById("headerMeta").textContent = `更新至 ${DATA.latest_date}`;
+    renderStorylines();
+    renderDeals();
+    renderPodcasts();
     renderDrawer();
   }
 
@@ -1472,45 +1495,52 @@ const DATA = {"latest_date": "2027-01-01", "updated_at": "2027-01-01 19:10:14", 
     const podPage = e.target.closest("[data-pod-page]");
     if (podPage && !podPage.disabled) {
       state.podPage = Number(podPage.getAttribute("data-pod-page")) || 1;
-      render();
+      renderPodcasts();
       return;
     }
     const tItem = e.target.closest("[data-toggle-item]");
     if (tItem && !e.target.closest("a")) {
       const id = tItem.getAttribute("data-toggle-item");
       state.expandedItemIds[id] = !state.expandedItemIds[id];
-      render();
+      if (id.startsWith("deal_")) renderDeals();
+      else renderStorylines();
       return;
     }
     const rDate = e.target.closest("[data-raw-date]");
     if (rDate) {
       state.rawDate = rDate.getAttribute("data-raw-date");
-      render();
+      renderStorylines();
       return;
     }
     const trk = e.target.closest("[data-stage]");
     if (trk) {
       state.stage = trk.getAttribute("data-stage");
-      render();
+      renderDeals();
       return;
     }
     const jump = e.target.closest("[data-jump-story]");
     if (jump) {
       const sid = jump.getAttribute("data-jump-story");
       state.drawer = null;
-      state.tab = "storylines";
       state.flashStoryId = sid;
-      document.querySelectorAll(".tab[data-tab]").forEach(t => t.classList.toggle("active", t.dataset.tab === "storylines"));
-      render();
+      renderDrawer();
+      document.querySelectorAll(".story-card.is-flash").forEach(el => el.classList.remove("is-flash"));
       const card = document.getElementById("story-" + sid);
-      if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
-      setTimeout(() => { state.flashStoryId = ""; render(); }, 1800);
+      if (card) {
+        card.classList.add("is-flash");
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      setTimeout(() => {
+        if (state.flashStoryId === sid) state.flashStoryId = "";
+        const c = document.getElementById("story-" + sid);
+        if (c) c.classList.remove("is-flash");
+      }, 1800);
       return;
     }
     const win = e.target.closest("[data-days]");
     if (win) {
       state.dealDays = Number(win.getAttribute("data-days")) || 7;
-      render();
+      renderDeals();
       return;
     }
   });
