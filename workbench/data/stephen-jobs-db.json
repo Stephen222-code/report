@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 13:15",
+  "updated_at": "2027-01-01 14:36",
   "run_date": "2027-01-01",
   "stats": {
     "total": 89,
@@ -32,8 +32,7 @@
       "linkedin_direct": 58,
       "official_ats": 31
     },
-    "boards_ok": [],
-    "boards_failed": [
+    "boards_ok": [
       "cn:meituan",
       "cn:tencent",
       "gh:a16z",
@@ -54,7 +53,6 @@
       "wd:aia",
       "wd:barclays",
       "wd:blackrock",
-      "wd:blackstone",
       "wd:bofa",
       "wd:citi",
       "wd:fidelity",
@@ -62,14 +60,17 @@
       "wd:lseg",
       "wd:manulife",
       "wd:mastercard",
-      "wd:ms",
       "wd:paypal",
       "wd:pg",
       "wd:pwc",
       "wd:spglobal",
-      "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
+    ],
+    "boards_failed": [
+      "wd:blackstone",
+      "wd:ms",
+      "wd:statestreet"
     ]
   },
   "items": [
