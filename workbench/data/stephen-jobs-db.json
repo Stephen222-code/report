@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 07:21",
+  "updated_at": "2027-01-02 07:31",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
     "new_today": 0,
-    "with_jd": 82,
+    "with_jd": 84,
     "stale_dropped": 0,
     "by_track": {
       "买方与资管": 26,
@@ -52,25 +52,25 @@
       "sr:NielsenIQ",
       "wd:aia",
       "wd:barclays",
+      "wd:blackrock",
+      "wd:bofa",
       "wd:citi",
       "wd:fti",
-      "wd:lseg",
       "wd:manulife",
-      "wd:mastercard",
       "wd:ms",
       "wd:paypal",
-      "wd:pwc",
-      "wd:sunlife"
-    ],
-    "boards_failed": [
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:bofa",
-      "wd:fidelity",
       "wd:pg",
+      "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
+      "wd:sunlife",
       "wd:wellington"
+    ],
+    "boards_failed": [
+      "wd:blackstone",
+      "wd:fidelity",
+      "wd:lseg",
+      "wd:mastercard"
     ]
   },
   "items": [
@@ -339,28 +339,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72873",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Business Process Analyst, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Business-Process-Analyst--Intern_JR-72873",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-28",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-29",
-      "last_seen": "2027-01-02",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4505551149",
       "ats": "linkedin",
       "company": "CICC",
@@ -424,6 +402,28 @@
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
       "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72873",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Business Process Analyst, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Business-Process-Analyst--Intern_JR-72873",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-27",
+      "score": 99,
+      "summary": "FIND YOUR 'BETTER' AT Blue Cross",
+      "jd_text": "FIND YOUR 'BETTER' AT Blue Cross\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout the Role\nMain responsibilities involve creating comprehensive business process maps and process documents to support familiarization journey for new-hire. This role provides a broad exposure in various insurance functions and creates values by improving onboarding experience.\nRoles and Responsibilities:\n• Use Visio or other process modelling tools to create clear and comprehensive business process maps and supporting documentation\n• Collaborate with cross-functional teams to gather relevant onboarding contents (e.g. IT, Operations, Management)\n• Design and develop engaging presentations, handbooks and informational documents for new-hires / cross-functional teams’ reference\n• Contribute to the development of checklists, quick reference guides and other tools to enable an effective new-hire onboarding\n• Provide insights and recommendations for improving the overall new hire experience\nMinimum Job Requirements:\n• University students major in business, economics, human resources, information systems or related field.\n• Good analytical and problem-solving skills\n• Good communication and interpersonal skills\n• Proficiency in Microsoft Office and Visio\nOthers:\n• You are required to obtain the relevant license(s) if your job involves regulated activities\nBuild a career with us as we help…",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1219,28 +1219,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72565",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Product Pricing, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Product-Pricing--Intern_JR-72565",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-18",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-29",
-      "last_seen": "2027-01-02",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4503942604",
       "ats": "linkedin",
       "company": "Bloomberg",
@@ -1502,6 +1480,28 @@
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
       "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72565",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Product Pricing, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Product-Pricing--Intern_JR-72565",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-17",
+      "score": 99,
+      "summary": "Build a healthier and more sustainable future for everyone.",
+      "jd_text": "Build a healthier and more sustainable future for everyone.\nAt AIA, your skills, perspective and ideas can contribute to our Purpose of helping millions of people live Healthier, Longer, Better Lives. Across our diverse markets, you will take on meaningful challenges, collaborate with talented colleagues and help turn ideas into positive outcomes for our customers and communities.\nJoin us to shape what comes next, grow through new experiences and extend your impact across Asia.\nAbout the Role\nThe Actuarial, Product Pricing and Capital Management, Investment Department of AIA Hong Kong consists of various functions. As an actuarial intern, you will have a unique 6-month experience to expose into different functions/sections during the internship period.\nThis role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey—both directly and indirectly.\nRoles and Responsibilities:\nActuarial Department - Product Development\nMain function of the product team would be to develop new products, review existing product performance and actual operational experience\n• Performing data analysis and generate product financials through the use of spreadsheet and/or Prophet models\n• Checking on IT systems related to product administration\n• Preparing data and calculation for experience/claim monitoring\nActuarial Department -Reporting\nThis function is further divided into different sections for reporting under different valuation basis. T…",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1831,7 +1831,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
