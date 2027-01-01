@@ -1,36 +1,36 @@
 {
-  "updated_at": "2027-01-01 23:34",
-  "run_date": "2027-01-01",
+  "updated_at": "2027-01-02 07:19",
+  "run_date": "2027-01-02",
   "stats": {
-    "total": 90,
-    "new_today": 4,
-    "with_jd": 82,
-    "stale_dropped": 0,
+    "total": 88,
+    "new_today": 0,
+    "with_jd": 81,
+    "stale_dropped": 2,
     "by_track": {
-      "买方与资管": 27,
+      "买方与资管": 26,
       "咨询与四大": 8,
-      "投行与银行": 25,
+      "投行与银行": 24,
       "消费与大厂商科": 24,
       "金融数据与支付": 6
     },
     "by_stage": {
-      "2027暑期": 18,
-      "实习/PTA": 52,
+      "2027暑期": 17,
+      "实习/PTA": 51,
       "校招/应届": 20
     },
     "by_region": {
-      "香港": 66,
+      "香港": 64,
       "内地": 24
     },
     "by_ats": {
-      "linkedin": 59,
-      "workday": 9,
+      "linkedin": 58,
+      "workday": 8,
       "meituan": 14,
       "greenhouse": 8
     },
     "by_source_tier": {
-      "linkedin_direct": 59,
-      "official_ats": 31
+      "linkedin_direct": 58,
+      "official_ats": 30
     },
     "boards_ok": [
       "cn:meituan",
@@ -53,24 +53,24 @@
       "wd:aia",
       "wd:barclays",
       "wd:blackrock",
+      "wd:blackstone",
       "wd:bofa",
       "wd:citi",
       "wd:fti",
+      "wd:lseg",
+      "wd:manulife",
       "wd:mastercard",
       "wd:ms",
       "wd:paypal",
       "wd:pg",
+      "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
       "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:blackstone",
-      "wd:fidelity",
-      "wd:lseg",
-      "wd:manulife",
-      "wd:pwc"
+      "wd:fidelity"
     ]
   },
   "items": [
@@ -94,7 +94,7 @@
       "source_label": "LinkedIn直发",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "li:guest:4491602778",
@@ -159,8 +159,8 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "is_new": true
+      "last_seen": "2027-01-02",
+      "is_new": false
     },
     {
       "id": "li:guest:4458720188",
@@ -181,7 +181,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -225,7 +225,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -273,28 +273,6 @@
       "is_new": false
     },
     {
-      "id": "li:guest:4506215040",
-      "ats": "linkedin",
-      "company": "The Bank of East Asia (BEA)",
-      "company_cn": "The Bank of East Asia (BEA)",
-      "track": "投行与银行",
-      "title": "Group Management Trainee (2027 Intake)",
-      "location": "Hong Kong, Hong Kong SAR",
-      "department": "",
-      "url": "https://hk.linkedin.com/jobs/view/group-management-trainee-2027-intake-at-the-bank-of-east-asia-bea-4506215040",
-      "region": "香港",
-      "stage": "校招/应届",
-      "updated_at": "2026-12-29",
-      "score": 99,
-      "summary": "Choose Your Stream. Accelerate Your Future.",
-      "jd_text": "Choose Your Stream. Accelerate Your Future.\nThe future of banking isn't one-size-fits-all. Neither is your career.\nAt The Bank of East Asia (BEA), we're transforming our Group Management Trainee Programme to develop the next generation of banking leaders through focused career pathways, meaningful business exposure, and accelerated growth opportunities.\nAs Hong Kong's largest independent local bank, with a strong presence across Greater China and international markets, we offer ambitious graduates the opportunity to build expertise, make an impact, and shape the future of banking from day one.\nIntroducing Our New Streamed Management Trainee Programme\nOur enhanced two-year Group Management Trainee Programme is designed around three strategic streams aligned with the Bank's future growth priorities. Instead of being a generalist, you'll build deeper expertise in an area that matches your strengths and aspirations while gaining broad exposure across the Bank.\n(1) Personal Banking & Wealth Management\nHelp shape the future of retail and wealth banking. Gain exposure across the wealth continuum, including:\n• Personal Banking\n• Wealth Management\n• Private Banking\n• Investment Products & Advisory\n• Customer and segment strategies\nDevelop the expertise to serve diverse customer needs and deliver innovative wealth solutions.\n(2) Wholesale Banking\nPower business growth across the region. Build end-to-end expertise in:\n• Corporate Banking\n• Commercial Banking\n• Relationship Management\n• Product & Solution Development\nWork with business clients and help connect them to regional and global opportunities.\n(3) Innovation & Technology\nDrive the future of digital banking. Experience dual exposure across business and technology functions, including:\n• Innovation Office\n• Fintech Developme…",
-      "source_tier": "linkedin_direct",
-      "source_label": "LinkedIn直发",
-      "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4505843212",
       "ats": "linkedin",
       "company": "Jefferies",
@@ -313,7 +291,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -337,6 +315,50 @@
       "is_new": false,
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发"
+    },
+    {
+      "id": "li:guest:4506215040",
+      "ats": "linkedin",
+      "company": "The Bank of East Asia (BEA)",
+      "company_cn": "The Bank of East Asia (BEA)",
+      "track": "投行与银行",
+      "title": "Group Management Trainee (2027 Intake)",
+      "location": "Hong Kong, Hong Kong SAR",
+      "department": "",
+      "url": "https://hk.linkedin.com/jobs/view/group-management-trainee-2027-intake-at-the-bank-of-east-asia-bea-4506215040",
+      "region": "香港",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-29",
+      "score": 97,
+      "summary": "Choose Your Stream. Accelerate Your Future.",
+      "jd_text": "Choose Your Stream. Accelerate Your Future.\nThe future of banking isn't one-size-fits-all. Neither is your career.\nAt The Bank of East Asia (BEA), we're transforming our Group Management Trainee Programme to develop the next generation of banking leaders through focused career pathways, meaningful business exposure, and accelerated growth opportunities.\nAs Hong Kong's largest independent local bank, with a strong presence across Greater China and international markets, we offer ambitious graduates the opportunity to build expertise, make an impact, and shape the future of banking from day one.\nIntroducing Our New Streamed Management Trainee Programme\nOur enhanced two-year Group Management Trainee Programme is designed around three strategic streams aligned with the Bank's future growth priorities. Instead of being a generalist, you'll build deeper expertise in an area that matches your strengths and aspirations while gaining broad exposure across the Bank.\n(1) Personal Banking & Wealth Management\nHelp shape the future of retail and wealth banking. Gain exposure across the wealth continuum, including:\n• Personal Banking\n• Wealth Management\n• Private Banking\n• Investment Products & Advisory\n• Customer and segment strategies\nDevelop the expertise to serve diverse customer needs and deliver innovative wealth solutions.\n(2) Wholesale Banking\nPower business growth across the region. Build end-to-end expertise in:\n• Corporate Banking\n• Commercial Banking\n• Relationship Management\n• Product & Solution Development\nWork with business clients and help connect them to regional and global opportunities.\n(3) Innovation & Technology\nDrive the future of digital banking. Experience dual exposure across business and technology functions, including:\n• Innovation Office\n• Fintech Developme…",
+      "source_tier": "linkedin_direct",
+      "source_label": "LinkedIn直发",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72873",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Business Process Analyst, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Business-Process-Analyst--Intern_JR-72873",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-28",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "is_new": false
     },
     {
       "id": "li:guest:4505551149",
@@ -405,28 +427,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72873",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Business Process Analyst, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Business-Process-Analyst--Intern_JR-72873",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-27",
-      "score": 99,
-      "summary": "FIND YOUR 'BETTER' AT Blue Cross",
-      "jd_text": "FIND YOUR 'BETTER' AT Blue Cross\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout the Role\nMain responsibilities involve creating comprehensive business process maps and process documents to support familiarization journey for new-hire. This role provides a broad exposure in various insurance functions and creates values by improving onboarding experience.\nRoles and Responsibilities:\n• Use Visio or other process modelling tools to create clear and comprehensive business process maps and supporting documentation\n• Collaborate with cross-functional teams to gather relevant onboarding contents (e.g. IT, Operations, Management)\n• Design and develop engaging presentations, handbooks and informational documents for new-hires / cross-functional teams’ reference\n• Contribute to the development of checklists, quick reference guides and other tools to enable an effective new-hire onboarding\n• Provide insights and recommendations for improving the overall new hire experience\nMinimum Job Requirements:\n• University students major in business, economics, human resources, information systems or related field.\n• Good analytical and problem-solving skills\n• Good communication and interpersonal skills\n• Proficiency in Microsoft Office and Visio\nOthers:\n• You are required to obtain the relevant license(s) if your job involves regulated activities\nBuild a career with us as we help…",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4504723875",
       "ats": "linkedin",
       "company": "AIA Hong Kong",
@@ -467,7 +467,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -489,7 +489,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -511,7 +511,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -533,7 +533,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -555,7 +555,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -577,7 +577,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -599,7 +599,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -621,7 +621,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -643,7 +643,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -665,7 +665,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -687,7 +687,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -709,7 +709,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -731,7 +731,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -753,7 +753,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -775,7 +775,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -797,7 +797,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -819,7 +819,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -841,7 +841,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -863,7 +863,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -889,6 +889,28 @@
       "is_new": false
     },
     {
+      "id": "wd:aia:JR-72833",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Internal Audit Data Analytics, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Internal-Audit-Data-Analytics--Intern_JR-72833",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-24",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4506194761",
       "ats": "linkedin",
       "company": "Amazon",
@@ -907,7 +929,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -929,7 +951,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -955,28 +977,6 @@
       "source_label": "LinkedIn直发"
     },
     {
-      "id": "wd:aia:JR-72833",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Internal Audit Data Analytics, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Internal-Audit-Data-Analytics--Intern_JR-72833",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-23",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
       "id": "li:guest:4504674698",
       "ats": "linkedin",
       "company": "WeLab Bank",
@@ -996,7 +996,7 @@
       "source_label": "LinkedIn直发",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "li:guest:4504920305",
@@ -1033,13 +1033,13 @@
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-22",
-      "score": 99,
+      "score": 98,
       "summary": "As a bolttech intern you will....",
       "jd_text": "Job Description\nAs a bolttech intern you will....\nHave the opportunity to gain on-the-job experience and training, exposure to exciting opportunities including managing your own project. You will be embedded in a team working along side some of our best SMEs. You will also be supported by our intern program which offers a structured learning experience.\nYou will be working with the Group Internal Audit team located in Hong Kong, Singapore, Taiwan and Indonesia.\nYou will have the opportunity to…\n• Explore, design, build and test practical AI agents, automation tools and data driven solutions for Internal Audit, including document review, evidence extraction, control testing and audit reporting.\n• Work alongside experienced auditors, participate in audit assignments, and interact with key business process owners across different functions.\n• Gain practical exposure to internal audit methodologies, risk and control assessments, continuous auditing, and transformation initiatives.\nWhat We Are Looking For…\n• Currently pursuing a degree in Accounting, Finance, Information Systems, Computer Science, Data Analytics or a related discipline.\n• Curious, proactive and self-motivated, with a willingness to learn, experiment with new technologies and explore innovative solutions.\n• Strong interest in AI, automation and emerging technologies. Familiarity with AI agents or automation tools, such as Amazon Kiro, Amazon Quick, Microsoft Power Automate or Microsoft Copilot Studio, would be an advantage but is not required.\n• Comfortable working with data, with experience using Excel, Power BI, SQL or Python for data analysis and visualisation considered an advantage.\n• No prior audit experience is required, but an interest in internal audit, risk management and internal controls is expect…",
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1055,13 +1055,13 @@
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-22",
-      "score": 98,
+      "score": 95,
       "summary": "The Hong Kong Student Work Placement is a 6-month placement that allows students to apply their academic knowledge in a real-world bankin…",
       "jd_text": "The Hong Kong Student Work Placement is a 6-month placement that allows students to apply their academic knowledge in a real-world banking environment, make meaningful contributions to our teams, and develop the professional and personal skills needed for their future careers.\nProgramme details\n• Placement period: 6 July 2027 – 31 December 2027\n• Duration: 6 months\n• Applications open: 16 December 2026\n• Applications close: 30 April 2027\nWho you are\nWe’re looking for undergraduate students from local or overseas universities, studying any degree or discipline.\nYou could be a great fit if you enjoy working with others, communicate clearly and want to learn through real experience, not just theory. You ask questions, stay open to feedback and like building relationships as you go. You’re curious, proactive and ready to contribute in a professional environment.\nYou don’t need to study finance to belong here. What matters most is your mindset, your willingness to learn and how you work with people.\nWhat you’ll do\nDuring your six-month placement, you’ll work on real HSBC projects and support day-to-day team activity in a live banking environment. You’ll build workplace confidence, develop practical skills and get a clearer view of how a global bank operates.\nDepending on your team, you could support projects, help coordinate tasks, contribute ideas, work with data, prepare materials for stakeholders or help improve how work gets done. Along the way, you’ll learn from experienced colleagues and see how different teams come together to deliver for customers, clients and the wider business.\nFor year 1 and 2 students, this is a chance to explore financial services and experience HSBC early in your academic journey.\nFor penultimate year students, this placement is a valuable step…",
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1077,13 +1077,13 @@
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-22",
-      "score": 98,
+      "score": 95,
       "summary": "In this position you will....",
       "jd_text": "Job Description\nIn this position you will....\nHave the opportunity to gain on-the-job experience and training, exposure to exciting opportunities including managing your own project. You will be embedded in a team working along side some of our best SMEs. You will also be supported by our intern program which offers a structured learning experience.\nYou will be working with the Capital Markets team located in Hong Kong and:\n• Be part of one of the leading InsurTech ecosystems in the world\n• Understand bolttech’s positioning in the embedded insurance sector\n• Get to know the entire buyside M&A process, from deal screening to completion\n• Being involved in group strategy projects across Asia\n• Support investor discussions and be integral part to manage investor relations\n• Significant exposure to senior management\n• Learn the fundamental skill sets required as M&A analyst\nYou will have the opportunity to…\n• Support day to day execution of M&A and strategy projects, including preparation of presentations, financial models and deal documents\n• Assess investment opportunities by conducting comprehensive market and company research and prepare assessment reports\n• Perform financial analysis and assist in valuation exercises\n• Participate in M&A due diligence sessions\n• Assist on preparing recurring business review and project status reports to management and key stakeholders\nWhat We Are Looking For…\n• A student or recent graduate with strong academic background in Finance / Accounting / Economics or similar subject with strong analytical background\n• Strong technical background and excellent excel and power point skills\n• Strong analytical and problem solving skills\n• Strong communication skills in verbal and written English",
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1099,7 +1099,7 @@
       "region": "香港",
       "stage": "实习/PTA",
       "updated_at": "2026-12-22",
-      "score": 98,
+      "score": 95,
       "summary": "FIND YOUR 'BETTER' AT Blue Cross",
       "jd_text": "FIND YOUR 'BETTER' AT Blue Cross\nWe don’t simply believe in being ‘The Best’. We believe in better - because there’s no limit to how far ‘better’ can take us.\nWe believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives.\nIf you believe in better, we’d love to hear from you.\nAbout The Role\nCustomer Centricity - This role contributes to the delivery of customer outcomes that are reliable, thoughtful, and create meaningful impact for customers and society. The role holder is expected to embed a customer first mindset in all decisions and actions by developing a clear understanding of customer needs, taking end to end ownership to resolve issues, and working collaboratively across teams to continuously enhance the customer journey—both directly and indirectly.\nSupport the delivery of digital platform initiatives by conducting research, gathering customer and market insights, and assisting in User Acceptance Testing (UAT), ensuring high-quality digital experiences and contributing to continuous platform enhancement.\nRoles And Responsibilities\n• Research & Analysis\n• Conduct market and competitor research on digital platforms, customer journeys, and emerging trends\n• Gather and synthesize user insights to support platform improvements\n• User Acceptance Testing (UAT) Support\n• Support execution of UAT activities for digital platforms (web/app)\n• Perform functional and user journey testing across platforms\n• Log, track, and follow up on defects with IT and product teams\n• Coordination & Documentation\n• Work closely with product, IT, and business teams to ensure ali…",
       "source_tier": "linkedin_direct",
@@ -1121,7 +1121,7 @@
       "region": "香港",
       "stage": "校招/应届",
       "updated_at": "2026-12-22",
-      "score": 94,
+      "score": 91,
       "summary": "Shape your legendary journey at Louis Vuitton and become the House’s next retail leader with the HORIZONS graduate program!",
       "jd_text": "About The Job\nShape your legendary journey at Louis Vuitton and become the House’s next retail leader with the HORIZONS graduate program!\nHORIZONS is Louis Vuitton’s pathway to leadership. Over 24 months, this rotational program—offered in Retail edition in North Asia—takes graduates to the heart of the House: new teams, new places, new responsibilities. Because excellence is part of our values, we help you grow into it: a development path built around each graduate, senior leadership mentoring, exclusive learning experiences and a global HORIZONS talent community.\nJob responsibilities\nHORIZONS RETAIL PROGRAM:\nDive into the core of our retail business. Through rotations across diverse teams and locations, you will build cross-functional expertise, strengthen your collaboration and networking skills, and discover how your work travels far beyond your team. By the end of the program, you will be ready to become a Team Manager at a retail store, and you will have grown along the way.\n360° VIEW OF RETAIL:\nIf selected, you will join our teams as a Management Trainee and complete several rotational assignments during the 24-month program:\nStage 1 | Retail & Client Discovery (6 months)\n• Work as Client Advisor - Learn in store the foundations of our success: the art of relationship with clients, team coordination and retail operations.\nStage 2 | Business Exposure (3 – 4 months) & Special Assignment (2 - 3 months)\n• Act as an Office Support - Based in the office, collaborate with cross-functional teams to understand how business functions support retail, contributing to impactful projects that see how every part of the House moves as one.\n• Special Assignment - Step into a targeted retail project assignment to apply office insights to store operations, test strategic initiative…",
       "first_seen": "2026-12-27",
@@ -1149,7 +1149,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1171,7 +1171,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1194,7 +1194,7 @@
       "source_label": "LinkedIn直发",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "li:guest:4486915651",
@@ -1216,6 +1216,28 @@
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
       "last_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
+      "id": "wd:aia:JR-72565",
+      "ats": "workday",
+      "company": "AIA",
+      "company_cn": "友邦保险",
+      "track": "买方与资管",
+      "title": "Product Pricing, Intern",
+      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
+      "department": "",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Product-Pricing--Intern_JR-72565",
+      "region": "香港",
+      "stage": "实习/PTA",
+      "updated_at": "2026-12-18",
+      "score": 99,
+      "summary": "",
+      "jd_text": "",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1281,7 +1303,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1303,7 +1325,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1325,7 +1347,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1347,7 +1369,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1369,7 +1391,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1457,7 +1479,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1483,28 +1505,6 @@
       "is_new": false
     },
     {
-      "id": "wd:aia:JR-72565",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Product Pricing, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Product-Pricing--Intern_JR-72565",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-17",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
-      "is_new": false
-    },
-    {
       "id": "gh:thirdbridge:5071819101",
       "ats": "greenhouse",
       "company": "Third Bridge",
@@ -1523,7 +1523,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1545,7 +1545,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1589,7 +1589,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1601,17 +1601,17 @@
       "title": "2027 NEXT Program银保渠道管培生（分公司）",
       "location": "Beijing, Beijing",
       "department": "",
-      "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
       "region": "内地",
       "stage": "校招/应届",
       "updated_at": "2026-12-16",
       "score": 96,
-      "summary": "",
-      "jd_text": "",
+      "summary": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program",
+      "jd_text": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program\nNimble/Evolutionary/X-crossover/Talent\n中宏保险NEXT管理培训生项目，依托体系化轮岗、实战历练与业务赋能，定向培养分公司营销管理与总部职能管理人才，为全公司各条线核心管理梯队储备未来青年领袖。\n在这里，您将迎来\n• 实战深耕 ｜ 跨核心模块轮岗历练，覆盖业务经营、职能拓展、技术赋能等关键领域\n• 定向赋能 ｜ 专属导师带教与定制化成长路径，同步夯实专业功底与管理领导力\n• 一线历练 ｜ 深度参与核心业务与重点攻坚项目，直面真实经营挑战，快速建立全局商业视角\n• 全球视野 ｜ 对接全球化企业平台与资源，拓展职业边界与多元发展可能\n2027招聘方向\n银保渠道管培生\n工作地点：北京\n培养定位：扎根分公司银保业务体系，统筹银行渠道合作、产品推动、机构运营等核心模块，打造银保业务领域专业管理人才。\n投递要求：\n• 认同金融保险行业价值，对银保领域具备强烈的事业进取心与成就导向\n• 海内外院校本科及以上学历，专业不限，全职工作经验不超过2年\n• 具备金融行业、银行渠道相关实习或项目经历，熟悉银保业务生态者优先\n• 具备出色的渠道资源整合能力与商务谈判素养，能够统筹推动跨机构合作落地\n• 对银保业务模式与产品运营体系有系统认知与深耕意愿，具备敏锐的业务洞察力\n• 商务英语读写熟练，可顺畅适应跨国企业工作场景\n招聘流程\n简历投递（10-11月） ➡ AI测评 ➡ HR面试（11-12月） ➡ 业务面试 ➡ 发放offer（次年1-2月）\n关于中宏保险\n中宏人寿保险有限公司是国内**中外合资人寿保险公司，由加拿大宏利旗下的宏利人寿保险（国际）有限公司和中国中化核心成员——中化集团财务有限责任公司合资组建。中宏保险成立于1996年11月，为近300万客户提供专业的金融保险服务。目前，中宏保险在上海、北京、广东、浙江、江苏、四川、山东、福建、重庆、辽宁、天津、湖北、河北、湖南和陕西等地的50多个城市稳步发展，不断迈向全国。中宏保险深耕经营中国保险市场，致力于为公众提供稳健可靠、深受信赖和具有远见的保险产品和服务。\n与你同行 成就更好\nWhere will better take you\nAbout Manulife and John Hancock\nManulife Financial Corporation is a leading international financial services provider, helping people make their decisions easier and lives better. To learn more about us, visit https://www.manulife.com/en/about/our-story.html .\nManulife is an Equal Opportunity Employer\nAt Manulife/John Hancock, we embrace our diversity. We strive to attract, develop and retain a workforce that is as diverse as the customers we serve and to foster an inclusive work environment that embraces the strength of cultures and individuals. We are committed to fair recruitment, retention, advancement and compensation, and we administer all of our practices and programs without discrimination on the basis of race, ancestry, place of origin, colour, ethnic origin, citizenship, religion or religious beliefs, creed, sex (inc…",
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1655,7 +1655,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1699,7 +1699,7 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1721,7 +1721,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1875,7 +1875,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1897,7 +1897,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1919,7 +1919,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1956,14 +1956,14 @@
       "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Group-Office/Actuarial-Intern_JR-72301",
       "region": "香港",
       "stage": "实习/PTA",
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-05",
       "score": 99,
       "summary": "",
       "jd_text": "",
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -2009,50 +2009,6 @@
       "is_new": false,
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发"
-    },
-    {
-      "id": "wd:aia:JR-72159",
-      "ats": "workday",
-      "company": "AIA",
-      "company_cn": "友邦保险",
-      "track": "买方与资管",
-      "title": "Digital Platform, Intern",
-      "location": "Hong Kong, HK-AIA Hong Kong & Macau",
-      "department": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Digital-Platform--Intern_JR-72159",
-      "region": "香港",
-      "stage": "实习/PTA",
-      "updated_at": "2026-12-02",
-      "score": 99,
-      "summary": "",
-      "jd_text": "",
-      "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "is_new": false,
-      "source_tier": "official_ats",
-      "source_label": "官网直抓"
-    },
-    {
-      "id": "li:guest:4495169063",
-      "ats": "linkedin",
-      "company": "Jefferies",
-      "company_cn": "Jefferies",
-      "track": "投行与银行",
-      "title": "2027 Equities Sales & Trading Summer Analyst – High Touch Trading – Hong Kong",
-      "location": "Hong Kong, Hong Kong SAR",
-      "department": "",
-      "url": "https://hk.linkedin.com/jobs/view/2027-equities-sales-trading-summer-analyst-%E2%80%93-high-touch-trading-%E2%80%93-hong-kong-at-jefferies-4495169063",
-      "region": "香港",
-      "stage": "2027暑期",
-      "updated_at": "2026-12-02",
-      "score": 99,
-      "summary": "Jefferies Group LLC is a global, full-service investment banking firm headquartered in the U.S. Focused on serving clients for nearly 60…",
-      "jd_text": "About Us\nJefferies Group LLC is a global, full-service investment banking firm headquartered in the U.S. Focused on serving clients for nearly 60 years, Jefferies is a leader in providing insight, expertise and execution to investors, companies and governments.\nOur firm provides a full range of investment banking, advisory, sales and trading, research and wealth management services across all products in the Americas, Europe and Asia. Jefferies Group LLC is a wholly-owned subsidiary of Jefferies Financial Group Inc. (NYSE: JEF), a diversified financial services company.\nHow Our Program Works & What You Can Expect\nThe Jefferies’ Equities Sales & Trading Summer Analyst Program provides the cohort with the unique opportunity to gain insight into a global, client-focused investment bank and experience an entrepreneurial environment where employees have the opportunity to make an immediate impact and are rewarded for performance. You’ll be exposed to Jefferies’ full range of products and leading industry expertise. Our lean team structure will not only provide you with unparalleled hands-on experience, but will help you develop lasting personal and professional relationships with peers and senior professionals that will serve as the foundation for a successful career.\nIn addition to the day-to-day responsibilities, Summer Analysts are encouraged to think creatively, offer their input, and add value to the team from day one. As with everyone at Jefferies, Summer Analysts are expected to pursue their projects with excellence, a collaborative spirit, and with the highest levels of integrity.\nSummer Analysts will focus on real-life on the job learning, with colleagues serving as both instructors and mentors. Each of them will also have the opportunity to review their professiona…",
-      "source_tier": "linkedin_direct",
-      "source_label": "LinkedIn直发",
-      "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
-      "is_new": false
     }
   ]
 }
