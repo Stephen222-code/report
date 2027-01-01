@@ -1,7 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:17:01",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02 07:04:24",
+  "latest_date": "2027-01-02",
   "dates": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -21,6 +22,954 @@
     "2026-12-16"
   ],
   "articles": [
+    {
+      "id": "e1cce90853c4",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "贵州省印发稳经济政策举措：大力实施“数据赋能人工智能”行动，支持重点领域数据集建设",
+      "fact": "1 月 1 日科创板电报报道，贵州省政府办公厅近日印发《贵州省巩固拓展经济稳中向好的若干政策举措》，明确支持企业加快“智改数转”项目提升数智化水平，并大力实施“数据赋能人工智能”行动，围绕文旅、医疗、教育、矿产等重点领域支持建设一批应用广泛、带动性强的高质量数据集项目。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579165",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "ac977271eac6",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "融资",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "物理 AI 底层技术公司飞捷科思完成股改，同期获数亿元 A2 轮融资",
+      "fact": "1 月 1 日《科创板日报》获悉，物理 AI 底层技术公司飞捷科思智能科技（上海）有限公司已完成股份制改造并正式更名为飞捷科思智能科技（上海）股份有限公司；同期该公司完成数亿元 A2 轮融资，由优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌投资、硅港资本、银盛泰资本等机构参投，募集资金将主要用于核心技术研发、产业合作拓展与商业化应用推进。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579195",
+      "is_followup": false,
+      "metrics": [],
+      "deal": {
+        "target": "物理 AI 底层技术公司飞捷科思",
+        "deal_type": "融资",
+        "stage": "后期",
+        "round": "股权融资",
+        "amount": "数亿元",
+        "valuation": "—",
+        "multiple": "—",
+        "investors": "优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌",
+        "is_mega": true
+      }
+    },
+    {
+      "id": "a401384cb8a5",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "摩根士丹利预测 2027 年全球 AI 芯片融资规模达 3500 亿美元（+135%），高盛看高至 3200 亿美元",
+      "fact": "继此前华尔街收紧芯片抵押信贷期限引发算力融资关注后，1 月 1 日科创板电报援引媒体报道，摩根士丹利预计 2027 年全球 AI 领域通过芯片融资募集资金将达 3500 亿美元，较上一年 1490 亿美元同比大增 135%，传统无担保企业债占比将持续下滑而以半导体为质押标的的融资占比将抬升；高盛预计 2027 年芯片融资飙升至 3200 亿美元，超越数据中心建设融资的 2250 亿美元（因芯片设备每三至五年即需迭代换新）；摩根大通进一步测算，到 2031 年半导体采购融资需求将达数据中心建设融资需求的四倍。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579189",
+      "is_followup": true,
+      "metrics": [
+        {
+          "v": "3500亿美元",
+          "hl": "warn"
+        },
+        {
+          "v": "+135%",
+          "hl": "up"
+        },
+        {
+          "v": "3200亿美元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "b90414afc326",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "富士通计划自 2027 财年起五年内向量子领域投资 3000 亿日元",
+      "fact": "1 月 1 日科创板电报援引媒体报道，富士通计划从 2027 财年起在未来五年内向量子领域投入 3000 亿日元，加速前沿量子计算研发与产业布局。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579104",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "14834c5c764a",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "华为乾崑智驾 2026 年研发投入近 200 亿元，云端智算规模达 60 EFLOPS 占全国 2%",
+      "fact": "1 月 1 日 36 氪援引界面报道，华为乾崑智驾 2026 年研发投入接近 200 亿元，其中云端训练算力投入达 80 亿元，云端智算规模达到 60 EFLOPS，约占全国智算总规模的 2%。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4136901824669440",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "200亿元",
+          "hl": "warn"
+        },
+        {
+          "v": "2%",
+          "hl": "warn"
+        },
+        {
+          "v": "80亿元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "9c09ee8fbf1c",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "TechCrunch：海外社媒竞推 AI 可控算法工具，Threads 与 Instagram 等向用户开放推荐流调优权",
+      "fact": "1 月 1 日 TechCrunch 报道，Threads、Instagram、Bluesky 与 TikTok 等社交平台正借助 AI 将部分推荐流控制权交还用户：Threads 于 2026 年 6 月上线私密版“Your Algo”（升级自 2 月公开版“Dear Algo”），允许用户设定 1、3 或 7 天内增减特定话题内容；Instagram 亦于同月推出“Your Algorithm”，向用户展示决定信息流的核心主题并支持主动增删调优，推动社媒从单一频道向可定制流媒体形态演进。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "b5a3434dcc3d",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [
+        "新赛道/估值锚"
+      ],
+      "title": "TechCrunch：SPAC 卷土重来，2026 年 6 家机器人硬科技初创借壳上市创 2021 年来新高",
+      "fact": "1 月 1 日 TechCrunch 援引 PitchBook 数据报道，面对硬件研发的高资本门槛，2026 年近十余家机器人相关企业通过传统 IPO、反向收购或 SPAC 登陆美股，其中 6 家防务、航天与交通领域机器人初创借 SPAC 完成上市，创 2021 年（18 家）以来新高；代表案例包括 11 月与 Churchill Capital Corp XI 合并登陆纳斯达克的人形机器人厂商 Agility，以及 Quantum Space、Merlin Labs、Einride 与 Elroy Air，另有 May Mobility、FORT Robotics、PlusAI、Ursa Major 与 Dronamics 等 SPAC 交易预计 2027 年交割，Exyn Technologies 与 Swarmer 则走传统 IPO 路径。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "6141e0caf455",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [
+        "新赛道/估值锚"
+      ],
+      "title": "TechCrunch 披露 FAA 零成本获 Air Space Intelligence 最高 10% 认股权证，美政府持股私有初创增至约 30 家",
+      "fact": "继昨日美国 FAA 签署协议拟入股估值 30 亿美元空域 AI 承包商 Air Space Intelligence（ASI）后，TechCrunch 披露协议细节：FAA 所获认股权证覆盖 ASI 最高 10% 股权、无前期成本且无强制行权义务；ASI 成立于 2018 年，去年 10 月完成由 Spark Capital 领投的 3.25 亿美元 C 轮融资（估值 30 亿美元，a16z、Craft Ventures 与 Citadel Securities 关联方参投），并于 6 月获 FAA 12 年期约 8.75 亿美元合同负责 SMART 与流量管理数据服务系统，但资深空管员 Michael Rejent 本月曾举报 SMART 仓促上线引发操作混乱与安全隐患；该交易使美国政府持有股权或认股权证的私有初创增至约 30 家。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "is_followup": true,
+      "metrics": [
+        {
+          "v": "10%",
+          "hl": "warn"
+        },
+        {
+          "v": "30亿美元",
+          "hl": "warn"
+        },
+        {
+          "v": "3.25亿美元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "0e84031f1039",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "产品",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "SpaceXSI 发布新一代旗舰模型 Grok 5 Beta：22 万张 GPU 训练 11 天，马斯克转发反驳“蒸馏”质疑",
+      "fact": "继昨日马斯克回应 SpaceX 暂停使用 Anthropic 模型风波后，当地时间 12 月 31 日 SpaceX 超级智能部门（SpaceXSI）发布专为编程、工程与知识工作打造的新一代旗舰模型 Grok 5 Beta，动用 22 万张英伟达 GPU 耗时 11 天训练完成；在 SpaceX 星舰制导导航控制（GNC）极限测试中得 94.8%（上一代 Grok 4.7 为 33.1%），在特斯拉固件工程测试中以 85.3% 超越 Claude Opus 5.6（82.7%）、GPT-6.3 Astra（82.0%）及 Gemini 4 Neon（81.0%），Artificial Analysis 综合智能指数由 34 分跃升至 60 分；CodeBench 4.1 单项任务平均成本 4.27 美元（约为 Opus 5.6 的 27%），单次会话可调度 2.9 万个智能体生成 450 万行代码重建曼哈顿超 4.5 万栋建筑；针对外界关于 Grok 5“蒸馏”自 Anthropic 的传闻，SemiAnalysis 创始人 Dylan Patel 以 GDPx 得分分布及失效模式差异公开反驳，马斯克随后转发回应“确实如此”。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3789368",
+      "is_followup": true,
+      "metrics": [
+        {
+          "v": "94.8%",
+          "hl": "warn"
+        },
+        {
+          "v": "33.1%",
+          "hl": "warn"
+        },
+        {
+          "v": "85.3%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "97f4cfb0792b",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "FCC 明确 Starcloud（星云公司）8.8 万颗太空数据中心节点：2033 年底前发首星、2040 年底前完工",
+      "fact": "继昨日英伟达支持的初创公司 Starcloud 获 FCC 批准建设 8.8 万颗卫星轨道数据中心后，1 月 1 日新华社及科创板电报补充披露部署时间表与硬件路线：FCC 要求星云公司在 2033 年 12 月 30 日前发射首颗卫星，并在 2040 年 12 月 30 日前完成全部卫星部署；该公司已于 2025 年 11 月成功发射搭载英伟达 H100 芯片的“星云-1”测试星验证太空 AI 计算可行性，迭代型号“星云-2”与“星云-3”分别计划于 2027 年与 2028 年发射，规划中的太空数据中心或由 8.8 万颗“星云-3”卫星构成。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579197",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "a1512826af90",
+      "date": "2027-01-02",
+      "sector": "人工智能",
+      "signal": "监管",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "Anthropic 工程主管就用户隐私失误公开道歉：承认向 Sift 误传标题数据，直面 Umber Finch 集体诉讼",
+      "fact": "继昨日 Anthropic 宣布 2027 年将安全列为最高优先后，1 月 1 日公司工程主管 Rahul Patil 发文就近期两起隐私风波致歉并承认沟通迟缓；Claude 官网披露，部分产品的聊天、项目与 Artifact 标题曾被意外发送给反欺诈供应商 Sift（最早追溯至 2024 年 6 月，少数还含 2025 年 9 月至 2026 年 7 月移动端位置数据，不含完整对话及 API、Bedrock、Vertex AI、CLI 等），目前正修复并由 Sift 配合删除；此外 12 月 30 日两名 Claude 订阅用户已在加州北区联邦法院就桌面端自动更新静默分发设备指纹组件 Umber Finch 提起含 11 项诉因的全国性集体诉讼；Patil 承诺公布隐私原则、全面审计供应商、清理不必要数据并加大人员与基建投入。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3789367",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "8f66e545dff6",
+      "date": "2027-01-02",
+      "sector": "半导体",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "韩国 12 月半导体出口额同比暴增 258.5% 至 744.5 亿美元创单月新高，全年达 5342 亿美元",
+      "fact": "1 月 1 日科创板电报报道，韩国产业通商资源部最新数据显示，受全球 AI 数据中心建设及下游补库需求强劲拉动，韩国 2026 年 12 月半导体出口额同比暴增 258.5% 至 744.5 亿美元，创单月历史新高并占当月总出口额的 52.7%；全年芯片出口额达 5342 亿美元，同比增长约 208%；同期 AI 服务器带动计算机出口飙升 421.9%，但存储芯片涨价推高消费电子成本并抑制终端需求，致使 12 月显示面板与无线通信设备出货量逆势下滑。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579210",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "258.5%",
+          "hl": "warn"
+        },
+        {
+          "v": "744.5亿美元",
+          "hl": "up"
+        },
+        {
+          "v": "5342亿美元",
+          "hl": "up"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "f71ffdfaeda0",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "鸿蒙智行 2026 年全年交付 47.6 万台、累计达 167 万台，12 月全系成交均价近 42 万元创年内新高",
+      "fact": "1 月 1 日科创板电报报道，鸿蒙智行 2026 年 12 月交付新车 38,930 台，全系成交均价接近 42 万元创年内新高；2026 年全年交付 47.6 万台，历史累计交付量达到 167 万台。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579167",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "47.6万台",
+          "hl": "warn"
+        },
+        {
+          "v": "167万台",
+          "hl": "warn"
+        },
+        {
+          "v": "42万元",
+          "hl": "up"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "6d9a5a503500",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "零跑汽车 2026 年全年累计交付突破 100 万台（同比增超 68%），全球累计交付超 200 万台",
+      "fact": "1 月 1 日华尔街见闻据零跑汽车公众号报道，2026 年零跑汽车全年累计交付新车超过 100 万台，同比增长超过 68%，全球历史累计交付量正式突破 200 万台。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "100万台",
+          "hl": "up"
+        },
+        {
+          "v": "68%",
+          "hl": "warn"
+        },
+        {
+          "v": "200万台",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "9c8cf645200e",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "融资",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "蔚来 2026 年全年交付 40.45 万台（+24.1%）创新高，李斌披露神玑芯片独立拆分及两轮融资",
+      "fact": "1 月 1 日 36 氪与华尔街见闻报道，蔚来 2026 年 12 月交付 35,581 台（环比增 3.7%，蔚来 17,280 台、乐道 7,401 台、萤火虫 10,900 台同比增 53.9% 连四月新高），Q4 交付 104,150 台，全年交付 404,451 台（+24.1%）创新高，累计交付 1,402,043 台；李斌新年全员信披露下半年终端交付与成交均价超主流豪华品牌，神玑芯片公司已完成独立拆分及两轮融资且 5nm 智驾芯片 NX9031X 累计装车超 50 万颗，自研大圆柱电池已小规模生产计划今年量产上车，展望 2027 年预计 Q4 纯电新车渗透率破三分之二，将上市第三代 ES6 与乐道智能双舱中大型 SUV 并至少新建 1000 座换电站。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137077185292032",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "40.45万台",
+          "hl": "warn"
+        },
+        {
+          "v": "+24.1%",
+          "hl": "up"
+        },
+        {
+          "v": "3.7%",
+          "hl": "warn"
+        }
+      ],
+      "deal": {
+        "target": "蔚来 2026 年全年交付 40.45 万台（+24.1…",
+        "deal_type": "融资",
+        "stage": "后期",
+        "round": "股权融资",
+        "amount": "未披露",
+        "valuation": "—",
+        "multiple": "—",
+        "investors": "—",
+        "is_mega": false
+      }
+    },
+    {
+      "id": "23539f5c7612",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "美总统签署《2026 年网联汽车安全法案》成法，中国商务部、中汽协及机电商会齐声坚决反对并称将适时反制",
+      "fact": "美东时间 12 月 31 日白宫宣布特朗普已于 12 月 30 日签署《2026 年网联汽车安全法案》成法，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒；1 月 1 日中国商务部新闻发言人回应称，美方做法是典型的单边主义与保护主义措施，严重违反世贸组织最惠国待遇和国民待遇原则、性质极其恶劣，中方坚决反对并将适时公布反制措施；同日中汽协与中国机电产品进出口商会亦分别发声表示严重关切和坚决反对，支持中国政府采取必要措施维护产业合法权益。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2579194",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "37f1de40e829",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "特朗普将加拿大汽车及核心零部件关税提至 35%（赴美扩产可享 10% 优惠），加总理卡尼称将采取适当行动",
+      "fact": "当地时间 12 月 31 日白宫发布两份总统公告：一是依据 232 条款将原产加拿大的指定乘用车及核心汽车零部件附加关税提高至 35%（符合 USMCA 优惠条件者仅就非美国含量部分计征，生效日由商务部公布且不晚于通知后一周）；二是设立投资激励计划，承诺最迟 2027 年 12 月 31 日启动美国本土汽车/发动机新建或扩建产能并获批的企业（不限加企），可享 10% 综合关税或 20% 非美含量关税及配套设备免税，违约将面临追溯追缴与罚款；特朗普称美加正接近达成协议但须保留关税施压；1 月 1 日加拿大总理卡尼强硬回应称美方关税基于错误事实且毫无道理、损害北美汽车产业，加方正在审查并将毫不犹豫采取适当行动。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3789351",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "35%",
+          "hl": "warn"
+        },
+        {
+          "v": "10%",
+          "hl": "warn"
+        },
+        {
+          "v": "20%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "41aab0afab5d",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [
+        "反常识数据"
+      ],
+      "title": "极氪 2026 年全年交付 38.19 万辆（+70.4%），海外销量超 12 万辆暴增逾 360%",
+      "fact": "1 月 1 日 36 氪与华尔街见闻报道，极氪公布 2026 年全年交付新车 381,927 辆，同比增长 70.4%，年度目标达成率 127.3%；全年全球平均客单价超 43.5 万元，海外销量突破 12 万辆（同比增超 360%）位居中国高端汽车出口第一，业内预计其 2027 年出口占比有望接近 50%。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137118957954823",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "+70.4%",
+          "hl": "up"
+        },
+        {
+          "v": "360%",
+          "hl": "warn"
+        },
+        {
+          "v": "70.4%",
+          "hl": "up"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "6d6a236d3fce",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "我国在西藏完成“云川 10000”万米级浮空风电试验验证，最大驻空海拔 10017 米创纪录",
+      "fact": "1 月 1 日 36 氪援引央视新闻报道，“云川 10000”万米级浮空风电验证试验在西藏顺利完成，最大驻空海拔达到 10,017 米，刷新系留浮空器稳定驻空高度纪录；该系统利用充氦浮空平台将涵道风轮发电机组送至高空捕获稳定强风并经电缆向地面输电，将我国可利用高空风能边界拓展至海拔万米量级，并同步采集了 4000 米至 10000 米高度层风场与气象一手实测资料。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137175671842563",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "89d99e46f8b0",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [
+        "反常识数据",
+        "新赛道/估值锚"
+      ],
+      "title": "小鹏集团 2026 年全年交付 45.49 万台创历史新高，何小鹏称 2027 年海外销量期望翻倍以上",
+      "fact": "继此前何小鹏宣布小鹏进入全球化 3.0 阶段后，1 月 1 日 36 氪与华尔街见闻报道，小鹏集团 2026 年 12 月交付 60,252 台（同比增 61%，连续 2 个月破 6 万台、连续 3 个月破纪录、连续 5 个月环比增长），Q4 交付 170,530 台，全年累计交付 454,897 台，单月、季度及全年交付量均创历史新高；何小鹏在新年致辞中透露小鹏已进入全球 85 个国家和地区，机器人 IRON 下线、Robotaxi 在广州面向公众开放，2027 年将推出更多全球车型力争海外销量翻倍以上，并推动图灵 AI 智驾登陆欧洲、东南亚、中东及机器人进入门店与机场场景。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4136909461432073",
+      "is_followup": true,
+      "metrics": [
+        {
+          "v": "45.49万台",
+          "hl": "up"
+        },
+        {
+          "v": "61%",
+          "hl": "warn"
+        },
+        {
+          "v": "6万台",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "246d8c8ceefe",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "小米汽车 2026 年全年累计交付超 43 万台，同比增长超 4.4%",
+      "fact": "1 月 1 日 36 氪与华尔街见闻报道，小米创办人兼 CEO 雷军及小米汽车官宣，2026 年小米汽车全年累计交付量超过 43 万台，较 2025 年交付的 41.18 万辆同比增长超过 4.4%。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4136881761232388",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "43万台",
+          "hl": "up"
+        },
+        {
+          "v": "4.4%",
+          "hl": "up"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "04bb6f4e1968",
+      "date": "2027-01-02",
+      "sector": "汽车与能源",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "分析师预估特斯拉 2026 年 Q4 全球交付 48.19 万辆，全年有望破 180 万辆终结两年下滑",
+      "fact": "12 月 31 日科创板电报报道，分析师预估特斯拉 2026 年第四季度全球销量达 481,925 辆；若如期达成，特斯拉全年交付量将超过 180 万辆（接近 2023 年 181 万辆历史高点），从而终结连续两年的销量下滑；受周末及假期影响，官方数据预计周六发布或推迟至周一。",
+      "source": "科创板电报",
+      "url": "https://www.chinastarmarket.cn/detail/2578926",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "4a04f6952036",
+      "date": "2027-01-02",
+      "sector": "公司公告",
+      "signal": "产品",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "微信官宣公众号评论区上线语音留言功能，支持点击收听及转文字",
+      "fact": "1 月 1 日华尔街见闻报道，微信派发文官宣新功能：微信公众号文章底部留言输入框新增麦克风图标（与表情、图片功能并列），用户可在公众号评论区发送语音留言，支持点击收听及转为文字阅读。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "81a564bb9433",
+      "date": "2027-01-02",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "广州中院正式裁定宣告恒大地产集团有限公司破产",
+      "fact": "1 月 1 日 36 氪与华尔街见闻援引第一财经、澎湃报道，全国企业破产重整案件信息网披露广州中院公告显示，法院于 2026 年 8 月 21 日裁定受理广州农商行华夏支行对恒大地产集团有限公司的破产清算申请并指定清算组担任管理人（此前一日深圳中院已一审判处恒大集团罚金 88.2 亿元、恒大地产罚金 70 亿元、许家印无期徒刑）；经专项审计及实际清查，恒大地产不能清偿到期债务且资产不足以清偿全部债务，无人提出重整或和解申请，广州中院于 2026 年 12 月 31 日裁定宣告恒大地产集团有限公司破产。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3789362",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "88.2亿元",
+          "hl": "warn"
+        },
+        {
+          "v": "70亿元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "da6f73001a5c",
+      "date": "2027-01-02",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "币安钱包因安全事件暂停第三方 Relay Protocol 跨链中继服务",
+      "fact": "1 月 1 日华尔街见闻援引界面报道，币安旗下“币安钱包”1 月 1 日宣布，因发生一起安全事件导致第三方“Relay Protocol”停止在所有受支持区块链上的运营，币安钱包已暂停由 Relay Protocol 提供的跨链转移与兑换中继服务，目前尚未明确恢复时间表。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "f1fb8b4e1935",
+      "date": "2027-01-02",
+      "sector": "公司公告",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "巴斯夫印度农业业务分拆方案于 1 月 1 日正式生效，新实体 BASIL 将在印独立上市",
+      "fact": "1 月 1 日 36 氪援引新浪财经报道，巴斯夫印度公司（BASF India Limited）拆分其农业解决方案业务的方案于 2027 年 1 月 1 日正式生效，相关业务已剥离并入独立实体巴斯夫农业解决方案印度有限公司（BASIL）；巴斯夫印度合资格股东将按 1:1 比例获配新公司股份，BASIL 随后将在印度孟买证券交易所（BSE）与国家证券交易所（NSE）独立挂牌上市。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137120013870857",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "3254fef1e1bb",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "美股 2026 年收官个股表现定格：莫德纳涨 764.73% 领跑标普与纳指 100，耐克连跌五年跌 47.11%",
+      "fact": "1 月 1 日华尔街见闻发布 2026 年美股成分股完整终榜：标普 500 指数全年累涨 6.14%（纳指涨 5.38%、道指涨 3.03%），莫德纳暴涨 764.73% 领跑标普与纳指 100，Okta、戴尔科技、闪迪至少涨 182%，美光、希捷（+118.9%）、AMD（+117.77%）、HPE（+105.8%）及西部数据（+101.18%）居前；跌幅榜中 Coinbase 跌 58.23%、财捷跌 57.91%、Reddit 跌 54.38%、波士顿科学跌 51.86%、耐克跌 47.11% 连跌五年、Adobe 跌 42.34%、甲骨文跌 42.31%、Salesforce 跌 42.23% 连跌三年，收官日 Anthropic 收跌超 5%。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "764.73%",
+          "hl": "warn"
+        },
+        {
+          "v": "47.11%",
+          "hl": "down"
+        },
+        {
+          "v": "6.14%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "b4bf97014624",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [
+        "反常识数据"
+      ],
+      "title": "美国 1 月 1 日起将进口橱柜及浴室柜关税翻倍至 50%，部分软体木制品关税提至 30%",
+      "fact": "1 月 1 日华尔街见闻报道，美国对进口橱柜和浴室柜征收的关税定于 2027 年 1 月 1 日翻倍至 50%（较原定时间推迟一年生效），同时部分软体木制品的进口关税由 25% 上调至 30%。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "50%",
+          "hl": "warn"
+        },
+        {
+          "v": "30%",
+          "hl": "warn"
+        },
+        {
+          "v": "25%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "6a67422875a0",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "特朗普跨年夜海湖庄园表态称中美关系“非常好”，期待出现积极进展",
+      "fact": "1 月 1 日华尔街见闻援引东西问报道，当地时间 2026 年 12 月 31 日晚间，美国总统特朗普在佛罗里达州棕榈滩海湖庄园跨年夜晚宴上就中美关系表态称，目前美国与中国的关系非常好且将继续保持这种良好关系，美中关系取得了很大进展，期待发生一些好的事情。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "ef57452c4e5e",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "特朗普称对伊朗“没有迫在眉睫的行动”，伊朗宣布捣毁涉摩萨德 18 人武器走私网络",
+      "fact": "继昨日霍尔木兹海峡再发四艘油轮爆炸、特朗普未决动武后，当地时间 12 月 31 日晚特朗普回应媒体关于“伊朗南部多地发生爆炸”提问时表示尚未听说此事，称对伊朗“没有迫在眉睫的行动”，但在被问及是否筹划恢复打击时称“无可奉告”；同日据伊朗国家广播电视台及新华社报道，伊朗情报部门捣毁一个与以色列摩萨德有关联的武器走私网络，逮捕全部 18 名成员。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "3766d457ba8c",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "特朗普称在古巴问题上“所有选项都在”，美驻古使馆再促美国公民考虑离境",
+      "fact": "继此前美古空袭风波发酵、古巴否认谈判后，1 月 1 日华尔街见闻援引 CNN 记者发文报道，特朗普称在古巴问题上“所有选项都在”；当地时间 12 月 31 日，美国驻古巴大使馆再次发布安全提醒称当地安全形势依然复杂且可能迅速变化，建议在古美国公民减少公共场所露面并考虑离开古巴。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "a9f7da85cc9d",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "澳门 12 月幸运博彩毛收入同比降 4.2% 好于预期，2026 全年微增 0.1%",
+      "fact": "1 月 1 日华尔街见闻报道，澳门 2026 年 12 月幸运博彩毛收入同比下降 4.2%，优于市场预期的 -7.7%；2026 年 1–12 月全年幸运博彩毛收入累计同比增长 0.1%。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "4.2%",
+          "hl": "warn"
+        },
+        {
+          "v": "0.1%",
+          "hl": "warn"
+        },
+        {
+          "v": "-7.7%",
+          "hl": "down"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "3424965a9792",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [
+        "反常识数据"
+      ],
+      "title": "深圳 2026 年一二手商品房网签 12.58 万套（+2%），二手住宅占比首超六成",
+      "fact": "1 月 1 日华尔街见闻据乐有家研究中心监测报道，2026 年全年深圳一二手商品房合计网签约 12.58 万套，同比增长 2%；其中商品住宅合计网签 90,990 套（同比微跌 3%），一手住宅预售 21,031 套（降 14%）、现售 14,327 套（增 7%，现售占比由 35% 升至 41%），二手商品住宅网签 55,632 套（微降 1%），二手住宅占比由 53% 升至 61% 首次突破六成。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "+2%",
+          "hl": "up"
+        },
+        {
+          "v": "2%",
+          "hl": "up"
+        },
+        {
+          "v": "3%",
+          "hl": "down"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "7222cdb772ec",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "我国首部《医疗保障法》1 月 1 日起正式施行，夯实多层次医保与长护险法治底座",
+      "fact": "1 月 1 日华尔街见闻报道，我国医疗保障领域首部基础性、综合性法律《医疗保障法》自 2027 年 1 月 1 日起正式施行，将多年行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利与义务，夯实多层次医疗保障体系，并为长期护理保险制度提供法律支撑。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "36121707d6a5",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "国内品牌金饰克价结束四连跌集体上调：周生生单日涨 18 元报 1076 元/克",
+      "fact": "1 月 1 日 36 氪援引财联社报道，国内品牌金饰克价在连续 4 天下跌后于元旦集体上调：周生生金饰克价报 1,076 元（单日涨 18 元），老凤祥足金饰品克价报 1,075 元（单日涨 15 元），周大福金饰克价报 1,075 元（单日涨 13 元）。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137121024058889",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "3f0e92740f45",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "北京 2026 年二手住宅网签约 18.1 万套（+4%），年度交易规模创近五年新高",
+      "fact": "1 月 1 日华尔街见闻报道，北京链家研究院据市住建委数据统计，2026 年 12 月北京市二手住宅网签 15,524 套（环比增 3.9%、同比降 9.7%），2026 年全年二手住宅网签量约 18.1 万套，较 2025 年增长 4.0%，创近五年最高水平，年内价格走势保持稳定。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "+4%",
+          "hl": "up"
+        },
+        {
+          "v": "3.9%",
+          "hl": "warn"
+        },
+        {
+          "v": "9.7%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "1612ecee53ba",
+      "date": "2027-01-02",
+      "sector": "宏观与市场",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "上海 2026 年二手房网签突破 29.24 万套（+15%）创近五年新高，二手房价连续 10 个月环比上涨",
+      "fact": "1 月 1 日华尔街见闻援引一财及安居客上海统计报道，2026 年上海全年累计网签二手房 292,418 套（含商业），同比多卖 38,303 套、增长约 15% 创近五年新高，其中 12 月成交 24,183 套（连续 10 个月破 2.3 万套、连续 3 个月破 2.4 万套）；国家统计局数据显示自 2026 年 2 月以来上海二手房价已连续 10 个月环比上涨，并于 9 月实现同比回升、11 月同比涨幅扩大至 3.3%。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/hk-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "+15%",
+          "hl": "up"
+        },
+        {
+          "v": "15%",
+          "hl": "up"
+        },
+        {
+          "v": "3.3%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "a6aeaed33e87",
+      "date": "2027-01-02",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "美国已有 5 个州因网络攻击进入紧急状态：弗吉尼亚州社保系统遇袭启动 45 天紧急状态",
+      "fact": "继此前美国联邦及多地政府机构遭遇 AI 驱动网络攻击潮后，1 月 1 日华尔街见闻报道，美国弗吉尼亚州社会保障系统相关网站遭网络攻击，州政府于 2026 年 12 月 31 日宣布进入为期 45 天的紧急状态，成为美国近期第 5 个因网络攻击宣布进入紧急状态的州。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": true,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "807d3c2b78d1",
+      "date": "2027-01-02",
+      "sector": "其他",
+      "signal": "监管",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "希腊 15 岁以下人群社交媒体禁令 1 月 1 日起正式生效，违规平台最高罚全球营业额 6%",
+      "fact": "1 月 1 日华尔街见闻援引央视新闻报道，希腊议会于 2026 年 10 月通过的禁止 15 岁以下人群使用社交媒体的法案自 2027 年 1 月 1 日起正式生效，互联网平台须承担用户年龄核验职责，违规者最高可被处以全球营业额 6% 的罚款。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "6%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "e7068739e252",
+      "date": "2027-01-02",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "安全机构预警漏洞利用工具包“d0wnp0ur”：全球约 3.5 亿部未升 iOS 27.3 的 iPhone 恐临账户接管风险",
+      "fact": "1 月 1 日华尔街见闻援引路透社报道，移动安全公司 iVerify 与浏览器安全公司 Report URI 警示，身份不明的黑客正加紧开发串联近期两个漏洞的利用工具包“d0wnp0ur”，一旦得手可通过窃取网络流量数据绕过密码、短信验证码乃至安全密钥直接登录受害者账户；iVerify 估算全球仍有多达 3.5 亿部 iPhone 未升级至最新版 iOS 27.3，相当于每 3 部在用 iPhone 中就有 1 部面临威胁。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/live/us-stock",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
+    {
+      "id": "0be7ad07461a",
+      "date": "2027-01-02",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": true,
+      "xhs_tags": [],
+      "title": "国家电影局：2026 年全国电影总票房 341.1 亿元（国产片占 74.51%），平均票价 39.25 元创 2021 年来最低",
+      "fact": "1 月 1 日 36 氪援引央视新闻报道，国家电影局发布数据，2026 年全国电影总票房为 341.1 亿元，城市院线观影人次为 8.69 亿；国产影片票房为 254.16 亿元、占比 74.51%；全年平均票价 39.25 元，为 2021 年以来最低水平。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4136926020708098",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "341.1亿元",
+          "hl": "warn"
+        },
+        {
+          "v": "74.51%",
+          "hl": "warn"
+        },
+        {
+          "v": "254.16亿元",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "813a7d8f8aa3",
+      "date": "2027-01-02",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "元旦首日全社会跨区域人员流动量预计达 2.06 亿人次，铁路客运环比增 9.6%",
+      "fact": "1 月 1 日 36 氪援引央视新闻报道，交通运输部预计 1 月 1 日全社会跨区域人员流动量 20,553 万人次，其中铁路客运量预计 1,888 万人次（环比增 9.6%、同比增 1.7%），公路人员流动量预计 18,423 万人次（环比增 1.4%），水路客运量预计 63 万人次（环比增 11.2%），民航客运量预计 179 万人次。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137253077362179",
+      "is_followup": false,
+      "metrics": [
+        {
+          "v": "9.6%",
+          "hl": "warn"
+        },
+        {
+          "v": "1.7%",
+          "hl": "warn"
+        },
+        {
+          "v": "1.4%",
+          "hl": "warn"
+        }
+      ],
+      "deal": null
+    },
+    {
+      "id": "2845a7f759c1",
+      "date": "2027-01-02",
+      "sector": "其他",
+      "signal": "动态",
+      "is_major": false,
+      "xhs_tags": [],
+      "title": "三峡枢纽 2026 年通过量达 1.64 亿吨，升船机客运量 65.7 万人次创历史新高",
+      "fact": "1 月 1 日 36 氪援引央视新闻报道，长江三峡通航管理局统计显示，2026 年三峡枢纽通过量达 1.64 亿吨，共保障 4,000 余万吨民生物资顺利过坝；其中三峡升船机全年客运量达 65.7 万人次，创历史新高。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4137027419268865",
+      "is_followup": false,
+      "metrics": [],
+      "deal": null
+    },
     {
       "id": "a46ea0c65c3e",
       "date": "2027-01-01",
@@ -30020,13 +30969,173 @@
   ],
   "podcasts": [
     {
+      "id": "bc:opendoor-new-rails-real-estate",
+      "slug": "opendoor-new-rails-real-estate",
+      "date": "2027-01-01",
+      "show_id": "businessbreakdowns",
+      "show_name": "Business Breakdowns",
+      "title": "Opendoor CEO谈如何在史上最糟糕的住房市场中打造公司",
+      "title_orig": "Opendoor's CEO on Building in the Worst Housing Market in History",
+      "dek": "AI让每套收购房屋过去12个月运营费用下降36%，定价不到一天且几乎无需人工；Kaz称交易量翻倍也不会增加运营费用。成交率骤降后公司选择卖房，最新去化速度为市场的1.45倍；Rails于1月1日按交割收费上线，两三年内成为默认选择仍是愿景。",
+      "tldr_zh": [
+        "Opendoor 的 AI 逻辑，是在不增加运营费用的前提下扩大交易量。Kaz Nejatian 表示，过去12个月每套收购房屋对应的运营费用下降36%；定价流程也从需要几天、最多11人参与，缩短到不到一天，几乎无需人工介入。被问及买卖量翻倍是否需要增加开支时，他的回答斩钉截铁：「Opendoor 的运营费用不会上升」（“Opendoor’s OpEx will not go up”）。",
+        "盈利目标受挫，源于市场成交骤降，以及公司主动选择出售库存。Kaz 表示，第二季度时目标仍在按计划推进，但8月下旬、9月和10月市场成交率恶化。Opendoor 没有为了保护账面毛利而囤房，而是接受当时能拿到的价格、降低未来风险敞口；最新一周的去化速度是市场的1.45倍。持有库存就意味着「押注未来宏观环境」。",
+        "轻资产战略意味着，自有房屋只是 Opendoor 更大平台上的一种选项。Kaz 认为，规模化后，传统现金收购占交易量的比例将低于20%；挂牌销售佣金可以低至1.5%，具体因地区而异。底层基础设施让客户自行决定保留哪种风险：「客户决定自己想留住什么风险，又想把什么风险卖给 Opendoor。」",
+        "发放按揭贷款，让 Opendoor 即使在基准利率高企时也能影响住房可负担性。Kaz 给出的 Opendoor 利率为6.87%，低于30年期固定按揭7.2%的平均利率；他估算，购买一套34万美元的房屋，每月可省60–70美元。他「100%确定」Opendoor 最终发放的按揭贷款会多于放在自家资产负债表上的房屋，但没有给出时间表。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
+      "duration_min": 64,
+      "chips": [
+        "ai_software",
+        "finance",
+        "equities",
+        "person:Matt Reustle"
+      ],
+      "url": "https://bidclub.ai/episodes/opendoor-new-rails-real-estate",
+      "source_url": "https://www.youtube.com/watch?v=HZo5tuXVlho"
+    },
+    {
+      "id": "bc:does-ai-eat-crypto-2027",
+      "slug": "does-ai-eat-crypto-2027",
+      "date": "2027-01-01",
+      "show_id": "delphidigital",
+      "show_name": "Delphi Digital",
+      "title": "2027年，AI会吞噬加密货币吗？",
+      "title_orig": "Does AI Eat Crypto in 2027?",
+      "dek": "流动性稀缺、AI吸走资本，令回报更依赖资产分化：据称60–70%配置HYPE和Bitcoin的组合，2026年涨约100%，同期Bitcoin跌逾40%。HYPE与Lighter按供应量调整后的年化回购倍数约28倍、35倍，接近CME的27倍和Robinhood的32倍；增长、安全风险与潜在机构准入仍是估值关键。",
+      "tldr_zh": [
+        "流动性稀缺，利好的是特定加密业务和货币叙事，而非代币价格普涨。一位嘉宾低估了AI成为资本“黑洞”的能力；Ceteris则认为，ETH和SOL难以证明自身估值合理。一组据称由60–70% HYPE和Bitcoin构成的组合，2026年回报约100%，同期Bitcoin跌幅超过40%：带来回报的是资产分化，而非广泛押注整个板块。",
+        "安全隐忧削弱了嘉宾对自托管的信心，也动摇了“一切终将上链”的必然性。主持人表示，自己放在自托管钱包里的资产变少了，也无法向朋友推荐；另一位嘉宾则经常建议把主流资产放进ETF。更深层的转变不只是托管偏好：加密资产易于触达、结算不可逆，也提高了攻击者的潜在收益，于是“长期变得更长，也更不确定”。",
+        "HYPE和Lighter的现金流，并不能直接化解两者估值之争。一位嘉宾按供应量调整后的年化回购计算，认为两者估值约为28倍和35倍；CME为27倍，Robinhood为32倍。他质疑AI带来的安全风险会不会压制增长。反方则强调期权、机构套利、美国市场准入的可能性和可观的机械买盘；投资者不必在现金流型代币与货币资产之间二选一。",
+        "Venice和Grass让投资者通过代币获得AI收入敞口，但估值仍受加密市场左右。Yan的概括是“AI业务、加密资产”（“AI business, crypto asset”）：代币遭遇普遍抛售时，估值可能收缩，但底层业务未必受损。一位嘉宾估算，Venice约有10%的收入用于销毁代币，这为其代币提供支撑，尽管股权与代币的利益安排存在分歧；Grass需要更清晰的沟通和利益对齐，而日益易用的本地模型则可能成为Venice的逆风。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
+      "duration_min": 92,
+      "chips": [
+        "blockchain",
+        "ai_software",
+        "crypto",
+        "equities"
+      ],
+      "url": "https://bidclub.ai/episodes/does-ai-eat-crypto-2027",
+      "source_url": "https://www.youtube.com/watch?v=DjSfW3d3Urc"
+    },
+    {
+      "id": "bc:why-vision-language-models-converge-one-reality",
+      "slug": "why-vision-language-models-converge-one-reality",
+      "date": "2027-01-01",
+      "show_id": "mlst",
+      "show_name": "Machine Learning Street Talk",
+      "title": "视觉模型与语言模型为何会收敛到同一个现实——Phillip Isola",
+      "title_orig": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+      "dek": "Phillip Isola认为，图像与文本作为同一世界的投影，可能推动独立训练的模型形成共享结构，尤其在客观现实中。Rosetta Stone的无配对图文对齐提示知识可复用，但表征并非完全一致，智能体部署漂移仍待关注。",
+      "tldr_zh": [
+        "共享表征可能让独立训练的模型更容易互换，但收敛仍是一个有边界的假说。 Phillip Isola认为，图像和文本是“同一个世界的不同视角或投影”（“views or projections of the same world”），因此模型会受到趋向共同结构的压力。他认为，客观现实的表征最能支持这一判断；至于偏好、策略和创造性行为，结论就远没有那么确定。",
+        "表征迁移为跨模型复用知识和昂贵的引导工作提供了路径。 Rosetta Stone展示了无配对的图文对齐，Plato’s Key则证明语言模型之间可以通过对齐表征实现功能迁移。这些对应关系确实有用，但不代表嵌入完全相同；“模态之间仍有大量信息可能没有对齐，或彼此不一致。”",
+        "共同基础不必抹平差异，但当前后训练可能压制多样性。 Neural Thickets认为，预训练模型并非收敛到一个不可改变的表征，而是处在许多可触达行为附近。Isola称当前后训练“很大程度上是在做模式坍塌”；如何在筛选有用能力的同时保留多样性，仍是未解问题。",
+        "持久化智能体动摇了模型同一性的假设，也让部署后的漂移成为实质性风险。 在13次彼此隔离、各持续30小时的运行中，智能体形成了不同的玩法，但新颖性大约在第20至30小时开始趋于平台期。记忆意味着部署后的智能体可能“不再是刚出厂时的那个家伙”，这也削弱了只做初始测试的充分性。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
+      "duration_min": 91,
+      "chips": [
+        "ai_software",
+        "person:Tim Scarfe",
+        "person:Phillip Isola"
+      ],
+      "url": "https://bidclub.ai/episodes/why-vision-language-models-converge-one-reality",
+      "source_url": "https://www.youtube.com/watch?v=4WIcjTNSbVw"
+    },
+    {
+      "id": "bc:2026-was-unpredictable-2027-will-be-impossible",
+      "slug": "2026-was-unpredictable-2027-will-be-impossible",
+      "date": "2027-01-01",
+      "show_id": "hardfork",
+      "show_name": "Hard Fork",
+      "title": "2026年难以预料，2027年将更无法预测",
+      "title_orig": "Is the Singularity Coming? PJ Vogt, Joseph Gordon-Levitt and More Predict the Future | Hard Fork",
+      "dek": "Wallace-Wells预计，AI审视重点将从能力提升转向研发回报，带来结构性调整而非崩盘；OpenAI可能进行的IPO将是一次考验。Tan押注，智能体购物在下一个黑色星期五仍低于0.1%；主动推送消息和需求不明确限制了采用。Gordon-Levitt认为，加州AI安全法可能与联邦对不合规公司的支持发生冲突，而公众舆论将起决定作用。",
+      "tldr_zh": [
+        "David Wallace-Wells预计，AI市场的叙事将从能力提升转向支出的回报。 与研发投入相比，AI进步的幅度不如与时间相比那么惊人，这也让人开始追问「奇点的投资回报率」。他预计市场会经历结构性调整，而非崩盘；他不认为AI股票能继续保持非凡的领涨表现，并将OpenAI可能进行的IPO视为一次考验。",
+        "Kevin Roose预测，2027年将有公司宣布实现递归自我改进；Max Read则认为，这项成就的意义仍会引发争论。 Roose认为，会有公司声称自己「完全用AI端到端训练了一个模型」，但也可能还要再等1到2年。Read预计，即使有人宣称实现了递归自我改进，日常生活也不会出现足以让人一眼看出的变化。",
+        "Eli Tan认为，尽管他自己觉得好用，消费级智能体在2027年仍难以真正普及。 主动发消息会惹恼用户，Read也质疑持久在线的助手是否解决了真实需求。Tan押注，到下一个黑色星期五，使用智能体购物的人仍会「不到十分之一个百分点左右」；不过他也不排除几年后普及率达到10%或50%。",
+        "Stephen Witt预测Trump将遭弹劾，并认为Jensen Huang一年后仍在任的概率是50/50。 他的判断取决于本期提到的Nvidia相关指控是否会引发国会议员倒戈，甚至出现调查遭阻挠的证据。他强调，遭弹劾不等于被免职，也承认司法部仍在采取行动，可能支持一种没那么不利于当事人的解释。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
+      "duration_min": 56,
+      "chips": [
+        "ai_software",
+        "consumer",
+        "equities",
+        "person:Max"
+      ],
+      "url": "https://bidclub.ai/episodes/2026-was-unpredictable-2027-will-be-impossible",
+      "source_url": "https://www.youtube.com/watch?v=9pcDe70uvMY"
+    },
+    {
+      "id": "bc:shaun-maguire-trae-stephens-tom-mueller-qasar-yo",
+      "slug": "shaun-maguire-trae-stephens-tom-mueller-qasar-yo",
+      "date": "2027-01-01",
+      "show_id": "sourcery",
+      "show_name": "Sourcery",
+      "title": "Shaun Maguire、Trae Stephens、Tom Mueller、Qasar Younis及另外11位嘉宾｜战争的未来？",
+      "title_orig": "Shaun Maguire, Trae Stephens, Tom Mueller, Qasar Younis +11 More | Future of War?",
+      "dek": "McCord称，团队已将测试周期缩短50–60%；大型主承包商项目每天可耗资300万美元，凸显采购流程的可量化降本空间。海军381艘需求高于约290艘现役舰艇，而2026年约1万亿美元国防预算仅1%投向自主系统；产能建设与预算倾斜仍是观察重点。",
+      "tldr_zh": [
+        "现代战争更青睐低成本、大批量和快速迭代，昂贵平台的价值因此受到冲击。Kyle Harrison 对比了单价1500万至2000万美元的导弹与价值数十亿美元的军舰；Soren Monroe-Anderson 指出，乌克兰无人机暴露区已从几公里扩大到约30公里。产能数据和依赖GPS的演示都值得审视，正如 Aistis Šimaitis 所说：“规模取胜”（volume wins）。",
+        "软件测试能带来可量化的节省，但采购体系仍围绕动辄耗时数十年的武器项目运转。Cameron McCord 表示，团队已将一些测试周期缩短50–60%；这些项目对大型主承包商而言每天可能耗资300万美元，持续3至6个月。机会在于替代串行工作流程：从先进硬件转到分析工具时，感觉像是“倒退30年”。",
+        "嘉宾对双用途战略看法不一，但最有力的制造业论点都以商业规模为支撑。McCord 通常不建议公司在成长为数十亿美元级企业前同时追逐两类市场；一位未具名嘉宾和 Christian Garrett 则认为，商业竞争与收入有助于支撑更好的技术和关键产能。Garrett 认为，欧洲有4000家无人机公司，说明市场“资金过剩”，而发动机、零部件和制造业获得的支持不足。",
+        "海军需求庞大，但自主系统在支出中所占份额仍然很小。Dino Mavrookas 提到，目前舰艇约290艘，低于381艘的需求目标；未来30年的造船计划金额为1.2万亿美元，而2026年约1万亿美元国防预算中只有1%投向自主系统。他称政府当前的行动速度是自己见过最快的，但产业产能仍是瓶颈。"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
+      "duration_min": 48,
+      "chips": [
+        "space_defense",
+        "robotics",
+        "person:Molly O'Shea",
+        "person:Shaun Maguire"
+      ],
+      "url": "https://bidclub.ai/episodes/shaun-maguire-trae-stephens-tom-mueller-qasar-yo",
+      "source_url": "https://www.youtube.com/watch?v=qrcyQ-9r90s"
+    },
+    {
+      "id": "bc:508-ai-breaking-cryptography-encryption-security",
+      "slug": "508-ai-breaking-cryptography-encryption-security",
+      "date": "2026-12-31",
+      "show_id": "lex",
+      "show_name": "Lex Fridman Podcast",
+      "title": "AI如何冲击密码学、加密、安全、黑客攻击、间谍活动与隐私｜Lex Fridman Podcast #508",
+      "title_orig": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "dek": "Schneier称，Microsoft月度修复量从一年前通常的50—100个漏洞升至10月约1,200个、11月约1,500个，可衡量AI对软件安全积压的影响。持续下降或意味新漏洞更难发现；但攻击者采用工具更快，机构必须在系统运行中完成补丁和升级，转型期风险仍高。",
+      "tldr_zh": [
+        "Schneier认为，最终AI会让网络防御占上风，但在机构跟上之前，转型期会非常危险。攻击者采用工具更快，因为他们受官僚流程掣肘更少；企业必须改进软件开发、打补丁和响应能力，同时还得让现有系统持续运转。他的判断是“短期悲观，长期乐观”，中间这段时期可能会“乱成一团”。",
+        "漏洞数量可能成为一个有用指标，用来判断AI是否正在清理软件安全积压。Schneier说，Microsoft每月修复的漏洞数量，已从一年前通常的50—100个，升至10月约1,200个、11月约1,500个。数量若继续增加，说明尚未发现的弱点很多；若持续下降，则可能意味着找到下一个漏洞越来越难。",
+        "软件变得便宜，可能和检测能力提升一样，改变安全的经济账。Schneier设想一次性应用、相互独立的操作系统实例，以及持续自我修复的网络。他以一家游戏公司为数百万用户实时更新软件为例，说明行业正在朝这个方向发展；但他明确指出，游戏业能接受的风险，银行和航空业未必能接受。",
+        "加密迁移既是技术问题，也是机构间的协调难题。Schneier回忆，Microsoft花了10年才在旗下软件中完成从MD5到SHA的升级；Fridman则追问银行和基础设施行业为何动作缓慢。真正的要求，是在危机到来前具备升级能力：“我们希望在没有紧急情况时更换算法。”"
+      ],
+      "orig_lang": "EN",
+      "lang": "ZH",
+      "duration_min": 168,
+      "chips": [
+        "ai_software",
+        "person:Lex Fridman",
+        "person:Bruce Schneier"
+      ],
+      "url": "https://bidclub.ai/episodes/508-ai-breaking-cryptography-encryption-security",
+      "source_url": "https://www.youtube.com/watch?v=NljjYWP_4g0"
+    },
+    {
       "id": "bc:creating-luck-latent-space-ft-gergely-orosz-2026",
       "slug": "creating-luck-latent-space-ft-gergely-orosz-2026",
       "date": "2026-12-31",
       "show_id": "latentspace",
       "show_name": "Latent Space",
       "title": "创造好运与 Latent Space：Gergely Orosz 对谈及 2026 年精选（年度回顾）",
-      "title_orig": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "title_orig": "Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)",
       "dek": "AI Engineer 是 swyx 对劳动力市场的早期押注：验证前花两个月写文、4万美元买域名并敲定会议；共同舞台借分享、招聘和营销激励推动实验室知识流动。Latent Space 2026年产出134期、153小时；2027年转录知识库仍是设想，MCP 和 agent 只是可能入口。",
       "tldr_zh": [
         "AI 工程师最初是 swyx 在这一职业类别尚未定名时就押注的劳动力市场判断。他看到企业需要懂 LLM 的软件工程师、开发者也在寻求差异化，于是花了2个月写文章、花4万美元买域名，并敲定一场会议。他把这份投入形容为：“我给这件事打了买入评级。”",
@@ -30043,7 +31152,7 @@
         "person:swyx"
       ],
       "url": "https://bidclub.ai/episodes/creating-luck-latent-space-ft-gergely-orosz-2026",
-      "source_url": "https://latent.space/p/2026-recap"
+      "source_url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0"
     },
     {
       "id": "bc:ray-dalio-elad-gil-brian-armstrong-alfred-lin-8",
@@ -30654,252 +31763,93 @@
       ],
       "url": "https://bidclub.ai/episodes/spoiler-filled-guide-you-can-see-everything-re-a",
       "source_url": "https://www.nytimes.com/column/hard-fork"
-    },
-    {
-      "id": "bc:gaonengliang-2026-12-25-vol-251",
-      "slug": "gaonengliang-2026-12-25-vol-251",
-      "date": "2026-12-25",
-      "show_id": "gaonengliang",
-      "show_name": "高能量",
-      "title": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
-      "title_orig": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
-      "dek": "组织能否脱离创始人，取决于选人、决策与资源分配能否沿用共同原则，而非创始人亲自带业务时的成绩。邓康明将阿里“1+6+N”调整、出售部分实体店及聚焦AI与云视为降低复杂度的修复，但以“二八开”主观估计大组织修复的成功概率。",
-      "tldr_zh": [
-        "判断组织能否持续，关键是创始人的个人判断能否变成公共操作系统。 邓康明把组织拆成流程、制度的“骨架”与信任、关系、价值观的“血脉”；前者可以引进，后者决定引进的东西能否工作。接班人往往是经过五年、十年、二十年验证的“剩下来的人”，而交接是否完成，要看创始人离开一线后，选人、决策和资源分配是否仍有共同原则。",
-        "创始人亲自带业务的成绩，包含天然的资源优势，不能直接证明组织必须依赖他。 成熟业务应逐步交出，战略级新业务则需要“御驾亲征”；创始人回归的另一项充分理由，是公司面临生死危机、需要重新分配权力和利益。除此之外，邓提醒创始人克制回归欲望，否则一次救场可能重新制造团队依赖，“创始人模式回归可能是另一个灾难，而不是解法”。",
-        "大公司病的核心是复杂度超过组织承载能力，单纯减少层级未必能解决。 决策拖延、反复对齐、责任不清，是连接过多后的表象；邓目前看到的办法仍是“大拆小，小的再大，大的再拆”。他将阿里的调整理解为修复再生：从“1+6+N”到卖掉一些实体店、聚焦AI与云，都在降低耦合、重新集中资源；对于这类大组织修复，他以“二八开”主观表达成功概率很低。",
-        "政委、中台和扁平化都应按业务条件估值，不能作为组织先进程度的标签。 政委适配的是人员分散、劳动重复、年轻主管能力不足的销售服务组织，邓认为阿里的政委“可能在十年前就应该”回归HRBP；中台也可能从共享能力变成新的资源瓶颈。贯穿全期的判断是：“没有最佳的，只有最适配的。”解决方案一旦开始制造更大的复杂度，就需要退出。"
-      ],
-      "orig_lang": "ZH",
-      "lang": "ZH",
-      "duration_min": 193,
-      "chips": [
-        "ai_software",
-        "person:李翔",
-        "person:邓康明"
-      ],
-      "url": "https://bidclub.ai/episodes/gaonengliang-2026-12-25-vol-251",
-      "source_url": "https://www.xiaoyuzhoufm.com/episode/6b2d5700a9bbf1671b0efcc1"
-    },
-    {
-      "id": "bc:2027-outlook-50-gigawatts-is-now-consensus-what",
-      "slug": "2027-outlook-50-gigawatts-is-now-consensus-what",
-      "date": "2026-12-24",
-      "show_id": "semianalysis",
-      "show_name": "SemiAnalysis",
-      "title": "2027年展望——50吉瓦已成共识，接下来会怎样？（年终特别篇：建设热潮）",
-      "title_orig": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
-      "dek": "50吉瓦已成2027年共识，但先行指标走弱令2028年需求存疑。租赁曾环比跃升4×；2026年OpenAI与SB Energy签下8吉瓦协议，远超此前约1.5吉瓦纪录。融资或成分水岭：Reyk认为CoreWeave约3吉瓦产能已为2027年“去风险化”，开发商则筹资承压。",
-      "tldr_zh": [
-        "2027年50吉瓦的判断如今已成共识，但2028年的需求前景没那么稳。 Reyk说，围绕Elon的讨论已经从“能不能建成10吉瓦”转向“有没有需求”。Jeremie认为，随着中国需求走弱、供应端增强，先行指标也在转弱；他预计SpaceX在2027年的建设规模会超过Amazon。",
-        "租赁增速已超出此前按AI实验室收入增长推算出的合理水平。 Jeremie称，数据中心租赁是领先约18个月的资本开支指标：2025年年中前后，季度环比一度跃升4×；到了2026年，OpenAI与SB Energy签下8吉瓦协议，而此前最大的一笔交易约为1.5吉瓦。Anthropic“超出了所有预期”，OpenAI则大致符合、或略高于预期。",
-        "新云厂商的融资风险，让有执行力的运营商胜过还在四处筹建设资金的开发商。 Reyk预计，CoreWeave定价更低的5年期合同，以及2027年约3吉瓦已“去风险化”的产能，最终会证明其策略正确。Jeremie预计，开发商融资受阻后将出现大量并购和资产出售。",
-        "Jeremie和Reyk押注：到2027年底，H100或H200的一年期租赁价格将下跌20%。 Jordan押注相反方向。Reyk称定价“实在令人困惑”：Oracle的H100合同续签价格上涨了12%；Jordan则强调产品和合同期限不同，并指出大型100兆瓦GB300算力正在变贵。"
-      ],
-      "orig_lang": "EN",
-      "lang": "ZH",
-      "duration_min": 27,
-      "chips": [
-        "semis",
-        "person:Jeremie Eliahou Ontiveros",
-        "person:Reyk Knuhtsen",
-        "person:Jordan Nanos"
-      ],
-      "url": "https://bidclub.ai/episodes/2027-outlook-50-gigawatts-is-now-consensus-what",
-      "source_url": "https://www.youtube.com/watch?v=ak0hRffAS_0"
-    },
-    {
-      "id": "bc:death-human-code-review-greptile-ceo-daksh-gupta",
-      "slug": "death-human-code-review-greptile-ceo-daksh-gupta",
-      "date": "2026-12-24",
-      "show_id": "latentspace",
-      "show_name": "Latent Space",
-      "title": "人类代码审查的终结？——Greptile CEO Daksh Gupta",
-      "title_orig": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "dek": "Greptile每天处理约2%的GitHub pull request，覆盖1万家公司，将独立验证定位为软件工厂的合并关口。Gupta称，评测语料支持每项验证任务采用约80%开源推理、20%前沿模型推理，兼顾覆盖与成本。但约四分之一客户同时使用多个验证器，公开GitHub表现未必证明其在私有企业代码库中领先。",
-      "tldr_zh": [
-        "Greptile正将代码验证定位为不断扩张的软件工厂的准入关口。Daksh Gupta称，Greptile每天处理约2%的GitHub pull request，服务1万家公司，包括NVIDIA、Coinbase和Scale；完成B轮融资后，公司估值约7.5亿美元，员工约50人。当验证决定智能体的代码能否合并时，独立性至关重要：“评测必须独立。”",
-        "在拥挤的代码审查市场，微小的质量差距也可能决定胜负。约四分之一的Greptile客户同时使用多个验证工具，竞争对比仍在持续。Gupta表示，如果有验证器能稳定领先5%，就会对Greptile构成威胁，因为客户依赖这道关口；误报同样重要，编程智能体会照单全收，产出“过度防御的代码”，而不只是让审查者觉得烦。",
-        "Greptile所称的优势，是一套既能扩大覆盖、又能降低推理成本的评测语料。每项验证任务约使用80%的开源推理和20%的前沿模型推理，而非把不同pull request彻底分派给不同模型类别。Gupta认为，覆盖面广的评测让公司能在不牺牲质量的情况下优化成本；但他也承认，公开GitHub上的表现未必能证明其在企业私有代码仓库中领先。",
-        "产品市场契合度在全面自动化浪潮到来前就已出现，Gupta认为这种优势不会长久。他将明确的PMF节点定在2025年2月，并称营收月增约30%；此后Claude Opus 4.5进一步把代码量问题带给早期采用者之外的客户。不过，PMF“短暂且借来的”，产品优势必须不断迭代替换：“每一条洞见都会折旧。”"
-      ],
-      "orig_lang": "EN",
-      "lang": "ZH",
-      "duration_min": 85,
-      "chips": [
-        "ai_software",
-        "person:Daksh Gupta"
-      ],
-      "url": "https://bidclub.ai/episodes/death-human-code-review-greptile-ceo-daksh-gupta",
-      "source_url": "https://www.youtube.com/watch?v=-qR0XiuQCDo"
-    },
-    {
-      "id": "bc:ai-am-gpt-ada-discovery-machine-anthropic-s-slid",
-      "slug": "ai-am-gpt-ada-discovery-machine-anthropic-s-slid",
-      "date": "2026-12-24",
-      "show_id": "cogrev",
-      "show_name": "The Cognitive Revolution",
-      "title": "AI:AM：GPT-Ada，发现机器；Anthropic滑向递归自我改进，Liccardo议员征求节奏管控建议",
-      "title_orig": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-      "dek": "GPT-Ada未获研究方向提示便做出更强扑克机器人，显示发现能力成为前沿价值，但使用权仍由Voyager把关。Anthropic支出最高的10%研究者每天按API价格消耗25万美元token，递归改进能否受人类监督仍未明。Liccardo拟以过失诉讼积极抗辩，奖励采购达标安全模型的企业。",
-      "tldr_zh": [
-        "GPT-Ada将前沿价值推向受限开放的发现能力，Voyager客户可获得OpenAI第二强模型的使用权。 Labenz转述Noam Brown的说法：GPT-Ada用48小时做出了更好的扑克机器人，还实现了Brown此前没能做成的研究想法，而Brown并未给出研究方向。其商业意义不止于科研：能训练专用模型的“发现机器”，或许可以扫清企业采用AI的障碍。",
-        "AI生物学的第一笔回报，可能是更好的实验路线图，而非立刻商业化的药物管线。 Anthropic为一批大多未经验证的生物学假设配套提供最高1亿美元资助。Prakash预计，模型会揭示不可靠的研究结果，并可能将所需实验量减少“90%或99%”；对于生物学超级智能能否在1年内实现，Labenz倾向押注不会。",
-        "Anthropic披露的研究数据，让人类监督的规模成为递归自我改进争论的核心。 其支出最高的10%研究人员每天按API价格消耗25万美元的token，年化接近1亿美元，是2月水平的100多倍。Claude主导51%的任务，其中包括58%的模型开发和37%的风险缓解；但如果只比较开放程度相近的任务，大部分差距就会消失。Labenz质疑，这是否还能与“理解并控制”改进过程相容。",
-        "形式化验证为更可靠的软件和智能体监督提供了一条边界明确的路径。 Carina Hong称，Axiom Math依据规格验证了OpenSSL的RSA-PSS组件，并在项目中发现50多个独立漏洞。保证只覆盖代码符合规格的部分，也就是“你画出的那个框”。Labenz则质疑她更广泛的判断：人类意图是否很快就能被充分形式化，以用于对齐。"
-      ],
-      "orig_lang": "EN",
-      "lang": "ZH",
-      "duration_min": 112,
-      "chips": [
-        "ai_software",
-        "person:Nathan Labenz",
-        "person:Prakash Narayanan",
-        "person:Carina Hong"
-      ],
-      "url": "https://bidclub.ai/episodes/ai-am-gpt-ada-discovery-machine-anthropic-s-slid",
-      "source_url": "https://www.youtube.com/watch?v=iPmKODJXwbY"
-    },
-    {
-      "id": "bc:deeply-human-is-language-yosef-grodzins-9e013a55",
-      "slug": "deeply-human-is-language-yosef-grodzins-9e013a55",
-      "date": "2026-12-24",
-      "show_id": "mlst",
-      "show_name": "Machine Learning Street Talk",
-      "title": "语言究竟有多么深植于人性？——Yosef Grodzinsky",
-      "title_orig": "How Deeply Human Is Language? — Yosef Grodzinsky",
-      "dek": "ChatGPT 5.5 限制 ChatGPT 3 曾过于宽松接受的省略结构解读；Grodzinsky 怀疑它运用了语义学教材知识。Scarfe 追问这种解释是否揭示答案的实际生成过程；儿童在3岁时就能处理省略结构，且语言输入量远少于ChatGPT。",
-      "tldr_zh": [
-        "语言表现更好，本身并不能证明对人类语言的解释更好。Yosef Grodzinsky 区分了工程上的实用性与认知模型：ChatGPT 能处理让人类难以应付的6层嵌套结构，但要解释人类语言，模型应当“在人类失灵的地方也失灵”。能力越强，科学解释与人类认知之间的落差可能越大。",
-        "省略结构测试显示模型确有进步，但进步的原因仍未厘清。Grodzinsky 称，ChatGPT 5.5 会正确限制 ChatGPT 3 曾过于宽松接受的解读；他最近测试时，Claude 仍然放行了过多解读。他猜测模型是在聪明地运用语义学教材，但 Tim Scarfe 追问：这种解释是否揭示了产出答案的实际过程？",
-        "人类习得语言的过程，为训练效率和评估方式设下了高门槛。Grodzinsky 宽松估算，儿童到6岁可能接触过约3000万句话，而大语言模型训练数据以数十亿计；他说，儿童3岁时就能处理省略结构。他反对常见文本基准测试：这就像一辆“只能在直线上行驶”的自动驾驶汽车。",
-        "脑科学证据让语法理论接受超越对话流畅度的检验。Grodzinsky 将特定的理解障碍与 Broca 区损伤、脑成像及清醒手术中的电刺激联系起来。患者面对复杂结构时靠猜作答，20题大约答对10题；他的研究原则是“认知的组成部分与大脑的组成部分”。"
-      ],
-      "orig_lang": "EN",
-      "lang": "ZH",
-      "duration_min": 80,
-      "chips": [
-        "ai_software",
-        "person:Tim Scarfe",
-        "person:Yosef Grodzinsky",
-        "person:Denise Kalbe"
-      ],
-      "url": "https://bidclub.ai/episodes/deeply-human-is-language-yosef-grodzins-9e013a55",
-      "source_url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/How-Deeply-Human-Is-Language---Yosef-Grodzinsky-e3uvaiu"
-    },
-    {
-      "id": "bc:deeply-human-is-language-yosef-grodzinsky",
-      "slug": "deeply-human-is-language-yosef-grodzinsky",
-      "date": "2026-12-24",
-      "show_id": "mlst",
-      "show_name": "Machine Learning Street Talk",
-      "title": "乔姆斯基的门生谈语言与AI——Yosef Grodzinsky",
-      "title_orig": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-      "dek": "Grodzinsky认为，流畅表达不足以证明语言能力：ChatGPT 5.5排除了早期ChatGPT和近期测试的Claude接受的省略句解读，但机制仍不明。他主张以脑损伤和清醒手术电刺激检验语法，并探索语言学约束能否提升合同可靠性或减少运算；节电尚未量化。",
-      "tldr_zh": [
-        "Grodzinsky认为，AI关于语言能力的主张建立在错误的测试之上。 流畅对话、摘要和常规文本处理，都不足以证明模型掌握了人类的语言能力。他对Geoffrey Hinton的质疑落在方法论上：「他做出如此笼统的判断，用的是什么基准测试？」",
-        "ChatGPT在一项精确语法测试上的进步，并未揭示其学习机制。 Grodzinsky称，ChatGPT 5.5能正确限制一个歧义句的解读，并追问它为何在这一点上胜过ChatGPT 3；他最近测试的Claude仍然放行了过多解读。他觉得表现成功的模型「像是晚饭吃了一本语义学教材」（“had a semantics book for dinner”）；Tim Scarfe则指出，模型给出的解释未必能揭示它是如何得出答案的。",
-        "算力越强，能干的软件与解释人类的科学模型之间的差距可能越大。 ChatGPT很早就能处理6层嵌套结构，而普通人类解析这类句子会遇到困难。这在工程上可能很有用，但Grodzinsky对科学模型的要求不同：它应该「在人类失败的地方也失败」。",
-        "有针对性的脑部实验，能为语言理论设置更严苛的检验。 Grodzinsky把特定语法缺陷与Broca区损伤、功能成像以及清醒手术中的电刺激联系起来。他的组织原则是「认知的组成部分与大脑的组成部分」，将形式语言学的组成部分对应到解剖学界定的脑区。"
-      ],
-      "orig_lang": "EN",
-      "lang": "ZH",
-      "duration_min": 80,
-      "chips": [
-        "ai_software",
-        "biotech",
-        "person:Tim Scarfe",
-        "person:Yosef Grodzinsky"
-      ],
-      "url": "https://bidclub.ai/episodes/deeply-human-is-language-yosef-grodzinsky",
-      "source_url": "https://www.youtube.com/watch?v=gNyceR67wOg"
     }
   ],
   "briefings": {
     "news": {
       "label": "行业新闻 · 核心总结与素材推荐",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "summary": [
-        "人工智能｜马斯克反驳 SpaceX 盗用 Claude 遭“断供”报道，称系主动暂停并自曝特斯拉已与 Anthropic 签长约：继昨日《纽约时报》曝光 Anthropic 因 SpaceX 秘密利用 Claude 输出训练 Grok 而切断 SpaceX 与特斯拉访问权限后，马斯克公开反驳称系近期因“受污染的数据”主动暂停使用 Anthropic",
-        "人工智能｜超图软件：2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%：12 月 31 日 36 氪据公告报道，超图软件截至披露日 2026 年新签涉及 AI 技术及产品的订单金额达 1.7 亿元，同比增长 47.5%，覆盖自然资源、住建、水利、能源、机场等海内外业务领域。",
-        "人工智能｜英伟达支持的初创公司 Starcloud 获 FCC 批准建设轨道数据中心，拟运营多达 8.8 万颗卫星：1 月 1 日华尔街见闻报道，美国联邦通信委员会（FCC）批准由英伟达支持的初创公司 Starcloud 运营多达 8.8 万颗卫星的轨道数据中心网络计划，成为继 SpaceX 获批发射 100 万颗 AI 计算卫星之后"
+        "人工智能｜摩根士丹利预测 2027 年全球 AI 芯片融资规模达 3500 亿美元（+135%），高盛看高至 3200 亿美元：继此前华尔街收紧芯片抵押信贷期限引发算力融资关注后，1 月 1 日科创板电报援引媒体报道，摩根士丹利预计 2027 年全球 AI 领域通过芯片融资募集资金将达 3500 亿美元，较上一年 1490 亿美元同比大增 135",
+        "人工智能｜华为乾崑智驾 2026 年研发投入近 200 亿元，云端智算规模达 60 EFLOPS 占全国 2%：1 月 1 日 36 氪援引界面报道，华为乾崑智驾 2026 年研发投入接近 200 亿元，其中云端训练算力投入达 80 亿元，云端智算规模达到 60 EFLOPS，约占全国智算总规模的 2%。",
+        "人工智能｜TechCrunch 披露 FAA 零成本获 Air Space Intelligence 最高 10% 认股权证，美政府持股私有初创增至约 30 家：继昨日美国 FAA 签署协议拟入股估值 30 亿美元空域 AI 承包商 Air Space Intelligence（ASI）后，TechCrunch 披露协议细节：FAA 所获认股权证覆盖 ASI 最高 10% 股权、"
       ],
       "career": [
         {
-          "title": "马斯克反驳 SpaceX 盗用 Claude 遭“断供”报道，称系主动暂停并自曝特斯拉已与 Anthropic 签长约",
-          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：继昨日《纽约时报》曝光 Anthropic 因 SpaceX 秘密利用 Claude 输出训练 Grok 而切断 SpaceX 与特斯拉访问权限后，马斯克公开反驳称系近期因“受污染"
+          "title": "摩根士丹利预测 2027 年全球 AI 芯片融资规模达 3500 亿美元（+135%），高盛看高至 3200 亿美元",
+          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：继此前华尔街收紧芯片抵押信贷期限引发算力融资关注后，1 月 1 日科创板电报援引媒体报道，摩根士丹利预计 2027 年全球 AI 领域通过芯片融资募集资金将达 3500 亿美元，较"
         },
         {
-          "title": "超图软件：2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%",
-          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：12 月 31 日 36 氪据公告报道，超图软件截至披露日 2026 年新签涉及 AI 技术及产品的订单金额达 1.7 亿元，同比增长 47.5%，覆盖自然资源、住建、水利、能源、"
+          "title": "华为乾崑智驾 2026 年研发投入近 200 亿元，云端智算规模达 60 EFLOPS 占全国 2%",
+          "angle": "职场切口：结合该行业信号拆解岗位能力与行业流向：1 月 1 日 36 氪援引界面报道，华为乾崑智驾 2026 年研发投入接近 200 亿元，其中云端训练算力投入达 80 亿元，云端智算规模达到 60 EFLOPS，约占全国智算总"
         }
       ],
       "finance": [
         {
-          "title": "马斯克反驳 SpaceX 盗用 Claude 遭“断供”报道，称系主动暂停并自曝特斯拉已与 Anthropic 签长约",
-          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：继昨日《纽约时报》曝光 Anthropic 因 SpaceX 秘密利用 Claude 输出训练 Grok 而切断 SpaceX 与特斯拉访问权限后，马斯克公开反驳称系近期因“受污染"
+          "title": "摩根士丹利预测 2027 年全球 AI 芯片融资规模达 3500 亿美元（+135%），高盛看高至 3200 亿美元",
+          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：继此前华尔街收紧芯片抵押信贷期限引发算力融资关注后，1 月 1 日科创板电报援引媒体报道，摩根士丹利预计 2027 年全球 AI 领域通过芯片融资募集资金将达 3500 亿美元，较"
         },
         {
-          "title": "超图软件：2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%",
-          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：12 月 31 日 36 氪据公告报道，超图软件截至披露日 2026 年新签涉及 AI 技术及产品的订单金额达 1.7 亿元，同比增长 47.5%，覆盖自然资源、住建、水利、能源、"
+          "title": "华为乾崑智驾 2026 年研发投入近 200 亿元，云端智算规模达 60 EFLOPS 占全国 2%",
+          "angle": "罗尼财经切口：拆解背后的商业变现与周期定价逻辑：1 月 1 日 36 氪援引界面报道，华为乾崑智驾 2026 年研发投入接近 200 亿元，其中云端训练算力投入达 80 亿元，云端智算规模达到 60 EFLOPS，约占全国智算总"
         }
       ]
     },
     "deals": {
       "label": "投融资板块 · 核心总结与素材推荐",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "summary": [
+        "物理 AI 底层技术公司飞捷科思（股权融资 / 数亿元 / 估值 —）：1 月 1 日《科创板日报》获悉，物理 AI 底层技术公司飞捷科思智能科技（上海）有限公司已完成股份制改造并正式更名为飞捷科思智能科技（上海）股份有限公司；同期该公司完成数亿元 A2 轮融资",
         "具身智能企业“影身智能”连完三轮合计金额数亿元融（股权融资 / 数亿元 / 估值 —）：12 月 31 日 36 氪融资快报报道，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，杭州高投一期基金、锦聚投资、",
-        "具身智能底座商灵境智源连完两轮数亿元 Pre-A（Pre-A / 数亿元 / 估值 —）：12 月 30 日 36 氪及公开披露核实，由上海人工智能研究院孵化的具身原生全栈计算底座企业灵境智源连续完成两轮数亿元 Pre-A 及 A 轮融资（Pre-A 轮由国投先导领投、经纬创投追",
-        "Crunchbase：2026 年全球十亿美元级初创（并购/收购 / 未披露 / 估值 10亿美元）：12 月 30 日 Crunchbase News 统计报道，截至 12 月中旬 2026 年全球达成 73 笔估值 10 亿美元以上风投初创并购（同比增 30.4%、较 2024 年 35"
+        "具身智能底座商灵境智源连完两轮数亿元 Pre-A（Pre-A / 数亿元 / 估值 —）：12 月 30 日 36 氪及公开披露核实，由上海人工智能研究院孵化的具身原生全栈计算底座企业灵境智源连续完成两轮数亿元 Pre-A 及 A 轮融资（Pre-A 轮由国投先导领投、经纬创投追"
       ],
       "career": [
         {
-          "title": "具身智能企业“影身智能”连完三轮合计金额数亿元融资，用于量产交付与 4D 基座模型算力",
-          "angle": "职场切口：顺着一级市场资金流向看高景气赛道岗位机会：12 月 31 日 36 氪融资快报报道，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，杭州高投一期基金、"
+          "title": "物理 AI 底层技术公司飞捷科思完成股改，同期获数亿元 A2 轮融资",
+          "angle": "职场切口：顺着一级市场资金流向看高景气赛道岗位机会：1 月 1 日《科创板日报》获悉，物理 AI 底层技术公司飞捷科思智能科技（上海）有限公司已完成股份制改造并正式更名为飞捷科思智能科技（上海）股份有限公司；同期该公司完成数亿元 A"
         },
         {
-          "title": "具身智能底座商灵境智源连完两轮数亿元 Pre-A 及 A 轮融资，国投先导与国富融通领投",
-          "angle": "职场切口：顺着一级市场资金流向看高景气赛道岗位机会：12 月 30 日 36 氪及公开披露核实，由上海人工智能研究院孵化的具身原生全栈计算底座企业灵境智源连续完成两轮数亿元 Pre-A 及 A 轮融资（Pre-A 轮由国投先导领投、"
+          "title": "具身智能企业“影身智能”连完三轮合计金额数亿元融资，用于量产交付与 4D 基座模型算力",
+          "angle": "职场切口：顺着一级市场资金流向看高景气赛道岗位机会：12 月 31 日 36 氪融资快报报道，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，杭州高投一期基金、"
         }
       ],
       "finance": [
         {
-          "title": "具身智能企业“影身智能”连完三轮合计金额数亿元融资，用于量产交付与 4D 基座模型算力",
-          "angle": "罗尼财经切口：从最新交易估值锚拆解资本定价逻辑：12 月 31 日 36 氪融资快报报道，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，杭州高投一期基金、"
+          "title": "物理 AI 底层技术公司飞捷科思完成股改，同期获数亿元 A2 轮融资",
+          "angle": "罗尼财经切口：从最新交易估值锚拆解资本定价逻辑：1 月 1 日《科创板日报》获悉，物理 AI 底层技术公司飞捷科思智能科技（上海）有限公司已完成股份制改造并正式更名为飞捷科思智能科技（上海）股份有限公司；同期该公司完成数亿元 A"
         },
         {
-          "title": "具身智能底座商灵境智源连完两轮数亿元 Pre-A 及 A 轮融资，国投先导与国富融通领投",
-          "angle": "罗尼财经切口：从最新交易估值锚拆解资本定价逻辑：12 月 30 日 36 氪及公开披露核实，由上海人工智能研究院孵化的具身原生全栈计算底座企业灵境智源连续完成两轮数亿元 Pre-A 及 A 轮融资（Pre-A 轮由国投先导领投、"
+          "title": "具身智能企业“影身智能”连完三轮合计金额数亿元融资，用于量产交付与 4D 基座模型算力",
+          "angle": "罗尼财经切口：从最新交易估值锚拆解资本定价逻辑：12 月 31 日 36 氪融资快报报道，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，杭州高投一期基金、"
         }
       ]
     },
     "bidclub": {
       "label": "BidClub 播客 · 核心总结与素材推荐",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "summary": [
-        "Latent Space｜创造好运与 Latent Space：Gergely Orosz 对谈及 2026 年精选（年度回顾）：AI Engineer 是 swyx 对劳动力市场的早期押注：验证前花两个月写文、4万美元买域名并敲定会议；共同舞台借分享、招聘和营销激励推动实验室知识流动。Latent Space 2026年产出1",
-        "Sourcery｜Ray Dalio、Elad Gil、Brian Armstrong、Alfred Lin、Brett Adcock 等另外7位谈超级智能：软件或能适应AI，但收入倍数从15倍跌至3倍时，杠杆收购即使业务翻倍也可能损失股权。Coinbase称人均代码交付翻倍、拥有1,200名全职等效智能体；嘉宾对就业走向看法分歧。Anthropic算力成",
-        "张小珺Jùn｜商业访谈录｜162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人：Freda将2026年token约50倍、模型收入约6倍、CAPEX约2倍拆成三笔账，预计2027年算力通缩趋缓。但同为300亿美元年化收入，自主agent可令推理需求从约2GW升至10—15GW；降"
+        "Business Breakdowns｜Opendoor CEO谈如何在史上最糟糕的住房市场中打造公司：AI让每套收购房屋过去12个月运营费用下降36%，定价不到一天且几乎无需人工；Kaz称交易量翻倍也不会增加运营费用。成交率骤降后公司选择卖房，最新去化速度为市场的1.45倍；Rails于1月1日按交割",
+        "Delphi Digital｜2027年，AI会吞噬加密货币吗？：流动性稀缺、AI吸走资本，令回报更依赖资产分化：据称60–70%配置HYPE和Bitcoin的组合，2026年涨约100%，同期Bitcoin跌逾40%。HYPE与Lighter按供应量调整后的年化回",
+        "Machine Learning Street Talk｜视觉模型与语言模型为何会收敛到同一个现实——Phillip Isola：Phillip Isola认为，图像与文本作为同一世界的投影，可能推动独立训练的模型形成共享结构，尤其在客观现实中。Rosetta Stone的无配对图文对齐提示知识可复用，但表征并非完全一致，智能体"
       ],
       "career": [
         {
-          "title": "创造好运与 Latent Space：Gergely Orosz 对谈及 2026 年精选（年度回顾）",
-          "angle": "职场切口：提炼 Latent Space 中的可迁移工作方法与行业趋势。"
+          "title": "Opendoor CEO谈如何在史上最糟糕的住房市场中打造公司",
+          "angle": "职场切口：提炼 Business Breakdowns 中的可迁移工作方法与行业趋势。"
         },
         {
-          "title": "Ray Dalio、Elad Gil、Brian Armstrong、Alfred Lin、Brett Adcock 等另外7位谈超级智能",
-          "angle": "职场切口：提炼 Sourcery 中的可迁移工作方法与行业趋势。"
+          "title": "2027年，AI会吞噬加密货币吗？",
+          "angle": "职场切口：提炼 Delphi Digital 中的可迁移工作方法与行业趋势。"
         }
       ],
       "finance": [
         {
-          "title": "Ray Dalio、Elad Gil、Brian Armstrong、Alfred Lin、Brett Adcock 等另外7位谈超级智能",
-          "angle": "罗尼财经切口：提炼 Sourcery 中的宏观/资本周期与商业壁垒判断。"
+          "title": "2027年，AI会吞噬加密货币吗？",
+          "angle": "罗尼财经切口：提炼 Delphi Digital 中的宏观/资本周期与商业壁垒判断。"
         },
         {
-          "title": "162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人",
-          "angle": "罗尼财经切口：提炼 张小珺Jùn｜商业访谈录 中的宏观/资本周期与商业壁垒判断。"
+          "title": "视觉模型与语言模型为何会收敛到同一个现实——Phillip Isola",
+          "angle": "罗尼财经切口：提炼 Machine Learning Street Talk 中的宏观/资本周期与商业壁垒判断。"
         }
       ]
     }
