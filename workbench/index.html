@@ -2666,6 +2666,82 @@
     .job-row { flex-direction: column; align-items: flex-start; gap: 8px; }
     .job-row-actions { width: 100%; justify-content: flex-start; flex-wrap: wrap; }
   }
+  @media (max-width: 720px) {
+    header.sitehead {
+      padding: 8px 12px;
+    }
+    .sitehead-inner {
+      gap: 8px;
+      row-gap: 8px;
+      align-items: center;
+    }
+    .brand-nav {
+      display: contents;
+    }
+    .wordmark {
+      order: 1;
+      font-size: 11.5px;
+      letter-spacing: 0.16em;
+    }
+    .head-right {
+      order: 2;
+      gap: 6px;
+    }
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+    }
+    .top-tabs {
+      order: 3;
+      flex: 1 0 100%;
+      width: 100%;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      border-radius: 6px;
+    }
+    .top-tabs::-webkit-scrollbar { display: none; }
+    .top-tab {
+      flex: 0 0 auto;
+      padding: 7px 12px;
+      font-size: 12.5px;
+    }
+    .subbar, .BoardWrap, .CenterWrap {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+    .subbar { padding-top: 10px; }
+    .batch-strip, .fseg {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      max-width: 100%;
+    }
+    .batch-strip::-webkit-scrollbar, .fseg::-webkit-scrollbar { display: none; }
+    .batch-pill, .fseg button { flex: 0 0 auto; white-space: nowrap; }
+    .inp-search {
+      width: 100%;
+      font-size: 16px;
+      height: 38px;
+    }
+    .col-header { position: static; }
+    .tcard { padding: 15px 14px; }
+    .c-title { font-size: 16.5px; line-height: 1.45; }
+    .c-block { font-size: 14.5px; line-height: 1.7; }
+    .wb-toolbar { flex-direction: column; align-items: stretch; gap: 8px; }
+    .wb-toolbar-left {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .wb-toolbar-left::-webkit-scrollbar { display: none; }
+    .wb-pill { flex: 0 0 auto; white-space: nowrap; }
+    .wb-search { width: 100%; font-size: 16px; height: 38px; }
+  }
 </style>
 </head>
 <body>
@@ -5077,6 +5153,18 @@
     document.body.classList.remove("news-embed-mode");
   }
 
+  function syncEmbedHeight() {
+    const hdr = document.querySelector("header.sitehead");
+    const hdrH = hdr ? Math.ceil(hdr.getBoundingClientRect().height) : 54;
+    const vh = window.innerHeight || document.documentElement.clientHeight || 640;
+    const px = `${Math.max(320, vh - hdrH)}px`;
+    ["dailyNewsEmbedHost", "ashareIpoEmbedHost"].forEach(hid => {
+      const h = document.getElementById(hid);
+      if (h) h.style.height = px;
+    });
+  }
+  window.addEventListener("resize", syncEmbedHeight);
+
   function renderNewsEmbedTab() {
     document.getElementById("subToolbar").innerHTML = "";
     document.getElementById("subToolbar").classList.add("hidden");
@@ -5088,8 +5176,7 @@
     if (!host) return;
     host.classList.remove("hidden");
     document.body.classList.add("news-embed-mode");
-    const hdr = document.querySelector("header.sitehead");
-    if (hdr) host.style.height = `calc(100vh - ${Math.ceil(hdr.getBoundingClientRect().height)}px)`;
+    syncEmbedHeight();
     if (!document.getElementById("dailyNewsEmbedFrame")) {
       const theme = document.documentElement.getAttribute("data-theme") || "light";
       const size = document.documentElement.getAttribute("data-size") === "lg" ? "lg" : "md";
@@ -5097,7 +5184,7 @@
       fr.id = "dailyNewsEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "每日新闻 · 行业情报 / 投融资 / BidClub 播客";
-      fr.src = `./daily-news.html?embed=1&v=20270101080102&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./daily-news.html?embed=1&v=20270101080434&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
@@ -5116,8 +5203,7 @@
     if (!host) return;
     host.classList.remove("hidden");
     document.body.classList.add("news-embed-mode");
-    const hdr = document.querySelector("header.sitehead");
-    if (hdr) host.style.height = `calc(100vh - ${Math.ceil(hdr.getBoundingClientRect().height)}px)`;
+    syncEmbedHeight();
     if (!document.getElementById("ashareIpoEmbedFrame")) {
       const theme = document.documentElement.getAttribute("data-theme") || "light";
       const size = document.documentElement.getAttribute("data-size") === "lg" ? "lg" : "md";
@@ -5125,7 +5211,7 @@
       fr.id = "ashareIpoEmbedFrame";
       fr.className = "embed-news-frame";
       fr.title = "A 股 IPO 轻档案 · 上交所 / 深交所";
-      fr.src = `./a-share-ipo.html?embed=1&v=20270101080102&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
+      fr.src = `./a-share-ipo.html?embed=1&v=20270101080434&theme=${encodeURIComponent(theme)}&size=${encodeURIComponent(size)}`;
       fr.addEventListener("load", syncEmbedPrefs);
       host.appendChild(fr);
     } else {
