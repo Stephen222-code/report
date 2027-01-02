@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:45",
+  "updated_at": "2027-01-02 10:49",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
@@ -51,26 +51,26 @@
       "li:guest",
       "sr:NielsenIQ",
       "wd:barclays",
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:bofa",
       "wd:citi",
-      "wd:fidelity",
       "wd:fti",
       "wd:lseg",
       "wd:manulife",
+      "wd:mastercard",
       "wd:ms",
+      "wd:paypal",
       "wd:pg",
-      "wd:pwc",
-      "wd:statestreet",
-      "wd:sunlife"
+      "wd:spglobal",
+      "wd:wellington"
     ],
     "boards_failed": [
       "wd:aia",
-      "wd:mastercard",
-      "wd:paypal",
-      "wd:spglobal",
-      "wd:wellington"
+      "wd:blackrock",
+      "wd:blackstone",
+      "wd:bofa",
+      "wd:fidelity",
+      "wd:pwc",
+      "wd:statestreet",
+      "wd:sunlife"
     ]
   },
   "items": [
@@ -203,7 +203,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -269,7 +269,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -335,7 +335,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -423,7 +423,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1124,11 +1124,11 @@
       "score": 91,
       "summary": "Shape your legendary journey at Louis Vuitton and become the House’s next retail leader with the HORIZONS graduate program!",
       "jd_text": "About The Job\nShape your legendary journey at Louis Vuitton and become the House’s next retail leader with the HORIZONS graduate program!\nHORIZONS is Louis Vuitton’s pathway to leadership. Over 24 months, this rotational program—offered in Retail edition in North Asia—takes graduates to the heart of the House: new teams, new places, new responsibilities. Because excellence is part of our values, we help you grow into it: a development path built around each graduate, senior leadership mentoring, exclusive learning experiences and a global HORIZONS talent community.\nJob responsibilities\nHORIZONS RETAIL PROGRAM:\nDive into the core of our retail business. Through rotations across diverse teams and locations, you will build cross-functional expertise, strengthen your collaboration and networking skills, and discover how your work travels far beyond your team. By the end of the program, you will be ready to become a Team Manager at a retail store, and you will have grown along the way.\n360° VIEW OF RETAIL:\nIf selected, you will join our teams as a Management Trainee and complete several rotational assignments during the 24-month program:\nStage 1 | Retail & Client Discovery (6 months)\n• Work as Client Advisor - Learn in store the foundations of our success: the art of relationship with clients, team coordination and retail operations.\nStage 2 | Business Exposure (3 – 4 months) & Special Assignment (2 - 3 months)\n• Act as an Office Support - Based in the office, collaborate with cross-functional teams to understand how business functions support retail, contributing to impactful projects that see how every part of the House moves as one.\n• Special Assignment - Step into a targeted retail project assignment to apply office insights to store operations, test strategic initiative…",
-      "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
-      "is_new": false,
       "source_tier": "linkedin_direct",
-      "source_label": "LinkedIn直发"
+      "source_label": "LinkedIn直发",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "is_new": false
     },
     {
       "id": "li:guest:4496346283",
@@ -1435,7 +1435,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1457,7 +1457,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1501,7 +1501,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1743,7 +1743,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1765,7 +1765,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
