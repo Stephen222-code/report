@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:01",
+  "updated_at": "2027-01-02 11:14",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
@@ -50,27 +50,27 @@
       "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
-      "wd:aia",
       "wd:barclays",
       "wd:blackrock",
       "wd:blackstone",
       "wd:bofa",
       "wd:citi",
-      "wd:fidelity",
       "wd:fti",
       "wd:manulife",
       "wd:mastercard",
       "wd:ms",
       "wd:paypal",
+      "wd:pg",
       "wd:pwc",
+      "wd:spglobal",
       "wd:statestreet",
+      "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:lseg",
-      "wd:pg",
-      "wd:spglobal",
-      "wd:sunlife"
+      "wd:aia",
+      "wd:fidelity",
+      "wd:lseg"
     ]
   },
   "items": [
@@ -247,7 +247,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -379,7 +379,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-28",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -445,7 +445,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -995,7 +995,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
@@ -1105,7 +1105,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
