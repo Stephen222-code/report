@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:57",
+  "updated_at": "2027-01-02 11:01",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
@@ -52,24 +52,24 @@
       "sr:NielsenIQ",
       "wd:aia",
       "wd:barclays",
+      "wd:blackrock",
+      "wd:blackstone",
+      "wd:bofa",
       "wd:citi",
+      "wd:fidelity",
       "wd:fti",
       "wd:manulife",
       "wd:mastercard",
       "wd:ms",
       "wd:paypal",
-      "wd:pg",
       "wd:pwc",
-      "wd:spglobal",
       "wd:statestreet",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:blackrock",
-      "wd:blackstone",
-      "wd:bofa",
-      "wd:fidelity",
       "wd:lseg",
+      "wd:pg",
+      "wd:spglobal",
       "wd:sunlife"
     ]
   },
