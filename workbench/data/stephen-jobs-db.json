@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 12:08",
+  "updated_at": "2027-01-02 12:13",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
@@ -55,22 +55,22 @@
       "wd:blackrock",
       "wd:blackstone",
       "wd:bofa",
+      "wd:citi",
+      "wd:fidelity",
       "wd:fti",
-      "wd:lseg",
+      "wd:ms",
       "wd:pg",
       "wd:pwc",
-      "wd:statestreet",
+      "wd:spglobal",
       "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
-      "wd:citi",
-      "wd:fidelity",
+      "wd:lseg",
       "wd:manulife",
       "wd:mastercard",
-      "wd:ms",
       "wd:paypal",
-      "wd:spglobal"
+      "wd:statestreet"
     ]
   },
   "items": [
