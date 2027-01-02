@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:29",
+  "updated_at": "2027-01-02 11:35",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
@@ -50,14 +50,11 @@
       "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
-      "wd:aia",
-      "wd:barclays",
       "wd:blackrock",
-      "wd:blackstone",
       "wd:bofa",
       "wd:citi",
       "wd:fti",
-      "wd:lseg",
+      "wd:manulife",
       "wd:mastercard",
       "wd:ms",
       "wd:paypal",
@@ -69,8 +66,11 @@
       "wd:wellington"
     ],
     "boards_failed": [
+      "wd:aia",
+      "wd:barclays",
+      "wd:blackstone",
       "wd:fidelity",
-      "wd:manulife"
+      "wd:lseg"
     ]
   },
   "items": [
