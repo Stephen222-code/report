@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 11:14",
+  "updated_at": "2027-01-02 11:21",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
     "new_today": 0,
-    "with_jd": 80,
+    "with_jd": 79,
     "stale_dropped": 0,
     "by_track": {
       "买方与资管": 26,
@@ -55,6 +55,7 @@
       "wd:blackstone",
       "wd:bofa",
       "wd:citi",
+      "wd:fidelity",
       "wd:fti",
       "wd:manulife",
       "wd:mastercard",
@@ -64,13 +65,12 @@
       "wd:pwc",
       "wd:spglobal",
       "wd:statestreet",
-      "wd:sunlife",
       "wd:wellington"
     ],
     "boards_failed": [
       "wd:aia",
-      "wd:fidelity",
-      "wd:lseg"
+      "wd:lseg",
+      "wd:sunlife"
     ]
   },
   "items": [
@@ -1527,6 +1527,28 @@
       "is_new": false
     },
     {
+      "id": "wd:manulife:JR26101052",
+      "ats": "workday",
+      "company": "Manulife",
+      "company_cn": "宏利金融",
+      "track": "买方与资管",
+      "title": "2027 NEXT Program银保渠道管培生（分公司）",
+      "location": "Beijing, Beijing",
+      "department": "",
+      "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
+      "region": "内地",
+      "stage": "校招/应届",
+      "updated_at": "2026-12-17",
+      "score": 96,
+      "summary": "",
+      "jd_text": "",
+      "source_tier": "official_ats",
+      "source_label": "官网直抓",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "is_new": false
+    },
+    {
       "id": "li:guest:4499855884",
       "ats": "linkedin",
       "company": "Allianz Global Investors",
@@ -1589,28 +1611,6 @@
       "source_tier": "official_ats",
       "source_label": "官网直抓",
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-02",
-      "is_new": false
-    },
-    {
-      "id": "wd:manulife:JR26101052",
-      "ats": "workday",
-      "company": "Manulife",
-      "company_cn": "宏利金融",
-      "track": "买方与资管",
-      "title": "2027 NEXT Program银保渠道管培生（分公司）",
-      "location": "Beijing, Beijing",
-      "department": "",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Beijing-Beijing/XMLNAME-2027-NEXT-Program--_JR26101052",
-      "region": "内地",
-      "stage": "校招/应届",
-      "updated_at": "2026-12-16",
-      "score": 96,
-      "summary": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program",
-      "jd_text": "2027 NEXT管理培训生项目 ｜ Graduate Trainee Program\nNimble/Evolutionary/X-crossover/Talent\n中宏保险NEXT管理培训生项目，依托体系化轮岗、实战历练与业务赋能，定向培养分公司营销管理与总部职能管理人才，为全公司各条线核心管理梯队储备未来青年领袖。\n在这里，您将迎来\n• 实战深耕 ｜ 跨核心模块轮岗历练，覆盖业务经营、职能拓展、技术赋能等关键领域\n• 定向赋能 ｜ 专属导师带教与定制化成长路径，同步夯实专业功底与管理领导力\n• 一线历练 ｜ 深度参与核心业务与重点攻坚项目，直面真实经营挑战，快速建立全局商业视角\n• 全球视野 ｜ 对接全球化企业平台与资源，拓展职业边界与多元发展可能\n2027招聘方向\n银保渠道管培生\n工作地点：北京\n培养定位：扎根分公司银保业务体系，统筹银行渠道合作、产品推动、机构运营等核心模块，打造银保业务领域专业管理人才。\n投递要求：\n• 认同金融保险行业价值，对银保领域具备强烈的事业进取心与成就导向\n• 海内外院校本科及以上学历，专业不限，全职工作经验不超过2年\n• 具备金融行业、银行渠道相关实习或项目经历，熟悉银保业务生态者优先\n• 具备出色的渠道资源整合能力与商务谈判素养，能够统筹推动跨机构合作落地\n• 对银保业务模式与产品运营体系有系统认知与深耕意愿，具备敏锐的业务洞察力\n• 商务英语读写熟练，可顺畅适应跨国企业工作场景\n招聘流程\n简历投递（10-11月） ➡ AI测评 ➡ HR面试（11-12月） ➡ 业务面试 ➡ 发放offer（次年1-2月）\n关于中宏保险\n中宏人寿保险有限公司是国内**中外合资人寿保险公司，由加拿大宏利旗下的宏利人寿保险（国际）有限公司和中国中化核心成员——中化集团财务有限责任公司合资组建。中宏保险成立于1996年11月，为近300万客户提供专业的金融保险服务。目前，中宏保险在上海、北京、广东、浙江、江苏、四川、山东、福建、重庆、辽宁、天津、湖北、河北、湖南和陕西等地的50多个城市稳步发展，不断迈向全国。中宏保险深耕经营中国保险市场，致力于为公众提供稳健可靠、深受信赖和具有远见的保险产品和服务。\n与你同行 成就更好\nWhere will better take you\nAbout Manulife and John Hancock\nManulife Financial Corporation is a leading international financial services provider, helping people make their decisions easier and lives better. To learn more about us, visit https://www.manulife.com/en/about/our-story.html .\nManulife is an Equal Opportunity Employer\nAt Manulife/John Hancock, we embrace our diversity. We strive to attract, develop and retain a workforce that is as diverse as the customers we serve and to foster an inclusive work environment that embraces the strength of cultures and individuals. We are committed to fair recruitment, retention, advancement and compensation, and we administer all of our practices and programs without discrimination on the basis of race, ancestry, place of origin, colour, ethnic origin, citizenship, religion or religious beliefs, creed, sex (inc…",
-      "source_tier": "official_ats",
-      "source_label": "官网直抓",
-      "first_seen": "2026-12-26",
       "last_seen": "2027-01-02",
       "is_new": false
     },
