@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 07:31",
+  "updated_at": "2027-01-02 10:11",
   "run_date": "2027-01-02",
   "stats": {
     "total": 88,
@@ -50,27 +50,27 @@
       "gh:thirdbridge",
       "li:guest",
       "sr:NielsenIQ",
-      "wd:aia",
       "wd:barclays",
       "wd:blackrock",
+      "wd:blackstone",
       "wd:bofa",
-      "wd:citi",
+      "wd:fidelity",
       "wd:fti",
-      "wd:manulife",
+      "wd:lseg",
+      "wd:mastercard",
       "wd:ms",
       "wd:paypal",
       "wd:pg",
       "wd:pwc",
       "wd:spglobal",
-      "wd:statestreet",
-      "wd:sunlife",
-      "wd:wellington"
+      "wd:sunlife"
     ],
     "boards_failed": [
-      "wd:blackstone",
-      "wd:fidelity",
-      "wd:lseg",
-      "wd:mastercard"
+      "wd:aia",
+      "wd:citi",
+      "wd:manulife",
+      "wd:statestreet",
+      "wd:wellington"
     ]
   },
   "items": [
@@ -1193,7 +1193,7 @@
       "source_tier": "linkedin_direct",
       "source_label": "LinkedIn直发",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_new": false
     },
     {
